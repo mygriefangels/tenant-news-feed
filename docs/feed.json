@@ -1,75 +1,12 @@
 {
-  "updated": "2026-12-26T21:24:50.047Z",
+  "updated": "2026-12-27T01:11:21.959Z",
   "main": [
-    {
-      "title": "Under New York’s Rent Stabilization Law, landlords won’t be able to raise rent on apartments that meet these conditions",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc2o0WDA4VHlwWHpzN21PbXdTSnVDaVR4YzRRWXJidC11VURqUDNBZWw3WmgwTGZVejlURTJvZE1TTW5CU2dhNTVhaUVtaG95MGp3NDcyc0ZMdmo1eU81Z0RtZVpKVHQ4TEJmNUdfVE9LUmdqLTdla0RfOE1pdDNNWm5VOGxOUHloLVhRTXowQnFWMGQ3TDBVXzkwT1V1T0FwNkZlTVJwaVppWlB2aFZvTy1VSGhkU0djeWlVWU5iaEd4bl9peWc4czNpaUYzZGNJbDdOTVpGZ3UxWnlyZzlBbks4RkhrdDZ2?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 15:39:57 GMT",
-      "source": "El Cronista",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc2o0WDA4VHlwWHpzN21PbXdTSnVDaVR4YzRRWXJidC11VURqUDNBZWw3WmgwTGZVejlURTJvZE1TTW5CU2dhNTVhaUVtaG95MGp3NDcyc0ZMdmo1eU81Z0RtZVpKVHQ4TEJmNUd",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "SCOTUS Declines To Review New York City's Rent Stabilization Law",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcnVOeXl3VHg1S2lRTUhEckQxbzFzOEVqUXlMU3NpbE1rWk1UY254Nm1nZHdFSzk5TjE3dFZiZjFzOU8wRkdybkI2bC1PWDYtQzlTTzBXMkdmUDVyaE5kV2k2cmFBbUU1eTZRQk5ROEJuNzBKcnRKeVNMZFNWb29UNDFxc1lUaU82ZXU3VnZfUzFqRllERWdaUkwwWHFLbjRDMEY2LVQ4TWdJSWItWTU0OGZVbDVxZGJabjdnd2dXYXI4ci13OWp5dWFqX0RCMS1henNvNnlnYmVsTFdhb3c?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 15:17:04 GMT",
-      "source": "Legal 500",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcnVOeXl3VHg1S2lRTUhEckQxbzFzOEVqUXlMU3NpbE1rWk1UY254Nm1nZHdFSzk5TjE3dFZiZjFzOU8wRkdybkI2bC1PWDYtQzlTTzBXMkdmUDVyaE5kV2k2cmFBbUU1eTZRQk5",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NYC Commercial Real Estate: Top Stories Of 2026",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRVdORjhFSHpUQ3R2Q0NiU0ZETlNzUUc1blN3eFF0c1ZHUmtoTjFuT096cXJNZy03Q1RWZ2FCSFl3RGZPdWRyTFBxbzMyYlctZmJPbXZWZlNFQl9Cc3RlczVBRmo4SnFzVGVuYTVFZlNvNkYxYmZCcXMwU3ZZSUR2aFA2bEJoREVrS19Yc1ZBdmVncDI3NUh5cjhqanV3SVZPODRrV01MN2k1R3hUM0ZvVDZGNko?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 23:03:39 GMT",
-      "source": "Bisnow",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQRVdORjhFSHpUQ3R2Q0NiU0ZETlNzUUc1blN3eFF0c1ZHUmtoTjFuT096cXJNZy03Q1RWZ2FCSFl3RGZPdWRyTFBxbzMyYlctZmJPbXZWZlNFQl9Cc3RlczVBRmo4SnFzVGVuYTV",
-      "category": "RGB",
-      "thumb": ""
-    },
     {
       "title": "Major landlord buys Lake Ronkonkoma low-income apartments for $129M, gets tax breaks",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXpZcVRydnNNNWNRRkNhX3kwRmhZRjZud2xEbjEyeTJhYnhKbkoycGxzUFFhLUFZOGxwZzRwZllNaTJyVzc5eDVGeVhUNFQ0RFZKZVc5dklnaGR4VnJRanJXU3pJY3hOYmNRX1JtdjJYSnpyUGNpTlF6V0c4LTVGYVNOYzJubDBWV0VKag?oc=5",
       "pubDate": "Wed, 23 Dec 2026 22:19:04 GMT",
       "source": "Newsday",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXpZcVRydnNNNWNRRkNhX3kwRmhZRjZud2xEbjEyeTJhYnhKbkoycGxzUFFhLUFZOGxwZzRwZllNaTJyVzc5eDVGeVhUNFQ0RFZKZVc5dklnaGR4VnJRanJXU3pJY3hOYmNRX1J",
-      "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "Albany Democrats start 2027 with historic supermajorities and a fight over taxing the rich for child care",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkREb2p1aTZVbkpHUmNDejBIUnZvcHIyWTROR0RmTkV6MkFTX1lzemlneHExeld6UjBHTlZhZzY3c2hVbDNHUXg1VFRTVnU2ZmhBS1RTYkJwTW9QSFF3ck9oZXZ0SWdwWVVEeHdYY2UyR2xhWWNqcTdKeHNGNXpYNDZtM0V2UEhiVFhPUjlmaUFIaXFobFRoTUdIMjdZZnh5Z1pLblE5RE9jdGlqZVZ0TXJhZDcyTXVsblZ4SHM4VlBiUFpTdVVWYkljbnZkb2M5bjBBdm5MSEM?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 17:43:51 GMT",
-      "source": "Bushwick Daily",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkREb2p1aTZVbkpHUmNDejBIUnZvcHIyWTROR0RmTkV6MkFTX1lzemlneHExeld6UjBHTlZhZzY3c2hVbDNHUXg1VFRTVnU2ZmhBS1RTYkJwTW9QSFF3ck9oZXZ0SWdwWVVEeHd",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "74-Year-Old Tenant Sues to Get Back Rent-Stabilized Apartment in $14.995M Brooklyn Heights Mansion",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWGhLdFB0QUd2cW0wejhuUkhYVGFFRDRFYnRCdXRNb09ZaGxrMzNxTndxaDRUYmkxTHFQTTFjQ2lKSHhDVEtwTWttbFBGcjJBQ0RsVjFSZC1LS2FWVF85dFR1amU0OXRZSlJuVG5oTFVLZGVKMFUyNGtzblJUOTY4cDByUVBZLXVCaFFueVA3ZFFOT1JtM0ZvdUNQNEsyQXBUTkVqZUNIZlhfaUk5MzBkTWxqWUU0YzFpeTF0SXZiaGJQM3BiOUh4dFBrR3pNWWV4RUE?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 17:41:20 GMT",
-      "source": "Bushwick Daily",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWGhLdFB0QUd2cW0wejhuUkhYVGFFRDRFYnRCdXRNb09ZaGxrMzNxTndxaDRUYmkxTHFQTTFjQ2lKSHhDVEtwTWttbFBGcjJBQ0RsVjFSZC1LS2FWVF85dFR1amU0OXRZSlJuVG5",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Mamdani’s Rent Freeze Deserves a Second Look",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wSENXRXhKT3FqUHBBdXdKeDkzU3BZaXZTQ2FQTk9QMURISFlsYVRxZnMxRGs5dEtpazM5bkE5RlFyY1dpNWdvZzBBWTBJcVVGdUJNMEhXXzZEeklEanZEc2Mzdm9tXzYtdUVJTUM4ZHlsUnA2a21kOEY5TDB1dw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 15:36:13 GMT",
-      "source": "City Journal Substack",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE4wSENXRXhKT3FqUHBBdXdKeDkzU3BZaXZTQ2FQTk9QMURISFlsYVRxZnMxRGs5dEtpazM5bkE5RlFyY1dpNWdvZzBBWTBJcVVGdUJNMEhXXzZEeklEanZEc2Mzdm9tXzYtdUVJTUM",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Residents of NYC affordable housing hit with 28% hikes — and Mamdani’s ‘rent freeze’ can’t help them",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlpna3BsbXBNaG5ya0hBT1VHQ3pwcU9NRy1DaDlKMUZ6OXNQc0FmWFZMMmhycF9jX1J2MHZUVFJaNEVRVDhoTzBIbnY4eGpiZ0QxUzJkNUFDeE5mZHZRaWgtYnd3aHVYQzFPZVUtMkFybUxySlRPQWJWMVdIOW9rT3Q2d0VJRE5DbE5oeXdoRkJMWVlyenA1aVhSc1BHZmszSkdtWlJrbEQzeTM3a0ZUZ0dROTJYTTA1NGhIblhVMUtBdw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "source": "New York Post",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlpna3BsbXBNaG5ya0hBT1VHQ3pwcU9NRy1DaDlKMUZ6OXNQc0FmWFZMMmhycF9jX1J2MHZUVFJaNEVRVDhoTzBIbnY4eGpiZ0QxUzJkNUFDeE5mZHZRaWgtYnd3aHVYQzFPZVU",
       "category": "Housing",
       "thumb": ""
     },
@@ -83,66 +20,12 @@
       "thumb": ""
     },
     {
-      "title": "Opinion: A More Predictable Rent Stabilization System Can Help Preserve New York's Housing",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFFS2U4UF9KNU9Lbnd6UVgtLW0ybElwY0UxbUZJMjV4Z1RscEVRNmxmRkZJbTJTVExDeUw3aGJMTUVNQmt3WEp6c09JUmMybGZIWjdQdk5Cc09qME1mR3NUMjNPd2lSM1hSUjhRSVQ3Y1RUYklWa1MxcEE0U0xPa0FqTXNRZUZza0hTb1FoRi0xeHN4a1ZTV09obWFXUGw3endwek5nNUNhM1libnJPVzNR?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 19:59:01 GMT",
-      "source": "City Limits",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFFS2U4UF9KNU9Lbnd6UVgtLW0ybElwY0UxbUZJMjV4Z1RscEVRNmxmRkZJbTJTVExDeUw3aGJMTUVNQmt3WEp6c09JUmMybGZIWjdQdk5Cc09qME1mR3NUMjNPd2lSM1hSUjh",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Manhattan, New York tenant paying $5,095 a month discovered his apartment's last registered stabilized ren",
-      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPNGZLenNrcm1fOVdTQm5DN3F6UGJBQnJEYWtlNU9FeFZNZUZNRnNZcjVCSzczNTVCZzlob2poOEJFTUZnbkg4dS1PdDRZOXpIeEttdDVWYy0ycnlFR2JMMmVlOFZJTERfWXBmTTBQb21hYzZqQnFBaGFkLWlsdTh4dFRQYk84RGdXOGl5WWdpUDNsbEZKUXNVU2xoX2ZET1BOV215Z0R6Q2t4bzRycGVaOHBWaDZsS2l3NEd6cFRYcEh5TXV2MjVnVEFyb0tMeUFsQW8wbjcyM2dJaGhUZVoxaVlubUdjTHljelp3cVNFU1AtTHdBamJfRDBrcF8tYzJpVk1vcVMtRmVhRlpKbzZoQm1jRWNabUt2bUVZd0pwcF9CUTJvX1dLcWlmTTlndlRNOTBORzQtU3VxdU16dThQVndmZW8ybTZKOU9KMVU5Z3NHeWZSZUxsSzZNcXVfUUF4LTNGVGQ4UdIB7AJBVV95cUxQM1BMUHk1Y3ZlX1hMRjJoYThlMDhFaHpiZnpUR3l0TTdELU1jaVVkS0NkV3N5MFRpR211bDkwQ2VBZ2RUa3lwZHRla1ZnZ3NxdDdIVmpWTEpVeXY3R2ZuaWp5ZmNRbFp5V3Q3eXJBZzhZU1NKYzd1c3V4T04wS2xCYlNJdFpXaVlqVk42enljX1FjVmFZNEtxTVVydmhGcEtlVEdDTnBNdWdRd3Q1SlVUcmpiRVh2Z0F0dTJkODlQNjJWS2ZfRUNJdzJZWnJQUXg4dUNucXl2Y2ZQeTEzME5iOTIzZ21NdkhrRVBoUklGaVROdU1jZHROYmYtRk9Eck9PbnJoMUE5RXBLNkVYR2VYRTRvMV9jaElrZFlGWG9iYWoxU1FRMHJuRThQUU83ME1HQXNVZ3NjWHcyMG1PN19DWmh2NTlQQWNhWUs5MXdpclMwMlByR21oTFpxSVQwWFBKNkdSSFJSREFocnp5?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 19:03:58 GMT",
-      "source": "The Economic Times",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi5wJBVV95cUxPNGZLenNrcm1fOVdTQm5DN3F6UGJBQnJEYWtlNU9FeFZNZUZNRnNZcjVCSzczNTVCZzlob2poOEJFTUZnbkg4dS1PdDRZOXpIeEttdDVWYy0ycnlFR2JMMmVlOFZJTERfWXBmTTB",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Hochul backs AOC for Senate on affordability as economists warn her rent agenda could backfire",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQenlvZkZRbzg0LWpPU0ZiNnUxejhReGZ3c3o5TDhicVowZWctakJpTUNpOVgyby1qUUc2Y2paTUl2dlRtT1p0YTgza0V0QjNsdjhDTzl2cWJfNF8zR29ZVTJLOVRNTWVWNHJPM2NJNV9QVXlLaUdVZ0F4Q3pKSVdnWUFscW8wbXBqM0hvb28yNGRNYklBWWhVWE16eWEyMzJ4Qk5XZS1yWUtoNEJHTi1kN3lzN3pKcjNt0gG-AUFVX3lxTE5ublNhTncwQTA1NE1lOURkZmJBWlktTjY4anhIN18zMko0LVBZYS11VDdaLTNCU3g3N0RMbmNLTlQzeXFiblRkaTN6Y0owbUdRd2VDWUY3a3FVSzRGTWhrOE4ycEVFd0o0OGdYMGllcUVMbm1qaktVdk5FSmJQZHozd3ZXdmFrNUkyRHh2NW9xNURRWjZiM2k1U2FaVUhycHJBejlKckJ1Y2FRbTVjYktMdGxNTUYzRW54YWtlRFE?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 16:34:47 GMT",
-      "source": "Fox News",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQenlvZkZRbzg0LWpPU0ZiNnUxejhReGZ3c3o5TDhicVowZWctakJpTUNpOVgyby1qUUc2Y2paTUl2dlRtT1p0YTgza0V0QjNsdjhDTzl2cWJfNF8zR29ZVTJLOVRNTWVWNHJPM2N",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "‘Bad Idea’: Governor Healey Slams Mayor Wu’s Rent Control Plan",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVJHUjAza3J3ckN3d1llbzhDS2NUcWFJM2N4LXZwaG1NZks3eEthb0VINVAyazhIQTRCY3k2Rnc0bVFGM1RadGVMQ0JoSDBydk1pb2tYYVZKbmtiU2ViRTRIdXdENmxxZjdnTUVQRjh0WElyQTlnRWRtTFk0cVZtTEtOMFlTUmRTbVNMR1ZxMEhxYkxKOG80?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 14:48:56 GMT",
-      "source": "freebeacon.com",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVJHUjAza3J3ckN3d1llbzhDS2NUcWFJM2N4LXZwaG1NZks3eEthb0VINVAyazhIQTRCY3k2Rnc0bVFGM1RadGVMQ0JoSDBydk1pb2tYYVZKbmtiU2ViRTRIdXdENmxxZjdnTUV",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "BronxWorks launches Early Intervention Team to keep Bronx tenants out of eviction court",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX1dqYnhRdE5iSGYzZlFxaTFqLVRhZW1uN2tnWjRsWDFKMTlGZXpBSmJ3SGpIR1lOYVN0Uk5uaFN2UlA4ZmRhQ1k3Z0JCVjVuajFtYTNPd0dQYWFpODA4OF9XZEk3YUNqbWFUX2ZVbzZsaXIxT2JNN0R3TW90SHNZVVp5QzVVY3NlZ1Bzdm9oZDZ6TEgtRXJyUi11d3Y4MmFhaUM0VDRxdGpPVzlwcnVSVkh5MVZ3WUczejdj?oc=5",
       "pubDate": "Tue, 22 Dec 2026 09:09:54 GMT",
       "source": "Bushwick Daily",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX1dqYnhRdE5iSGYzZlFxaTFqLVRhZW1uN2tnWjRsWDFKMTlGZXpBSmJ3SGpIR1lOYVN0Uk5uaFN2UlA4ZmRhQ1k3Z0JCVjVuajFtYTNPd0dQYWFpODA4OF9XZEk3YUNqbWFUX2Z",
       "category": "Rights",
-      "thumb": ""
-    },
-    {
-      "title": "Tenant Sues to Reclaim Rent Stabilized Unit in Brooklyn Heights Showhouse",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS3VpY3BwOXJ4NGtMUU12Q2gwV3Z3MHVCZTN0LVJtdFU0TklzcWplZG82Yi1CQWxROE5wc3JseXVmUEQ5eW1TRUdHaDBvSGJTNjZHYzZDcGE1bGhsX3N0SWtfeWhocnh2X2ZKNk0wU2l1VmdxcWpEYXBwZDg2U29LbGxwZVNlTTc5YWRDc1JoOVRfSlAyWGpFMmt5ZU9yMWlLZEUtSzdadG9YUTJ3R1lCTHc3eVZVVmxFWGc?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 17:25:06 GMT",
-      "source": "Brownstoner",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOS3VpY3BwOXJ4NGtMUU12Q2gwV3Z3MHVCZTN0LVJtdFU0TklzcWplZG82Yi1CQWxROE5wc3JseXVmUEQ5eW1TRUdHaDBvSGJTNjZHYzZDcGE1bGhsX3N0SWtfeWhocnh2X2ZKNk0",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "'There is a God': 75-year-old NYC woman accused of running an illegal Airbnb and harassing neighbors is evicted",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTzB1ZnFRTWFxRjhwU2VVNHpBWml0ZktBREpUMzEybDAtSHByeTM4NzJBZE9LWGk1Wkt5SEJ6UlVLTFFyQkF5NE5fSjJWY1B0VTB2aXNFZ21UUmRwVGFyTFBkSVZra0RfNGswbkY2ZjFkSVFMN2hpYXdMdjNMMzhTeDNpWGJIYlNJSmc?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 13:00:00 GMT",
-      "source": "Yahoo Finance",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQTzB1ZnFRTWFxRjhwU2VVNHpBWml0ZktBREpUMzEybDAtSHByeTM4NzJBZE9LWGk1Wkt5SEJ6UlVLTFFyQkF5NE5fSjJWY1B0VTB2aXNFZ21UUmRwVGFyTFBkSVZra0RfNGswbkY",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -164,33 +47,6 @@
       "thumb": ""
     },
     {
-      "title": "The 2027 Debt Test For New York City Rent Stabilized Housing",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUzQ3dzZ2a3ltdmZrSUxBNm9RYVE3c2tseDQ5Z1YzWlV5RkVsTmd0cUhRSXQ2cW43OU9KbW1tUlVzdXJzOVp6NnZuY1h2ZjNfZVNETzdKS2pxVFNDVk9XZEVwLUhrbm1NcDJlT1o5LTRFODlZVDduVkV2NWx4QUJXS2lKdjVnOGpyXzdWa3Y5MzA4alpoSzNlQTQtZ1VTQUNuSzlJWEt6ZXJualVSTGRSYTJieWI?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 18:00:30 GMT",
-      "source": "Forbes",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOUzQ3dzZ2a3ltdmZrSUxBNm9RYVE3c2tseDQ5Z1YzWlV5RkVsTmd0cUhRSXQ2cW43OU9KbW1tUlVzdXJzOVp6NnZuY1h2ZjNfZVNETzdKS2pxVFNDVk9XZEVwLUhrbm1NcDJlT1o",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NYC Landlords Move to Revive Lawsuit Challenging Mamdani’s Rent Freeze",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN3JOX0psZkc1MFpkMUFZZ05oUU1sNmxockhmWXA0VFJmZ0xtcUxOUlFnSHA3YWFIY1NkUXBSVkNET1hlTFhJbThiSDRRd2MyZ1hfTnkzMkE2YUhLQU5icW5DTVpOTm1ac0phSmRIVVVZSkJraTVIaU5RRFNvZ3hLOUZWMFF4Z3JLbUFxNWNPdw?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 17:03:40 GMT",
-      "source": "The New York Times",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPN3JOX0psZkc1MFpkMUFZZ05oUU1sNmxockhmWXA0VFJmZ0xtcUxOUlFnSHA3YWFIY1NkUXBSVkNET1hlTFhJbThiSDRRd2MyZ1hfTnkzMkE2YUhLQU5icW5DTVpOTm1ac0phSmR",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE5sNGJ2Tkt2T2JCbFN0TkFwMFJKY0JDQnV6Znh5ZkNvQ0dEeTA1azVndjFxYzd0aXFTaEdfeExFUTY1M1U2YlNHZlVIeEZhOTIyQzl6Rk9nd1V6Zjd2X01mZ0p4YWRxeGxReXVJQm02MUNEeVZkSldQbjZQNmNBb182UUd2NHZfRmJkUnItajFEb2JoRm1zUl9wVQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 15:01:50 GMT",
-      "source": "Yahoo Finance",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE5sNGJ2Tkt2T2JCbFN0TkFwMFJKY0JDQnV6Znh5ZkNvQ0dEeTA1azVndjFxYzd0aXFTaEdfeExFUTY1M1U2YlNHZlVIeEZhOTIyQzl6Rk9nd1V6Zjd2X01mZ0p4YWRxeGxReXV",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "NY’s highest court upholds Section 8 protection law for low-income tenants",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkpTSWg4bm5sZGJYMXpBUGxGMXowMzZXY0pZRGdpR3k0Z2pCN0NES1Naa0UwLXRWdUxVOUtjT3BudHFLdWtUc2htQ3E4dWthLU1WbHFRNlpYc1NzQk9wZGtIaTJoTzNtMWNKYjFuc29UUXlobUpWWEhXQTBtZmVQQ0ZRNmRnd3VKY1dsQUs2WXVkVlZGeHBqSFNrN3ZZLWxtN3ZWSXMxOUU0V3M?oc=5",
       "pubDate": "Mon, 14 Dec 2026 16:19:20 GMT",
@@ -209,84 +65,12 @@
       "thumb": ""
     },
     {
-      "title": "Median rents in Manhattan, Brooklyn soar to eye-popping numbers during Mamdani’s 1st year in office",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFIzaHpEZFdkZHVKLTljanlUOTlkR3BLNXpndktPRm1QeG5uYjlWQTlvc2Z6LXBOZmVkalBPZ2JWY0hVM0lFSW1IMjc4RzBEOU9rWU9PSlp2YlJIN0VNMkRwbjhHdGhkVy04U2k5Nm5fTVE1SEJ1dm85VEVoMTdod1J0c0hzVG50MzVkeW5YeVNSa2ZtdHpNZUJxWHpmQmFjSGtMc2o4dnpZaHh2UFh1MU9n?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "source": "New York Post",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFIzaHpEZFdkZHVKLTljanlUOTlkR3BLNXpndktPRm1QeG5uYjlWQTlvc2Z6LXBOZmVkalBPZ2JWY0hVM0lFSW1IMjc4RzBEOU9rWU9PSlp2YlJIN0VNMkRwbjhHdGhkVy04U2k",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "How NYC Can Fix Its Rent Stabilization System",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblo3OVFIMW9Pb2pNbEdNNU4wM0hpRXE5UkRld3A1MXlvdVRYQVJGV082WXlkVm1UcXJLd2tLeEljT2F2RDlmVmJRRndVcnJfWVFBNW9ncWI3YlVFYkRuREdVRm9Pd0xrcjQ2WFAwSzBNemFUS3IxOXIxdjBWQW5BYXJYeUlaQQ?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "source": "Multifamily Housing News",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNblo3OVFIMW9Pb2pNbEdNNU4wM0hpRXE5UkRld3A1MXlvdVRYQVJGV082WXlkVm1UcXJLd2tLeEljT2F2RDlmVmJRRndVcnJfWVFBNW9ncWI3YlVFYkRuREdVRm9Pd0xrcjQ2WFA",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "CPC Outlines Reforms to NYC’s Rent Stabilization Process",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFJXOVBmdUhkemhRdUx5NE5lbFlFMFRZWVpTRFJvd1FmcXN3OWxaSzRrSVFlN3NKS1l2eV9OdWtRY05lSGEyYURrU2Z1TE4zVlJXQUdITUhKbHg0TF9ZMnR0Q1pxT0htaHluNC1YQUVnT0hBMHhuWERSUTc2NXhNaFVsbjBURVRjR3VDQWxaOW5yZTlKelE?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 22:25:50 GMT",
-      "source": "Connect CRE",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFJXOVBmdUhkemhRdUx5NE5lbFlFMFRZWVpTRFJvd1FmcXN3OWxaSzRrSVFlN3NKS1l2eV9OdWtRY05lSGEyYURrU2Z1TE4zVlJXQUdITUhKbHg0TF9ZMnR0Q1pxT0htaHluNC1",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Exclusive | NYC tenant claims his landlord illegally boosted $410-per-month stabilized rent to $5,095",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU0FlbEszbnNjdFh1cXJ3SFhwSVliQ2x0cmlIc0hTZXN1eVNlU3lUbFJtNXVvd0pYSVExbUtCR3Npd1VLbWdTS3d0WDlqZk9iZGxqYmJyWFROdF9vSXl6dTZBcjE2X1V3NXRVMElQYUliaWZnenUyaUpfYmhUTVFfaGp0VFhESEVtZWR6NkVlUE0ybFo1TlVFYXVXa003bmFibVdZZjUxbzIxZG5peEhxOHZGay1tcWRYV1B6SA?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "New York Post",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQU0FlbEszbnNjdFh1cXJ3SFhwSVliQ2x0cmlIc0hTZXN1eVNlU3lUbFJtNXVvd0pYSVExbUtCR3Npd1VLbWdTS3d0WDlqZk9iZGxqYmJyWFROdF9vSXl6dTZBcjE2X1V3NXRVMEl",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NY Rent-Stabilized Landlords Boost Lobbying Spend 45%",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjVWNHRnVVNFTlZybFdGWmxFUEV6ZS1DYzdoYnVoQU5WdWJ1cXd2cG5TeU9mOElNV1hTTG5YaVVfZGNEX2VYZUdvMmhUZlRXY0RYdDhQNFNSUnNlell2THJ1M3oyOFNJYXl0dE90RS1zLUo3WlVfTFotZllrbXdUaEZ4d3VnX3dyQkRtbHlMdGh1czhvRVRZeDhBQXA?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "source": "Yahoo Finance",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjVWNHRnVVNFTlZybFdGWmxFUEV6ZS1DYzdoYnVoQU5WdWJ1cXd2cG5TeU9mOElNV1hTTG5YaVVfZGNEX2VYZUdvMmhUZlRXY0RYdDhQNFNSUnNlell2THJ1M3oyOFNJYXl0dE9",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "Opposition grows as NYC Mayor Mamdani pushes ahead with public housing privatization in Chelsea",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4STRjc2kzWVd4dG13ZGZzUFJCR1hxMkVlYUhabk41bjFMUDR3VWExVVNlcDdCSVA0cmNGdU95VVZHSkVwMDF1Z2dUcFcxSndVTEstclk1OEJUckQzRjZJTXZ0LUNWY0pz?oc=5",
       "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
       "source": "World Socialist Web Site",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4STRjc2kzWVd4dG13ZGZzUFJCR1hxMkVlYUhabk41bjFMUDR3VWExVVNlcDdCSVA0cmNGdU95VVZHSkVwMDF1Z2dUcFcxSndVTEstclk1OEJUckQzRjZJTXZ0LUNWY0pz?oc=5\"",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "Rent-stabilized landlords ramp up lobbying spending by 45%",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWVR5Wm02OTNpSC1SZERHQktlblMyY2dGVUVaa1pmaTZENjJYcEtHcDhNM3hTbFNjd1VPd0wzWnZFNk5LNGM5aDVVY2dkMUh4MERmUFc0QkFyNXpHUmpWREVmYnNOdUF0WVE1a1VRdjhGWFpjNS1KWnNFcXV4Y1ljZWFmWmlJcUs5ZzBPSnhiQVk2Mjlfb1lrbA?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNWVR5Wm02OTNpSC1SZERHQktlblMyY2dGVUVaa1pmaTZENjJYcEtHcDhNM3hTbFNjd1VPd0wzWnZFNk5LNGM5aDVVY2dkMUh4MERmUFc0QkFyNXpHUmpWREVmYnNOdUF0WVE1a1V",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Why 57,000 Rent-Stabilized New York City Apartments Remain Empty Despite Sky-High Demand",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTEV0cEotQTBxWmdxMDdYU3pLUFhyeDlKbng5MHhTZXNkTHhFVUxJUm05MEVCRFpVZzUyWmxMTXZTd1RGSWF1bjlsVWF1RnlheTU5aF9YeVYxaVNZWHpSU2hZQVhseThEWVRDNHF1anhsY1oyX2tfQXRFVWNWWFhnOVpvOU93eFU?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "Yahoo",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNTEV0cEotQTBxWmdxMDdYU3pLUFhyeDlKbng5MHhTZXNkTHhFVUxJUm05MEVCRFpVZzUyWmxMTXZTd1RGSWF1bjlsVWF1RnlheTU5aF9YeVYxaVNZWHpSU2hZQVhseThEWVRDNHF",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "What Does a Rent-Stabilized Apartment Look Like in New York City? (part 3)",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzY0WkNwVVVNaFZPbi1JeWozVkVVZS1NbnRqcFFLODUtSlVqa09rM2FGZzVIWWEyYjZnSjgwTEpLZWU1X2drQ21hblBFb2lxUl9PcjNSQ1NCTm9QRmZYV0VIQTRTNWxoNjA3YlJpWXp1SXNiNmtQT2laX0RMYUtJYy1xaXdmb0dralRBbHNwc0JCSl80M0FUQ0JYU2xnNVZDWGUzTWRVVHZSNE4yQ2RJUHE2c0tJOG81Qm9hZS1Ldnd0NWx1Ym9TYzBrNXVPSWc?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "WSJ",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzY0WkNwVVVNaFZPbi1JeWozVkVVZS1NbnRqcFFLODUtSlVqa09rM2FGZzVIWWEyYjZnSjgwTEpLZWU1X2drQ21hblBFb2lxUl9PcjNSQ1NCTm9QRmZYV0VIQTRTNWxoNjA3YlJ",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -299,138 +83,12 @@
       "thumb": ""
     },
     {
-      "title": "You Thought Finding a Rent-Stabilized Apartment Was Hard Before?",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmVIWWJBM1JzenNXa01HVTJUc2lhVDkwdG4tUVFLSnBvd190Q3l2UGFVVG9ta0NUX3h0b1ZOYllET29yVEY1OHVXVkxNV25UQTVRWXVpSTJidk1CaDh5VG9ud0FXNDZ6ZUhPYkFvSjRYU0lQQUJDVEFVaTZKNTJrVTNNeDY2MGtk?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "source": "The New York Times",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmVIWWJBM1JzenNXa01HVTJUc2lhVDkwdG4tUVFLSnBvd190Q3l2UGFVVG9ta0NUX3h0b1ZOYllET29yVEY1OHVXVkxNV25UQTVRWXVpSTJidk1CaDh5VG9ud0FXNDZ6ZUhPYkF",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "New York Froze the Rent, and Now It Has to Save the Buildings.",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TUzNic2o2Q1pWY1VhMFZ5VVVYMEE0Rk11c2V0RWVWOEltenRDWmVfcUt2QzFiQUtDbllIdEgzT251emgwZmJWMTNZbWVlckJ2UWYwWWYwbXRaZUVHREI3ODJSVFdNRzREWUQ1UlVQTTZFdFlDcGlBYnZqRk1WZw?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "source": "Vital City",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1TUzNic2o2Q1pWY1VhMFZ5VVVYMEE0Rk11c2V0RWVWOEltenRDWmVfcUt2QzFiQUtDbllIdEgzT251emgwZmJWMTNZbWVlckJ2UWYwWWYwbXRaZUVHREI3ODJSVFdNRzREWUQ1UlV",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "What Changes for Residents When NYCHA Buildings Shift to Private Management?",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlV1ZVNZWkdyTkpGZFl0U0NtTUViRjBmb3lJbEZxNi1DWHlHMWthNUFWbUhLTFk2SEVGTVJ4cjY2ZlF6V2pSNVZxdF9VcERoZnlGZjYtekZULTJvRnFtakNRLWVGajdyNDRyTnMyeVJNUnVZbGx2RWduNVlzQnpVS2hZdjVycV9YNWF0NHZR?oc=5",
       "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
       "source": "City Limits",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlV1ZVNZWkdyTkpGZFl0U0NtTUViRjBmb3lJbEZxNi1DWHlHMWthNUFWbUhLTFk2SEVGTVJ4cjY2ZlF6V2pSNVZxdF9VcERoZnlGZjYtekZULTJvRnFtakNRLWVGajdyNDRyTnM",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "Nearly 80K NYC apartments could lose rent protections — leaving tenants facing massive rent hikes",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOHRpa0ZVM2dUbTc1RWUtOXlaRnNHZ3Vkd1p3WXZRRUEyNWNSUEJmWnc0UHZvYmFoSm9Xbzl3WnVaZlZBSkgtdXZSMjdPbWVKN3d2cnVmcUhfblcyMVJRUk9VWDg1bnhlVHRDLUxjalpyVnpKTWVxN3dSaldLVjBKYUltclplSjVYWnNDRlNUcnRBR2l3b2NOV25xdEQ?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "source": "New York Post",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNOHRpa0ZVM2dUbTc1RWUtOXlaRnNHZ3Vkd1p3WXZRRUEyNWNSUEJmWnc0UHZvYmFoSm9Xbzl3WnVaZlZBSkgtdXZSMjdPbWVKN3d2cnVmcUhfblcyMVJRUk9VWDg1bnhlVHRDLUx",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NYC Rent Discounts At Risk As 421-a Tax Breaks Expire",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXgyRjNsZFZhZkNKYllIR0VMOWZoQWNyeGNiTnFtQ1l6S08xNXNiN2tGVTVSWWZzV01nckt2bXo5QVpWR3N1YWo5TUxYREQ3d3RHSklsdENsejFaWTJYZXZ5ZVZfSWtUZkxEUDRfa2dsSjJmSTlUd2puanR3ck9wZTk0TTJELU9wcFlfQ3NiLUVGeVNVQllHLVlXSFVEMjhxaFVjbmJ5VHpJdnd4RVBj?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "Bisnow",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXgyRjNsZFZhZkNKYllIR0VMOWZoQWNyeGNiTnFtQ1l6S08xNXNiN2tGVTVSWWZzV01nckt2bXo5QVpWR3N1YWo5TUxYREQ3d3RHSklsdENsejFaWTJYZXZ5ZVZfSWtUZkxEUDR",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Thousands of rent-stabilized apartments remain vacant across NYC",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOFZYUHhKcHVXN2FoREV1WjRiREZHNnlnZl9HUGc0LUJmZ2ZyTmh0V01xMWpNWVU0djRpcUo1N281ekthSk5maUpqRF8zNXh4Tm5DemJUcnpIWmNOYTNxcUdoS05CamdQNzk0Q05IQS0yd3BFc3phRUVvM0hiTGV1VGVzWGdNYTc5dXRBRHVhcWgycW9aUVFQSG5LRWhpd0J2ME9ycXhudnlGY1pQaXZ4OVFCelBYOVVCelMxOHF3UkFEOVU?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "Spectrum News NY1",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOFZYUHhKcHVXN2FoREV1WjRiREZHNnlnZl9HUGc0LUJmZ2ZyTmh0V01xMWpNWVU0djRpcUo1N281ekthSk5maUpqRF8zNXh4Tm5DemJUcnpIWmNOYTNxcUdoS05CamdQNzk0Q05",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "‘This Is a Devastating Cliff’",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbEtuZXRYM3NUR2dDNHF5cTAyTERrRnc0TVBRSTkwMjJpQUx4elRWWkhaS1NqNWtsaktvRk1ZS2ZMWlplcmhfaVBnM1I1M295S0hRNlk2VS0xcXlfS2ZZbHVOSmowekdlbzhLUXpneWxtVElHYW5CY0lQOXRndF91cHl0bm9fcmRpODJaN1V1VlZ2MjZ1TVIwTUZR?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Curbed",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPbEtuZXRYM3NUR2dDNHF5cTAyTERrRnc0TVBRSTkwMjJpQUx4elRWWkhaS1NqNWtsaktvRk1ZS2ZMWlplcmhfaVBnM1I1M295S0hRNlk2VS0xcXlfS2ZZbHVOSmowekdlbzhLUXp",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NYC Landlords Lose Legal Challenge to Historic Rent Freeze Affecting 1 Million Apartments",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalRja3NNWnRvRnE2M3VXeFd0M3FkT192WUxxS29oWEZrRzhPTWNaWjdrYlQ2WVRhcmQ4aXFUQ3VfeDBGd0l4Smd5WjVoSUl5WENJVWJ3bVdfRVZFLXhmRmM5NHR3aFRHOTZjUHdiRHdsMVRVWXU2RVRhS0U4LWEtVnRBSmVpTlhiUURXbFNreFdlQQ?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Yahoo",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNalRja3NNWnRvRnE2M3VXeFd0M3FkT192WUxxS29oWEZrRzhPTWNaWjdrYlQ2WVRhcmQ4aXFUQ3VfeDBGd0l4Smd5WjVoSUl5WENJVWJ3bVdfRVZFLXhmRmM5NHR3aFRHOTZjUHd",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "When Rents Can’t Rise, Apartments Fall: News Article",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWkhzeG4yU0JzdmtwWGpjcXhITHRPcGZsSEJReThoMzAzOHE4bE4yRXRGOXZKR1h5ZFNfU01fNmNmS2JfU2pmTUhTa2h6emRPRUdMTUJWWnRjMmRzRFZybGw0SlJqN1BxTXhhWl94amg5eno1VWZ5cTlGZWFIOGxCTlZR?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "source": "Independent Institute",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOWkhzeG4yU0JzdmtwWGpjcXhITHRPcGZsSEJReThoMzAzOHE4bE4yRXRGOXZKR1h5ZFNfU01fNmNmS2JfU2pmTUhTa2h6emRPRUdMTUJWWnRjMmRzRFZybGw0SlJqN1BxTXhhWl9",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Mamdani wins against landlords in New York rent freeze lawsuit: ‘Housing is not a luxury’",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWUtNWHhwRlkxdHF6SXl0UHhKaWstdGlxd0c2cDROOU01UmFyZmF4ejYzcFh2SHpHTF94VFJfcnlEdWZoVzMtV0pvbEFIYmNxbFpLU2RBTVNCNEFpYXlyN3JPV3prXzN1a0Q2X3FFQUdJeTFqVVdnWXhOb3o3U3hfQ1dKRWJ3QmJ5UC1yb1lHU2YwdU42?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "The Guardian",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNWUtNWHhwRlkxdHF6SXl0UHhKaWstdGlxd0c2cDROOU01UmFyZmF4ejYzcFh2SHpHTF94VFJfcnlEdWZoVzMtV0pvbEFIYmNxbFpLU2RBTVNCNEFpYXlyN3JPV3prXzN1a0Q2X3F",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Mamdani Wins Against Landlords in Rent Freeze Lawsuit",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVlDLUxtZVFiLTZ4bUduV3JkMDBvQmIyMUV1MnlvMlhoRjh4N0JJMHlwT2lWVWdKVVhBZmdHNndjRzNJRnkxZzNmWEg3VmxNaUdCVWo2Sk9zc3FJYXR5d1AzS21YNGw1RkNDNFdzXzh0aGNob0dxRW4wUGVzdl8takpnN29PeFNqZC10MFJTdGs4TmNlSDY1RmJIdw?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "The New York Times",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVlDLUxtZVFiLTZ4bUduV3JkMDBvQmIyMUV1MnlvMlhoRjh4N0JJMHlwT2lWVWdKVVhBZmdHNndjRzNJRnkxZzNmWEg3VmxNaUdCVWo2Sk9zc3FJYXR5d1AzS21YNGw1RkNDNFd",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Judge upholds NYC rent freeze — but has harsh words for Mamdani",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM3dpUE0tdWg2RzA1TEM4MTAxRHpRNXFqb2lQb3ZoSDBNSEZLVjJXVkNyRnNING1LUEJMcmN5WTR0T0dhX2N6ZXdZdUNxS0xzcFdnV0hBYU83Njh1QU9iNHdjWGR2VnhuSEtlOV9KT190ajM2NG43dU5pdkg0dW9jZnNManF0bEVpVzJiQ1k0UFpDbGxVOUx1dHVkSmx2VTZYYUE?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "New York Post",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNM3dpUE0tdWg2RzA1TEM4MTAxRHpRNXFqb2lQb3ZoSDBNSEZLVjJXVkNyRnNING1LUEJMcmN5WTR0T0dhX2N6ZXdZdUNxS0xzcFdnV0hBYU83Njh1QU9iNHdjWGR2VnhuSEtlOV9",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "How Many 'Ghost Apartments' Are There in New York City?",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS19NcktfVGFQV0lJMXhaR3d1ZUJiZDJ3VjRJMWk1ejU3TXJ0X01HWlkwZUktc3FaQV8wUzlETWlQbnNHMkxLYnBzNXNrOEhNalFEcEdjUktXb3JKR1MyRGVqRHo2TXFva3hMc0xaM213NjZndWtUR01SS1daS0J0NHNMVmtoN2tUeE5v?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "Reason Magazine",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS19NcktfVGFQV0lJMXhaR3d1ZUJiZDJ3VjRJMWk1ejU3TXJ0X01HWlkwZUktc3FaQV8wUzlETWlQbnNHMkxLYnBzNXNrOEhNalFEcEdjUktXb3JKR1MyRGVqRHo2TXFva3hMc0x",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Mamdani Administration and City Legislative Partners Expand Rent Freeze Program to Include New Yorkers Earning Up To $75,000",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkdvS2xWaW1CT3lReWtJWUVaLUlYUkozQy1kaklGTFI5WmZHOUVQc3ZtdzI3N1V5UXRzUmJnMFdESkRKVzh6cGY1NFRZYlQ0akNzVzYzbjRPNng3QTA2ZUdaU1dwdWg1ejVPb0FaZHNEbkdJYzhvaHNmNjVxbXNIOG5wNWpyWkJZdzRUdXo3bldMbDlaMWxOdWNIVUM0VVNONGRMWnh0MDNndWYwcTBYYg?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "NYC.gov",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkdvS2xWaW1CT3lReWtJWUVaLUlYUkozQy1kaklGTFI5WmZHOUVQc3ZtdzI3N1V5UXRzUmJnMFdESkRKVzh6cGY1NFRZYlQ0akNzVzYzbjRPNng3QTA2ZUdaU1dwdWg1ejVPb0F",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NYC rent freeze beats landlord challenge",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yTGRDb25WNVhPWmx2d1h4aVRNR29hMTdkaUI4TmZfcU1lQ2ZKd1h6NHNPd1Z0cXRGOHFVSzZCejg4b3BiUDNvQ0N2S3BwN09JRHNJazlJQ0pRYlM4NGtBS19kWVZPNlMzOXY1Um55dkQ3UGJoazhMdHl2UQ?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "Courthouse News",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5yTGRDb25WNVhPWmx2d1h4aVRNR29hMTdkaUI4TmZfcU1lQ2ZKd1h6NHNPd1Z0cXRGOHFVSzZCejg4b3BiUDNvQ0N2S3BwN09JRHNJazlJQ0pRYlM4NGtBS19kWVZPNlMzOXY1Um5",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -443,30 +101,21 @@
       "thumb": ""
     },
     {
+      "title": "Mamdani Administration and City Legislative Partners Expand Rent Freeze Program to Include New Yorkers Earning Up To $75,000",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkdvS2xWaW1CT3lReWtJWUVaLUlYUkozQy1kaklGTFI5WmZHOUVQc3ZtdzI3N1V5UXRzUmJnMFdESkRKVzh6cGY1NFRZYlQ0akNzVzYzbjRPNng3QTA2ZUdaU1dwdWg1ejVPb0FaZHNEbkdJYzhvaHNmNjVxbXNIOG5wNWpyWkJZdzRUdXo3bldMbDlaMWxOdWNIVUM0VVNONGRMWnh0MDNndWYwcTBYYg?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkdvS2xWaW1CT3lReWtJWUVaLUlYUkozQy1kaklGTFI5WmZHOUVQc3ZtdzI3N1V5UXRzUmJnMFdESkRKVzh6cGY1NFRZYlQ0akNzVzYzbjRPNng3QTA2ZUdaU1dwdWg1ejVPb0F",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
       "title": "NYC expands rent freeze program to households earning up to $75K",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1ZKT1VnU1RpUHJvMDBmS3o1NExUYTc2UlJiTWZZTkFtRXJjV1JnSVZxX3lpV0FiM2NPanFYckZMTDJVOGxCVVlvN3RPV1JWRUY0U2RjdTZPYTU3UTRFMFZhZWhhM2pMVHB2WmRwZHM1YkVXZkNhRXhMQTY1YUNzODd6TEd5VGo2ZEpBQnpSaEt0c3Q3TWtTSGdWOFZWX1JVZFE?oc=5",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
       "source": "6sqft",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1ZKT1VnU1RpUHJvMDBmS3o1NExUYTc2UlJiTWZZTkFtRXJjV1JnSVZxX3lpV0FiM2NPanFYckZMTDJVOGxCVVlvN3RPV1JWRUY0U2RjdTZPYTU3UTRFMFZhZWhhM2pMVHB2WmR",
       "category": "Protected",
-      "thumb": ""
-    },
-    {
-      "title": "How Rent Control Leaves Vacant Tens of Thousands of New York City Apartments - American Enterprise Institute",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUlDbTV5QjVBSXdJODRkd1pCbVFjU2p1dllTTkhkQUd3cnBWN294VkFVdVNHOU1MRElFLUxCZ2xUOGdRdm9rdXVNWklFT3lqbmRSbmtPTnZ1UnM3blMzbGU5LXBxbl84M0RDM2pyU0x4VW1kV1JSRzNuU0wtWHhidDlXUDJRVzRqSDgxRng1OE9jNGNNenlQMkhBRktQRThBbVg3SHFYMHVFQ2lO?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "American Enterprise Institute - AEI",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUlDbTV5QjVBSXdJODRkd1pCbVFjU2p1dllTTkhkQUd3cnBWN294VkFVdVNHOU1MRElFLUxCZ2xUOGdRdm9rdXVNWklFT3lqbmRSbmtPTnZ1UnM3blMzbGU5LXBxbl84M0RDM2p",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Survey Behind NYC Rent Stabilization At Center Of Political Dispute",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNczVVeGJPSVB4b1VTNFlpdXNFT0dZRnNncHVucTJZSndiSVNmQ3UzcXBXUW1zNkoyTUJGMExUWTdzTmlWajd1WC1fc2Q5cnZUS3ZpbVl5ZjdOT2pvZ05rSnZDYzg1Vk01NXZGdGc1RXF6MmJsS29KVWdidkpLSHB0Vi1xeE5sRVctbl93TjUwSFhZaEtnaVo5WXc4VXZoM2RVMk80UDdrLVgtbkJKX0ZiMFdTMA?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "Patch",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNczVVeGJPSVB4b1VTNFlpdXNFT0dZRnNncHVucTJZSndiSVNmQ3UzcXBXUW1zNkoyTUJGMExUWTdzTmlWajd1WC1fc2Q5cnZUS3ZpbVl5ZjdOT2pvZ05rSnZDYzg1Vk01NXZGdGc",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -503,15 +152,6 @@
       "source": "Gothamist",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQU19jZlYtOXdxTkNndXVLYlN3UzBXb0FrODgwUUw4cmU3Q3RlRl9yRHR3NWNTYnVfaEhBWUZZd1BubVBFRE1wNzkzMmVpa2hXZHg2R1FUdlFlQjBaLU9zTHk3MUk1UVFfSzd2VzZ",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "Mamdani’s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW80UkVaU0Z0T0RsZ05WQjYtaXZ0aUNDTTY0YjZyb1hSNXRBZXZ2R1djODFteGc4dzBFZFBsVjI2alhzX2pQTjVBQnltN1dLS3YwRXoxLXBCc1ZBU1poaC1SVEhGNG5qX0hvdXZlVXg5djBTRFFoQmJodWpEMXh4SHVlZU9KeWpMRzJVbW94QXNTVDVHUnpUWDFlbE5FV1dhTVM1cQ?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source": "Cato Institute",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW80UkVaU0Z0T0RsZ05WQjYtaXZ0aUNDTTY0YjZyb1hSNXRBZXZ2R1djODFteGc4dzBFZFBsVjI2alhzX2pQTjVBQnltN1dLS3YwRXoxLXBCc1ZBU1poaC1SVEhGNG5qX0hvdXZ",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -578,39 +218,12 @@
       "thumb": ""
     },
     {
-      "title": "New York High Court Nixes Landlords’ Section 8 Search Challenge",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdXA5T2JaYXNLdXVYZGcwNTdkOS13aTRHVVV4WnREMXRIZEFfbS1SQU9VSXJ4U0NuYjhEeF92OGhjb3BQd3dKNGJGaUl6MjFJcXN4OWZLUlNjT2JXc0hEM2V4dHJmb2FzVE1lLWZQQTN4N2E3MEw5c2JoRkJJZ2tUTXB3WktFZkNjTnlPRDUtY3lKMDYyX0FsaXg1bWpMNF9EazEtOV9R?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source": "Bloomberg Law News",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPdXA5T2JaYXNLdXVYZGcwNTdkOS13aTRHVVV4WnREMXRIZEFfbS1SQU9VSXJ4U0NuYjhEeF92OGhjb3BQd3dKNGJGaUl6MjFJcXN4OWZLUlNjT2JXc0hEM2V4dHJmb2FzVE1lLWZ",
-      "category": "Housing",
-      "thumb": ""
-    },
-    {
       "title": "Mamdani joins cities in suing to block Trump’s housing rule for mixed-status families",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNGx0RFFieXdyeE83RFlERWZ4UFJfZVQtdGpZMXRSaEU3ZDItLXBiQWJlTE1NQVN2RklzelEzQ0JSbGdjdDY2V1lHTnNrcDM3ZlNMQXktZVctRFE3Tk5RM2c3RG00R2Y3RFFsdXNZcHpPSzJ5eEdZdnAtWWtNWGVLWVE4cVBRc0RnN055UGhnNDNNV0VKNlQ4MzNSZko0Q01QSGtDM3JqRWZ0cTBhWU5xUEVDSkFlLTBXMU1mUVJ6OXZpNTJUajV4bUoxb1pkR1U?oc=5",
       "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
       "source": "Politico",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPNGx0RFFieXdyeE83RFlERWZ4UFJfZVQtdGpZMXRSaEU3ZDItLXBiQWJlTE1NQVN2RklzelEzQ0JSbGdjdDY2V1lHTnNrcDM3ZlNMQXktZVctRFE3Tk5RM2c3RG00R2Y3RFFsdXN",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "Mamdani warns against allowing rent increases in vacant stabilized apartments",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGJfa3BEdWh5T2JQY3JGUU9LVGlsRmpUUlpyMzNTQTBYWDh1WGU0bTQxZ3RfaWh1X3V4TlotYl82bDBtaWdvLWIyYWJ1dENnVktTb1AwbENJcHZCcHMzSXdHWEJzd2p4Mnc2QXZpc290RDBkR3FqNGdtd3EzRUg4dnN6R09hRXRwbHg3b29UTl9IdnFGN19UblQ0RTE?oc=5",
-      "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "source": "Crain's New York Business",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGJfa3BEdWh5T2JQY3JGUU9LVGlsRmpUUlpyMzNTQTBYWDh1WGU0bTQxZ3RfaWh1X3V4TlotYl82bDBtaWdvLWIyYWJ1dENnVktTb1AwbENJcHZCcHMzSXdHWEJzd2p4Mnc2QXZ",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Mamdani, industry spar over vacant rent-stabilized unit math",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdTliZU1HYTQ1T05yRzAxZkVZN3N0T1ZRWUlBaVRLZnJ4dDkwY0lpVlg3dkNlT1NUcHV1Mk40Q0VTRmdFZE91a1ZTZGJiZWxVYWRmZ1RVc2J3dkpDUWRRUFB2UV9xTXpOVWFQNHVfcXFWdnBFcnI1c1pGZ0F1STU5eXFqSDhlZzBRQWdzMXJLcTZGalVWNXNYTHNXeVpNbDE1Y0E?oc=5",
-      "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPdTliZU1HYTQ1T05yRzAxZkVZN3N0T1ZRWUlBaVRLZnJ4dDkwY0lpVlg3dkNlT1NUcHV1Mk40Q0VTRmdFZE91a1ZTZGJiZWxVYWRmZ1RVc2J3dkpDUWRRUFB2UV9xTXpOVWFQNHV",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -632,66 +245,12 @@
       "thumb": ""
     },
     {
-      "title": "Amid NYC’s Housing Shortage, Are There Really 59,000 Empty Rent-Stabilized Apartments?",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVRnWDd3WngxRUQ4d1k2d2JVYWZ1cDBNal9zaUt0M0ZHX2lHUEExRUhpdC16OVNQUUx6MnVRSzRodGtITUM2NUVSX3N1aE1WampQZVFfWS0wR0phb3o2c3NIRUpmNGt5Z3ZtTHEwY3ktbkdILTZCWXhuQTc0VmFnQkxFSEVLZk9lcmZDWktHTjdyUQ?oc=5",
-      "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "source": "The New York Times",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVRnWDd3WngxRUQ4d1k2d2JVYWZ1cDBNal9zaUt0M0ZHX2lHUEExRUhpdC16OVNQUUx6MnVRSzRodGtITUM2NUVSX3N1aE1WampQZVFfWS0wR0phb3o2c3NIRUpmNGt5Z3ZtTHE",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Jamie LeFrak challenges city to buy rent-stabilized buildings",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbV94QW9VdHpIUmZHZ21jNE9qLW9SejlNeVRYQlVIQmFzdmxBMXBJWTI4MExCeVYxbWpJLVplQ3ZjcWFpQmVkLS1pSzhPYmVJSHNaZXVIVVpjOUJNaVNTSF9RdHhKay1oWFBCUUd6djVlVkREeXpsZFkyQllPOG9sNS1HbEZENHNlbWFQcklZTDUxTjFHOFJsVldGbXJMZVdlRE1mLWRtZ2FpUQ?oc=5",
-      "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbV94QW9VdHpIUmZHZ21jNE9qLW9SejlNeVRYQlVIQmFzdmxBMXBJWTI4MExCeVYxbWpJLVplQ3ZjcWFpQmVkLS1pSzhPYmVJSHNaZXVIVVpjOUJNaVNTSF9RdHhKay1oWFBCUUd",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "Mayor Mamdani, NYCHA Move to Put 91 Homes in the Hands of Public Housing Residents - NYC Mayor's Office",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbFIycmpIaVAwMGVmcjZnTVVfX2RSdTFTVWRINHdEdzMxanpmTGVnOEdWUGRDNnZNY19haGJSN05KYXZ0dnpWdWluSVVoTjRMbDJIcVh2eWpfQ0pCLVR4WEluaW1VNlFKbXI4VThYTndFcEpqeVhRdHNJeEotZ3lfMEJYT0NlemVLbm1ldkM2Vlpkd0hhWk5zbXpnR1N0WHUtMmFQSlRWQTUzb0FnZ2ZXNA?oc=5",
       "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "NYC.gov",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNbFIycmpIaVAwMGVmcjZnTVVfX2RSdTFTVWRINHdEdzMxanpmTGVnOEdWUGRDNnZNY19haGJSN05KYXZ0dnpWdWluSVVoTjRMbDJIcVh2eWpfQ0pCLVR4WEluaW1VNlFKbXI4VTh",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "Rent-Stabilized East Harlem Buildings Fail To Sell At Auction, Leaving Tenants in the Lurch",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0JGN2R6NFZuVU8tNnNBSnJ3ZEhKX1NMYlVEcWZuUHhnblVpQ3A1MWNob2tLdGRxZV82cTZsZzE0TDdrX0FrZE1Ca2pPTEVsRkw3M1hvcUZiZEFVcEJVdU1GS3NraFFCYUl6cnhmb2pGX3BpbkFRbEdiRkdyd0pDMm5ETUdfSFVmYnRZRHVod1BEX05EUWw5NWFqODhjRUpTVXJ4VlNCeGhVZ0hYY0s4VnBWY3o?oc=5",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "City Limits",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0JGN2R6NFZuVU8tNnNBSnJ3ZEhKX1NMYlVEcWZuUHhnblVpQ3A1MWNob2tLdGRxZV82cTZsZzE0TDdrX0FrZE1Ca2pPTEVsRkw3M1hvcUZiZEFVcEJVdU1GS3NraFFCYUl6cnh",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "As 57,000 rent-stabilized NYC apartments sit vacant, a strict new city council bill demands a 60-day plan to force affordable homes back onto the market",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02djlXbkhMNXI5OFZ0YzliNE9KR0FlS1ZHNTJ0RGxmQzNHWXVxTEhTb0RjT1NVWVZpY3A5YTFlRi1ZeUdKeFN6QlB4cmFmNGF6MmE3N05lb1BPRXdSamZPVU56WnE1U0VKZ1lJSEc0Zkk1WEhMb242Wm84cTU?oc=5",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "Secret NYC",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE02djlXbkhMNXI5OFZ0YzliNE9KR0FlS1ZHNTJ0RGxmQzNHWXVxTEhTb0RjT1NVWVZpY3A5YTFlRi1ZeUdKeFN6QlB4cmFmNGF6MmE3N05lb1BPRXdSamZPVU56WnE1U0VKZ1lJSEc",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Mamdani tests new strategy to punish bad NYC landlords in latest lawsuit",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUt3NDQtRl8wOVlsalR5VXJ5bUVvZ1B4V2dkVmE0cVVIVHdYdDNaRnJjNmhLZ3U4V3VUcUFWWjFpTDN5UXdQNWRZWmJaVlVLcmR2eGxObTViOWhUTDJkV2RYekhHZ2k3RmJ5MFpTWlVVZUNpc2FKRzhvVjNnVUNpbXh2TE5sYTJNT1dzT3daLTMzaFdEcGhBX2FQYV9qdVlm?oc=5",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "Gothamist",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUt3NDQtRl8wOVlsalR5VXJ5bUVvZ1B4V2dkVmE0cVVIVHdYdDNaRnJjNmhLZ3U4V3VUcUFWWjFpTDN5UXdQNWRZWmJaVlVLcmR2eGxObTViOWhUTDJkV2RYekhHZ2k3RmJ5MFp",
-      "category": "Bad Landlord",
-      "thumb": ""
-    },
-    {
-      "title": "Mamdani Administration Takes Notoriously Noncompliant Landlord to Court in First-of-Its-Kind Lawsuit, Seeks More Than $10 Million",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRlk4a1EzeXo2c1Y2S2N6NXJmeDktOXh5RDg2S1hiZzM0bG9kR2pERkJKUEoyQm9yQTNtWnc1aktYQlBxSW50eE1lRXl1c3U1czM4a3pGQTh5VmJMYWFtT0NSQWpBeEFBcG5xVWJBQXRlVUZhRUkxcWFkd1VLb0tjYjFzcVo1QUdadDhSME9jZmNpNGpkUkVHLUU5WFl2ZTZGcjgzcHlrcmhsbEFzc1hmNA?oc=5",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "NYC.gov",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNRlk4a1EzeXo2c1Y2S2N6NXJmeDktOXh5RDg2S1hiZzM0bG9kR2pERkJKUEoyQm9yQTNtWnc1aktYQlBxSW50eE1lRXl1c3U1czM4a3pGQTh5VmJMYWFtT0NSQWpBeEFBcG5xVWJ",
-      "category": "Bad Landlord",
       "thumb": ""
     },
     {
@@ -713,30 +272,12 @@
       "thumb": ""
     },
     {
-      "title": "At Stake: Retirees Battle NYC’s Rent Control Trap to Save Family’s Generational Legacy",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNanc1bGNQU1gyODBwV2tOVXQ4aXNvaW5ubUJOelo3NkpIaUxPNDVjSkpVNjUySWJKb05ZX1lFYUl3eEZmbXp1SHBVV0VNUnFVUHRMUWxaZjkwdjlnTm5TazBKT2xwYVBoZDBDU3RiRUMtT2RLekRzWVZ4WF9tS05BSjVval9rMVFEV05xdDZ0T3ZPV2R5ODdRTWstWG56UXY2VVVLaFB0eWk4TG9laVE?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 21:41:06 GMT",
-      "source": "Pacific Legal Foundation",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNanc1bGNQU1gyODBwV2tOVXQ4aXNvaW5ubUJOelo3NkpIaUxPNDVjSkpVNjUySWJKb05ZX1lFYUl3eEZmbXp1SHBVV0VNUnFVUHRMUWxaZjkwdjlnTm5TazBKT2xwYVBoZDBDU3R",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "What Is ‘Affordable Housing’ in New York, and What Are My Options?",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkZsY0tVZkFFbkpTdHU0Y2pQYlh2bkw2a3U5M1gxcmlNeXhFbWJWQ3VRbGV4eDVXZHBjOExqaS1IY2dKYmNNaXFNbk8wS2FzWm0tajFfc04xYm5EZEd1OWtZOG1MTVVIUmtOYkcydW83N1lqY3RoWGhnVVRVSkNOdFBKR0dYMzhRWmc?oc=5",
       "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
       "source": "The City Reporter",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkZsY0tVZkFFbkpTdHU0Y2pQYlh2bkw2a3U5M1gxcmlNeXhFbWJWQ3VRbGV4eDVXZHBjOExqaS1IY2dKYmNNaXFNbk8wS2FzWm0tajFfc04xYm5EZEd1OWtZOG1MTVVIUmtOYkc",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Nigerian-Born Landlord Of Deadly NYC Building Collapse Was Jailed Over Housing Violations",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQWVDVEc5emI5ay15dHdmR0RmVDBkNEZEWjBpWjFmSUZ1UnBsTUlTWENuTWFoZWQ5V1FfbWhPbGdnRXNLWmNGNDlNb1ViUnZnVGF6dExJYzhxZEJNVDJSYXJrUkxYSXhhRC1abFNNOUFyRFB1ZjlqaXhsdzhVZkNkOFh5S2VreUt1b3pwSjJxUjZOblpMSjNZZnZkUkJZOVFLTzEwWlVrSzFWUEtBeXFvbg?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "Arise News",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOQWVDVEc5emI5ay15dHdmR0RmVDBkNEZEWjBpWjFmSUZ1UnBsTUlTWENuTWFoZWQ5V1FfbWhPbGdnRXNLWmNGNDlNb1ViUnZnVGF6dExJYzhxZEJNVDJSYXJrUkxYSXhhRC1abFN",
-      "category": "Bad Landlord",
+      "category": "Housing",
       "thumb": ""
     },
     {
@@ -749,57 +290,12 @@
       "thumb": ""
     },
     {
-      "title": "'Worst landlord': Nigerian-born owner of collapsed NYC building was once jailed over housing violations",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjAxQ18yclN2ZXJzMHpiOXBLc1U1bWN5MWJuZ0RRNngwVVR2UXh3Y2w3a3pZVTlwdVZZczRqYlRQQmctSHFqYkpzTmlPSWwyaTc1a1VBWHlxSnRFbEdiTjdDYmFTeHhrcFhtRDJxZW04b0RNUkZBSGNhbC1aSU11VzkxNWdneW9kejVicEk1RmxxX1BVeVI0V1NleERrRk4zUWJQQ09Lb0Rjam5pRUtiWUlvN0VSRkdKcGs2RGhqUWhaXzg?oc=5",
-      "pubDate": "Sun, 15 Nov 2026 08:00:00 GMT",
-      "source": "TheCable",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjAxQ18yclN2ZXJzMHpiOXBLc1U1bWN5MWJuZ0RRNngwVVR2UXh3Y2w3a3pZVTlwdVZZczRqYlRQQmctSHFqYkpzTmlPSWwyaTc1a1VBWHlxSnRFbEdiTjdDYmFTeHhrcFhtRDJ",
-      "category": "Bad Landlord",
-      "thumb": ""
-    },
-    {
       "title": "Buffalo housing voucher program to accept applications for first time since 2022",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWtvNTVZTWhWTm5Ld0dIM2hkTkxHR3ZTVUNwbE16QkNSTjBLcTJKblNVWjdlbzFhUUk5M0FpanIybGt2RWlvc3EyWjVySTBqZHpCejZPbHFZb2ZYWmE0MmNXUEl5YWlRajcxcnhVWmpjSFNUdXlvNXMzSE93SWpRT2xRaEZzZWV0MDF2S0dxdnQyeW96SFFrZmRwVVo3a2JUd3BaMXk1VQ?oc=5",
       "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
       "source": "Buffalo News",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWtvNTVZTWhWTm5Ld0dIM2hkTkxHR3ZTVUNwbE16QkNSTjBLcTJKblNVWjdlbzFhUUk5M0FpanIybGt2RWlvc3EyWjVySTBqZHpCejZPbHFZb2ZYWmE0MmNXUEl5YWlRajcxcnh",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "New bill would require city to develop plan for 50,000+ vacant rent-stabilized units",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeFRBc1FyaU9DZXI3ZEYtNnplM2pqWWp0emNYTW40NGs4NnFWZ2YxQU9wZTA1Um90MExJQlJFdW1EcHNsLW16dmhDSkVnalRYQ1RNRlF1TjZVY3FsQXJCc3IyaUVveEpMLV81OFJBdXdXUFcxR0lqMWlTMXFXRUxHS1JwYXlzeXdzX0tQbWxtUXVqY2tLaFp2eFRkbE5BbFNf?oc=5",
-      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "6sqft",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNeFRBc1FyaU9DZXI3ZEYtNnplM2pqWWp0emNYTW40NGs4NnFWZ2YxQU9wZTA1Um90MExJQlJFdW1EcHNsLW16dmhDSkVnalRYQ1RNRlF1TjZVY3FsQXJCc3IyaUVveEpMLV81OFJ",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Policy Pro: Council seeks to unlock thousands of vacant rent-stabilized units",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMVNZOWQyWm85R3pva3NwR2pwWnRma3lVZ0NRQzJwRFNsMjIwOUJ0TUhQSEU2Y2h6STNoM1MzaW5JdHZkdTB2Tl9nWmV2WTFQdkVmRXlaMloyTHQxbnlIYlAwMllBRHh0MTBfQXhnalpONEsxSXBDN0xkMXlyNWEzUGQzVzZwakw2UEpvaUEyMEMwZ2dHR05GbFA1ZHZoaEdzZjN3TW9CSmpUdw?oc=5",
-      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMVNZOWQyWm85R3pva3NwR2pwWnRma3lVZ0NRQzJwRFNsMjIwOUJ0TUhQSEU2Y2h6STNoM1MzaW5JdHZkdTB2Tl9nWmV2WTFQdkVmRXlaMloyTHQxbnlIYlAwMllBRHh0MTBfQXh",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "REST in peace: Why this rent bill must die",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQXJVMkxpWUp3QkZVMEV5Z081SC1vaUR3WjkzemZaNUpMd3VkOUc3TEhsUWdIUDlHUmdpeGQyWkFNY0Y2RnlZMGdGaVNtTE9jSGRVLW1yWXV2akx2UHMwVHRjcjVXdTZKRVNxeXVFQnFsWXRUeDZSaUIxeFF5bkNGckhldzBUSE11WkF0LS1BNHNaNUNoNnNoR1FuU1dPVkU?oc=5",
-      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNQXJVMkxpWUp3QkZVMEV5Z081SC1vaUR3WjkzemZaNUpMd3VkOUc3TEhsUWdIUDlHUmdpeGQyWkFNY0Y2RnlZMGdGaVNtTE9jSGRVLW1yWXV2akx2UHMwVHRjcjVXdTZKRVNxeXV",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Council demands a plan for New York’s 50,000-plus empty rent-stabilized apartments",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT2l6aEFGOWM1LWtMNm9ORm95ZVljNGtaS2ExSHcta2ZJVHVIOFBxNnBGTGhHWFpLU2ZrZ213ZnMyQTZieUFONUx4SkFFWXJxbERXSHJvTnRrbUlfYlpWYlcydHJFeUFnakM0Y0dTUEo4LTVlaFhURUlpUW1kelY2OTVBWDBacml5Zk9mM1N3Q2dHcjFOdnRkTTJXZUx6QQ?oc=5",
-      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "Crain's New York Business",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPT2l6aEFGOWM1LWtMNm9ORm95ZVljNGtaS2ExSHcta2ZJVHVIOFBxNnBGTGhHWFpLU2ZrZ213ZnMyQTZieUFONUx4SkFFWXJxbERXSHJvTnRrbUlfYlpWYlcydHJFeUFnakM0Y0d",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -812,66 +308,12 @@
       "thumb": ""
     },
     {
-      "title": "Opinion | The bill for New York City’s rent regulations is coming due",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcF9tR3pmQ1oyTnBZZjBPVXl1dWMxcDFuMW5tVGJSNi1rSUZJd2FqczJldkptakI3Snk2V3VNR0hiajVrNE96QzBITlZqOWNvU09SakRkc1NfYmI1ZTVtZjc5RzVEc3NxZVoxb3JTUlU1UW0ydTlTV29sOWt1aGNBRFBoa2pYUlNIelBxRXBzVGJialo3ZkFoOFk1U2dSYjQ?oc=5",
-      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "source": "The Washington Post",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQcF9tR3pmQ1oyTnBZZjBPVXl1dWMxcDFuMW5tVGJSNi1rSUZJd2FqczJldkptakI3Snk2V3VNR0hiajVrNE96QzBITlZqOWNvU09SakRkc1NfYmI1ZTVtZjc5RzVEc3NxZVoxb3J",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Is the Rent Freeze to Blame for Distress in NYC’s Rent-Stabilized Housing?",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjBFY3JVRFZQRWN4ZW9kclQ3WVVTSlhXcXE5ZEJhYUJWX21kbkJ0Yzd3bHhhUjM5WFRxZDN0djZSYnJ6dTB2WHNYd19xcUNlVmp5MEp2SDJ4ZHlCcm1OY0NwVXBxbjNOUFpKNU5vUUlhbUpKUGJzZ3lPNGphbV9MaUF4ejBtdjFTR2VWTVBB?oc=5",
-      "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "source": "Fiscal Policy Institute",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjBFY3JVRFZQRWN4ZW9kclQ3WVVTSlhXcXE5ZEJhYUJWX21kbkJ0Yzd3bHhhUjM5WFRxZDN0djZSYnJ6dTB2WHNYd19xcUNlVmp5MEp2SDJ4ZHlCcm1OY0NwVXBxbjNOUFpKNU5",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "The bill comes due for Mamdani’s rent freeze",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2d1X01hWTNBWFlteGREQ09rZHRSekhLZ2V4dWVla2hlelFjTXp3dE0tVTF4YVo2T2tBZFpsR3QzaHZsZHNnYWhjaHdubTZFaFlTaXJYTG5FVXJYd1FkMWZPRlZSVVVlMUdhY3FScTFIZUFteGdZcExRTFNNR01jTlVTTDR6cjJSRmZyOVVvUlhnZjBGVTZWLVRPR0xxUQ?oc=5",
-      "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "source": "Washington Examiner",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNX2d1X01hWTNBWFlteGREQ09rZHRSekhLZ2V4dWVla2hlelFjTXp3dE0tVTF4YVo2T2tBZFpsR3QzaHZsZHNnYWhjaHdubTZFaFlTaXJYTG5FVXJYd1FkMWZPRlZSVVVlMUdhY3F",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NY Dirt: Not just Fannie and Freddie, it’s “everyone”",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTnVGREZYbmMwWHViNzUxaUJESHpGRDkwMUZJaGxqajQ4V0g3MWhvdG5Nd09ZUl9QWWpPWkU5aEItR1VLT0Y1STdiYUt4U3FVREhsU1lQMjVfb2UzcEQzOTA2YmZKLURQWWtMS3lZZElsR3F4d0NvWkIwX20wV3o5Q0NfdjRGUzVJMFcydkZiSnVSaXQ0eFRCSjFONjRSWDlnYjdj?oc=5",
-      "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNTnVGREZYbmMwWHViNzUxaUJESHpGRDkwMUZJaGxqajQ4V0g3MWhvdG5Nd09ZUl9QWWpPWkU5aEItR1VLT0Y1STdiYUt4U3FVREhsU1lQMjVfb2UzcEQzOTA2YmZKLURQWWtMS3l",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "HUD’s Mixed-Status Rule Nears Finalization, Threatening to Separate Families",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTU5SVQ4VnJlZVpqNUJfN3ZYdzNMQ3hkNWFRZGlPM1pROUE0cUZkM0pfcDVRdXpISi1rbVp2WWw1SDdSWF9zVGtGaDFjMFRSd09jczctYkdGQ3VIczk3eE5RLWRjTVZQeWVfdklkRzhSUGpVTjg3Tnh1eU4wRXZESFZiaXI3LUg2QmlnalNaMGNoa2lxUmJ5aEtOQWp0MlhOd180NjI5aS1mVHBFbHhwaw?oc=5",
       "pubDate": "Thu, 05 Nov 2026 08:00:00 GMT",
       "source": "Shelterforce",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTU5SVQ4VnJlZVpqNUJfN3ZYdzNMQ3hkNWFRZGlPM1pROUE0cUZkM0pfcDVRdXpISi1rbVp2WWw1SDdSWF9zVGtGaDFjMFRSd09jczctYkdGQ3VIczk3eE5RLWRjTVZQeWVfdkl",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "Fannie, Freddie Reportedly Tighten NYC Rent-Stabilized Loans",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTRxTk5mUGh5UHVsUEhJNEw5N1ZlZWUwbzZldWF0WDlPakRZTkxkRkROVElTM2dpM191c1Bob1p5S2Uya1FKc3U3UkhWVlZOQWsxMEwyTlRhYnAtd05SYWpZQi1jaEwxejFsUDQxYUM1YzFTM0FiQUtJUUxqcXRBWXB6S1NlaGxVNE5ybHJGRHQ3ZWFUYVJWMjcwd245N1V1?oc=5",
-      "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
-      "source": "Yahoo Finance",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTRxTk5mUGh5UHVsUEhJNEw5N1ZlZWUwbzZldWF0WDlPakRZTkxkRkROVElTM2dpM191c1Bob1p5S2Uya1FKc3U3UkhWVlZOQWsxMEwyTlRhYnAtd05SYWpZQi1jaEwxejFsUDQ",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Why Claire Valdez Wants Universal Rent Control",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbVNQS0gwRmtEbjhMcDlkaHE0aUpzUGE4QjNQbFlGTFd1TW8yaUZ4cHJQX2c0bVJlVkxqdU1kSktCZ1pqQmVQVFUwendqeHh6TTdIam53OFU4d3hHdFR6RnBfTGZKbE5CYk1HcXo4TjhsQ243TGNqdGJZSmlTcE1Da081UDhfejN2TjZKYXprVGFOMFB6OHc?oc=5",
-      "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
-      "source": "Curbed",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNbVNQS0gwRmtEbjhMcDlkaHE0aUpzUGE4QjNQbFlGTFd1TW8yaUZ4cHJQX2c0bVJlVkxqdU1kSktCZ1pqQmVQVFUwendqeHh6TTdIam53OFU4d3hHdFR6RnBfTGZKbE5CYk1HcXo",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -884,48 +326,12 @@
       "thumb": ""
     },
     {
-      "title": "Government-Backed Lenders Tighten Mortgage Rules in Response to Mamdani’s Rent Freeze",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWJvSFotOHVlblQ2RzJYWEJnSWdTWS1qY0VVNUluSWduWDA5bk84Q3Jqa2lMR09yY1Exc2FfMUJRZ0pSR0J5NVpZTW9kRVAwVE9WVFhfVEJBS1RFYTRjR2dTVmttTE1sWjZmVVM3X0hERnl0YmRSWW9lMkcxNThnbXBkLWdaNTdBWkNuVWNjakdTaUJsV3VKdUdpS3k?oc=5",
-      "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "source": "The City Reporter",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWJvSFotOHVlblQ2RzJYWEJnSWdTWS1qY0VVNUluSWduWDA5bk84Q3Jqa2lMR09yY1Exc2FfMUJRZ0pSR0J5NVpZTW9kRVAwVE9WVFhfVEJBS1RFYTRjR2dTVmttTE1sWjZmVVM",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Rent Freeze Scaring Away Government-Backed Lenders",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejVFZ21jVTFYX216cXE2RVR1Z20yOFI5QVkxVmZ4Q2RaRzRFZjBOOFNJdFZxc0pDSXVhVkpvQjN0aHk0bk5JTTRFblJad3FsblNwSE4tME9ZdVFHSlltNzBENUpicGEwdS0taGVXaS1vb1ROUGFUdFBiWDdmRHRXV3VSa05CM184aTI2M1ZOWExqdjBaV2ZYRE8yNA?oc=5",
-      "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQejVFZ21jVTFYX216cXE2RVR1Z20yOFI5QVkxVmZ4Q2RaRzRFZjBOOFNJdFZxc0pDSXVhVkpvQjN0aHk0bk5JTTRFblJad3FsblNwSE4tME9ZdVFHSlltNzBENUpicGEwdS0taGV",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "From the Frontlines: New York City’s Response to the AIDS Epidemic, 1981 – 1996",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWdLaVh1UGVRYkNsR1Y4b3hWSE93ZE5sSW1QRkxRRTJGaXVRZ2VnVGs5MTU1ZV9KOU1ySXZlVHpDWlVVSGpoYS1zRG1Oaml3WWxITHkxc0xuNS02clQ5Slp3Sy1UbTlPNGM2aVBwbGJqbThkaFVhWHNMbEJ2cmRrZmhrYjQ2QVBxQXhwdTNLZXBVLUtFSHZMamoyWGw2alpfWTdLYVVDVnpwOVZBamNSejFoSQ?oc=5",
       "pubDate": "Sun, 01 Nov 2026 04:58:30 GMT",
       "source": "Village Preservation",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWdLaVh1UGVRYkNsR1Y4b3hWSE93ZE5sSW1QRkxRRTJGaXVRZ2VnVGs5MTU1ZV9KOU1ySXZlVHpDWlVVSGpoYS1zRG1Oaml3WWxITHkxc0xuNS02clQ5Slp3Sy1UbTlPNGM2aVB",
       "category": "Protected",
-      "thumb": ""
-    },
-    {
-      "title": "COPA: Another nail in the coffin of NYC’s rent-stabilized housing market",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzFFSHA4LVgwdnI5a29NUlNGLUFKMk9EZHlfYUhlVW1NaVVRRy1fMmVzOTJac1ZTOUNJUlF2c1UyN3A5dnVEdVFTSkZ3UnZxUi1DdEJXRi12RzJFcF9YSmtEX3EwMkRLV1lwVXVUblJrcTdpNGl5dTdpeEljd3NPWVBtR1lDU29teGIyTVVHaVVqRndDM3ZFYzNwVUl5ZjhxYkxQeGFR?oc=5",
-      "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzFFSHA4LVgwdnI5a29NUlNGLUFKMk9EZHlfYUhlVW1NaVVRRy1fMmVzOTJac1ZTOUNJUlF2c1UyN3A5dnVEdVFTSkZ3UnZxUi1DdEJXRi12RzJFcF9YSmtEX3EwMkRLV1lwVXV",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NYC Rent Freeze Faces Court Fight as Landlord Costs Climb",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkFhblVIYktjcHRZUHQ0Y3dUNDZ6eklEcy1YakdhLUtnOFRTWG1kQkQ1dnBoYVk1UnNlSFQ3cTk1OElmWmhtcENRN0QzUjgzZGcxb1NGYTdDc0hmRmY5azFwR2h0aG95X2JNZFF1d2FtOUE1bC1BR2ZsVllfQzZ2U0tuMjNqVzBJ?oc=5",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "source": "Yahoo",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkFhblVIYktjcHRZUHQ0Y3dUNDZ6eklEcy1YakdhLUtnOFRTWG1kQkQ1dnBoYVk1UnNlSFQ3cTk1OElmWmhtcENRN0QzUjgzZGcxb1NGYTdDc0hmRmY5azFwR2h0aG95X2JNZFF",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -938,30 +344,12 @@
       "thumb": ""
     },
     {
-      "title": "New York City rent freeze takes effect: Which tenants are protected through 2027?",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXhMYjU1ZWhsejFIN3p4RW1jUldKYm51d2x2LThBaDRFOEFnTVpLQUVySnhQUktwaS1rbXBkYkZtRkVUTjR3T092c19oZ1BNTUtzM0RSZzJZSU5FVUhrQmItN2x5dmV2cHk5T19NTS01ODF4OHd3QTV4WXVxX1dQRmd6OWdEbF9DSzR3ckdOQWd5V1lyZzE3cHpUUldpeWtRbXdMdzI4aU81RjFVUTFZUGtNMG5MXzA?oc=5",
-      "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "source": "El Cronista",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXhMYjU1ZWhsejFIN3p4RW1jUldKYm51d2x2LThBaDRFOEFnTVpLQUVySnhQUktwaS1rbXBkYkZtRkVUTjR3T092c19oZ1BNTUtzM0RSZzJZSU5FVUhrQmItN2x5dmV2cHk5T19",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "Their Buildings Are Set to Be Demolished. They Won’t Move Out.",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc1VvQ1BsdDJ3cC02T3I3bTRHT1BOUW9la0hXWkRtcklsZHFodkFfbU9QR0cxWFZ1MnFwZFZ5TTlBVm1qMm5xQW9UMkQ5ekw4MXhfZmJmX0YyNUtuWnhnSXpoZ1JDQlI5Ni1wNF94dWJUc0dSTXBBdUduc3pBMTllYUxjY01EU0FpZ2Q3U0ZEVXFfWVBZTFZTUjNDdXpCQQ?oc=5",
       "pubDate": "Sun, 25 Oct 2026 07:00:00 GMT",
       "source": "The New Republic",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNc1VvQ1BsdDJ3cC02T3I3bTRHT1BOUW9la0hXWkRtcklsZHFodkFfbU9QR0cxWFZ1MnFwZFZ5TTlBVm1qMm5xQW9UMkQ5ekw4MXhfZmJmX0YyNUtuWnhnSXpoZ1JDQlI5Ni1wNF9",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "Listen up, Slumlords: City Council Introduces “Worst Landlords” Database",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS290WDlLUlBBTGxNMkF2by1rM2g5eVhnSW1kMTBLaHg4bzliSnpOTG9hWmZNX1c2WlFzbnNxRHNGWGY2YWZMMHplUExCQ1RlajV3dVRTQTFfQXN0WWxqTmJhLWExRF96SGY3VTJjak1fYjN6OV9kZkxScDJLMzd0UDBicUdpQ2JsZmJRUWlGMUg0Z2VDUk1ZRw?oc=5",
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "source": "Caught In Dot",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOS290WDlLUlBBTGxNMkF2by1rM2g5eVhnSW1kMTBLaHg4bzliSnpOTG9hWmZNX1c2WlFzbnNxRHNGWGY2YWZMMHplUExCQ1RlajV3dVRTQTFfQXN0WWxqTmJhLWExRF96SGY3VTJ",
-      "category": "Bad Landlord",
       "thumb": ""
     },
     {
@@ -1001,24 +389,6 @@
       "thumb": ""
     },
     {
-      "title": "Opinion | Tighter Rent Control Robs New York Tenants",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWQ5NEQwdXNCUzFaeU1TNW92VFNIdTdxQnN3emJXY3NKSFN4R3ZfV2RjYUVmSEVLQUFJbGJWMnRBQXR4YzJsYW82dTN2aWxrVFRrT2VvS0U1UEYzV2psVUhrU04yNzVDRUtUbFJOSXF4VXptOUMzZVdIbnkwZWJEZ19iLWVndw?oc=5",
-      "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT",
-      "source": "WSJ",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWQ5NEQwdXNCUzFaeU1TNW92VFNIdTdxQnN3emJXY3NKSFN4R3ZfV2RjYUVmSEVLQUFJbGJWMnRBQXR4YzJsYW82dTN2aWxrVFRrT2VvS0U1UEYzV2psVUhrU04yNzVDRUtUbFJ",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Everyone gets an increase, except these building owners",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQk5hQXZYNkxqa1YwenlYWnJ4NFFxb2dNVzRmblV5ZDRCQXFVREpwM3pGYnFwS1dEOVBITlg3RUMtSTFaQ000dm05NDFYazlTNDFzQWdTRFFQTW9DaEJsSnUtTWR4Mk9abTBqaWhTMUE3Z01wQ2JwN1VDYWE3RU4wVFBUQm1FWXhDWjljMjBlSkdnSkpDWGZ1OG5TbTFfYmVjcmgzN3NR?oc=5",
-      "pubDate": "Sat, 17 Oct 2026 07:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQQk5hQXZYNkxqa1YwenlYWnJ4NFFxb2dNVzRmblV5ZDRCQXFVREpwM3pGYnFwS1dEOVBITlg3RUMtSTFaQ000dm05NDFYazlTNDFzQWdTRFFQTW9DaEJsSnUtTWR4Mk9abTBqaWh",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "Work Requirements and Time Limits on Housing Assistance? Those Who've Tried It Urge Caution.",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmRCX1h3cXlXOG5PUWgyMkdxcnBrSHoyY1NSM2FrUU00V2tGMHJFSGctQ2VkWnM1b185TmNSYWQ2QmZzNU1HVERSOEpuN1Z3UTRxbEFkSkFPQ1d6R3RDcThHaGc1RkRoRkZBb2xJSWF6M2NIU3NMS1dDNHE2U2wtZlRxVTNxS0RpcEdkWTVGcVd4MFdsanBkUllHNmhRcmJPQkpBOV94N1YyVEo0ZTZKYVk3QVhuQkdTZ2NnbzdTTS14U1Nq?oc=5",
       "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
@@ -1037,15 +407,6 @@
       "thumb": ""
     },
     {
-      "title": "For The First Time In NYC History, Landlords Can't Raise Rent On Two-Year Leases, As Mamdani's Rent Freeze Hits 1 Million Apartments",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSmVURW1UdDEybGJNczlILXMxWTNLZ1NjNzB1YzVZd2RaV3BBNWxUQ0czY0hoT0ktdjRFNVJBWmVUc1c2SFRYRzgwVThfVENzOFBvcTkxNnNOMWZISWpGOWh4RXRVMzFfVDVJWFFIM3JUM1FXOUxhQXVqdFNLYUdFNFMtY2FfZUg1YjJPbC1MeHVXdG1teTlxU3Y2Q2s3QjYyb2VCVE0ycXlHMXVCUE9uVWRJbFhSdW5KbjhLc0tDdUJfT2RUX3d3NVdOM19PbFFaOHJBSkI2MndWbDcyeXAtaVViRGxOVFNlaHVFOUdHbWJfMDJnWFR2bm1adnNpcDQ4Q0E?oc=5",
-      "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "source": "24/7 Wall St.",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPSmVURW1UdDEybGJNczlILXMxWTNLZ1NjNzB1YzVZd2RaV3BBNWxUQ0czY0hoT0ktdjRFNVJBWmVUc1c2SFRYRzgwVThfVENzOFBvcTkxNnNOMWZISWpGOWh4RXRVMzFfVDVJWFF",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "After Trump defunding, thousands losing rental assistance in NYC may finally have relief",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeVgxNDRUaGg5Z2VVUWRpYmEwME1lR1dKbU1LMXNtM1Bnay1jRFJ4NkY0VjRxdlF0Yy1WTm1Pb1pkYklnTkNKcExDazlhZDgwY2VObEtzRGlxZDVXVUNnY0FwaFhXd2xNM2ZmZ0wwa182NnlGdGZia29NZVhzTC1TZmIxWWR5Y2xULUJNUjVoU2dtaU4zSjRZM3BwT3I2Z0pfczA1TFVFTXU4b2pDaXFiZEQ4SDA?oc=5",
       "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
@@ -1055,84 +416,12 @@
       "thumb": ""
     },
     {
-      "title": "AvalonBay sued over alleged $40M overcharge of rent-stabilized Brooklyn tenants",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0h0WVowVGtXVTAwNEVpblVfQTRLNEdrMnZWVGlHNnFKZkt5UDBnczVHQUU3LUpSMy0xejBfZTN4blpKdWFCQUNqZmRod3l4Y0VNeU5sQmQyVlFJRURpTnI2c2RGeTA1dUd4bjlRZE1KRFc2aFcxUy1ZaHVhZnZTTHVJTHJ1VW9wYkhnTjYxQTd1QjBpenk2TFZCUzRzU3lIT09n?oc=5",
-      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "Crain's New York Business",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0h0WVowVGtXVTAwNEVpblVfQTRLNEdrMnZWVGlHNnFKZkt5UDBnczVHQUU3LUpSMy0xejBfZTN4blpKdWFCQUNqZmRod3l4Y0VNeU5sQmQyVlFJRURpTnI2c2RGeTA1dUd4bjl",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Rent Freeze Kicks In For Stabilized Apartments, And What Else Happened This Week In Housing",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3N2UmVGMTV4OWJTWHFjaEw2bGx2bWE1NHl4ZnJZb0lSV0RBazVjVnd2Smp0U3VobzhMOFhJZ0hsTVhlY0lrSXREc2pyQ2xKUnE4WVMzamFTSVljMkNxMVd6Y2ctOHc4UkhtZmVGUk91RzZONkZJT2xVRGpzQndwdGNIQ3h2empuT2NQb2FDMF9HdWlOcFFVbkdqbEJJZDFJM256R0ZXazRnVDZxaXhLVU8tOHo?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "City Limits",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3N2UmVGMTV4OWJTWHFjaEw2bGx2bWE1NHl4ZnJZb0lSV0RBazVjVnd2Smp0U3VobzhMOFhJZ0hsTVhlY0lrSXREc2pyQ2xKUnE4WVMzamFTSVljMkNxMVd6Y2ctOHc4UkhtZmV",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Two-Year Rent Freeze Takes Effect for Two Million NYC Tenants",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFZGRjduaXZlSm1NUmpRckUwRUVvWlpoN3A5ZjV3WTY1YWo3cFBFXzlucTkyR09qLU9zSUxVVE1kSVBVREtyRXFFTk5lLW83Umhna0wzaG1tVmo4bVpRTEZvZGNHT2cyTEczclVCLXVITFZvb3F3V0FpYUt2cjN6WGR2NklydU1wclhGekp0Q0hfT2dyalNhOWZSMlZ3ZFc5VGJHNE0zQkFEOXY2M1VkUElxbw?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "BKReader",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFZGRjduaXZlSm1NUmpRckUwRUVvWlpoN3A5ZjV3WTY1YWo3cFBFXzlucTkyR09qLU9zSUxVVE1kSVBVREtyRXFFTk5lLW83Umhna0wzaG1tVmo4bVpRTEZvZGNHT2cyTEczclV",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "New York Cracks Down on Landlords as First Rent Stabilization Settlement is Reached",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNREtHMkIwX3RhYjJqSmx3QU9Jbkl6cks1TVh4QkV4a3lTa3NSWHZwZDlFVGlaeXVITk9SQ2JqZHhqX1lMeGZIVHBjd3EwLTk1UU5uRVRMR3V6WkkzZDF0eEM2WmRuSHhoZlNFQUhKcUV1SVlyTWFibTJqVWQyeHJETWc3ZHVfWk12WTN2SFk5TQ?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Yahoo",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNREtHMkIwX3RhYjJqSmx3QU9Jbkl6cks1TVh4QkV4a3lTa3NSWHZwZDlFVGlaeXVITk9SQ2JqZHhqX1lMeGZIVHBjd3EwLTk1UU5uRVRMR3V6WkkzZDF0eEM2WmRuSHhoZlNFQUh",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "New York landlord to return all Crown Heights units to rent stabilization in first state settlement",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSUdFS041c0J1YUhXMFVWWWwtSWR0NXBuMWVfWEdvY2sxSmswZHBuRC1VampWVUQ3QVhqRDdMNmdHM0JTVGRTSGJSYUZaQ2NoNTV0V0xpdjJqdHNwZmRXUGN5SXVBZU5ZdnJ5Y1ZhREtwUXkzRjNQU2UxazhnY2tlNzBteTJveFc1LU9fVzBVcmNjZw?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Yahoo",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQSUdFS041c0J1YUhXMFVWWWwtSWR0NXBuMWVfWEdvY2sxSmswZHBuRC1VampWVUQ3QVhqRDdMNmdHM0JTVGRTSGJSYUZaQ2NoNTV0V0xpdjJqdHNwZmRXUGN5SXVBZU5ZdnJ5Y1Z",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "As NYC rent freeze takes effect, a legal battle plays out between Mamdani and Mastro",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ0d2dEFmWW80Wi0ySXVGNUQ2SVJXX0lHZUV3ZDVMdnBrUk1YalpIa0RmMzhYZXRhcjVwVjQ5YlhpbEVUX0pzUUZMNlNibTlUS0F1UG0yYkdiRHVUY19vTFd6LTFqTUFqaEwxTnd0V1pBdFJZZ3pmSTNiUUNQb19FalpjYkFyM0p1WUpsVm9FZS1WY2hoODJaZXlmV3hoZ295YUFOMWlZOVBzWkRJZnBaX0pWbm4zVXUyLU5Qa3luSmZ5dXFoR3BMMUoxcWttY3g0?oc=5",
-      "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
-      "source": "New York Daily News",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ0d2dEFmWW80Wi0ySXVGNUQ2SVJXX0lHZUV3ZDVMdnBrUk1YalpIa0RmMzhYZXRhcjVwVjQ5YlhpbEVUX0pzUUZMNlNibTlUS0F1UG0yYkdiRHVUY19vTFd6LTFqTUFqaEwxTnd",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "NYCHA Breaks Ground for New Senior Apartments on Public Housing Land",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjJmam1XMzhrekJ6ZDd1Mnl6aldwMU5xclVzVWtZUmh2Y1NQZk9NcDdtdk5PTGNDUEJfT01VNzRlbWwzanFTcFMzOUdURzNRX2hzVmxsUWhJdXA0WmVpWXdPdldQeHdNLUVUWEJ3UUx4d3FwdVFVMG9zSk10Y2p1TVZaWWJhb09oV1lrU2VRbmhmcTB3QjVr?oc=5",
       "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
       "source": "City Limits",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjJmam1XMzhrekJ6ZDd1Mnl6aldwMU5xclVzVWtZUmh2Y1NQZk9NcDdtdk5PTGNDUEJfT01VNzRlbWwzanFTcFMzOUdURzNRX2hzVmxsUWhJdXA0WmVpWXdPdldQeHdNLUVUWEJ",
       "category": "Protected",
-      "thumb": ""
-    },
-    {
-      "title": "Lawyer suing to block NYC rent freeze tried swaying previous board vote, ex-chair says",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT3pzQjQwaUx3bXdQVk9ESC12YWlKQmxDclpJX2Q5NF9YTDlNZmU2M1hPSXpTdVpaMnpoM3JIdnUzOHpFZGxGWVd3TlRFckZZY2hkYVVuRG1zQzRZcHZXaC1fRWFWelFfY2JwLVp6a1ZjSmZPOUlFdGs1ZnA2MF9rRDA1Ql8wOEF4R1JzeWtjd2VDWmtvNmQwdVVUZm5EVTNKeDZwak1MTjhEQmF0UEx2OGxKT1ZFTW5VVmFIS2V3cw?oc=5",
-      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "source": "Gothamist",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPT3pzQjQwaUx3bXdQVk9ESC12YWlKQmxDclpJX2Q5NF9YTDlNZmU2M1hPSXpTdVpaMnpoM3JIdnUzOHpFZGxGWVd3TlRFckZZY2hkYVVuRG1zQzRZcHZXaC1fRWFWelFfY2JwLVp",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "The Rent Is Frozen. Heating Costs Aren’t.",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzcHU0NDMyTXdITFlhWWRTaWN2YW5pRzZPdklrWTZoOWV6Q3hTeUVMNGR6SW5wc3JCdGRRSjRnVDBTS1Vsa3FwQ2VmZVM5WFU2LTdHUXlVUTZ5UVJhZHhTZ3pJR3Q4ckpZWjItMlcxT3NfRHF1QUE?oc=5",
-      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "source": "City Journal Substack",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBzcHU0NDMyTXdITFlhWWRTaWN2YW5pRzZPdklrWTZoOWV6Q3hTeUVMNGR6SW5wc3JCdGRRSjRnVDBTS1Vsa3FwQ2VmZVM5WFU2LTdHUXlVUTZ5UVJhZHhTZ3pJR3Q4ckpZWjItMlc",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -1154,48 +443,12 @@
       "thumb": ""
     },
     {
-      "title": "Brooklyn landlord will return Crown Heights building to rent stabilization, first deal reached under new program",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVllkQnBILVd1YWRhRFdrUlZVVU1zWFlRZU85SmlQOGZPR04yLXp1eGUwU0txa2lHQjloMUM2TWpLNUlLTXF1STl3aWlSb0ZiTzRjb2t5QlloQlBhNTk3eWV4Znc0QVJpb3NsUGp2SEZnWVdZb1FzRjgwTG5kMXRrRVlsSHg4STZVenh5ZnpKc0N2b185RWtycGVTakpWZFRDS2hjSmlPOUNFbkZKRDczRXlOVnl4bzRVN1BZS0hjWjRQbU5vTnBSUzhNWUJ5Y28?oc=5",
-      "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "source": "6sqft",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPVllkQnBILVd1YWRhRFdrUlZVVU1zWFlRZU85SmlQOGZPR04yLXp1eGUwU0txa2lHQjloMUM2TWpLNUlLTXF1STl3aWlSb0ZiTzRjb2t5QlloQlBhNTk3eWV4Znc0QVJpb3NsUGp",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Crown Heights landlord must restore rent stabilization to units under AG settlement",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0U2NjBLVE9SbnJjMVV5c2ZXTmVHS0JfcW0tN2paTWlxWkotak8wQ2FOYjhGZTB5eGx1UFAwNEdOajg4T3R3ZkdjelRJUDZrbHFOekJhZk9Nd2dfX0hQM2ZDSGRkNWJQdUlLMzJXVlhNMnlpbVZHUHBET1JjTDItZTVhVS1WSXRhZDVVbXF3ZGFyZTJOVFk4S1dHVzNmT3h5a3BlS1hXWTU?oc=5",
-      "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "source": "Crain's New York Business",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0U2NjBLVE9SbnJjMVV5c2ZXTmVHS0JfcW0tN2paTWlxWkotak8wQ2FOYjhGZTB5eGx1UFAwNEdOajg4T3R3ZkdjelRJUDZrbHFOekJhZk9Nd2dfX0hQM2ZDSGRkNWJQdUlLMzJ",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "NYC’s Rent Freeze Program for Seniors Explained",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Cdy1XM0lVeThMaDVfM2JOWjR0b1hBYXRUWFRsejZSLW1PQ1pxanBBMTV1cGxjNm9ZYl84cUs4d2cyUTY5Y0hJazdSWWtkU3cxbzkyYThHaVptS0swVWhidVdrWE42VjlCRzlIYg?oc=5",
       "pubDate": "Mon, 28 Sep 2026 07:00:00 GMT",
       "source": "Documented",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5Cdy1XM0lVeThMaDVfM2JOWjR0b1hBYXRUWFRsejZSLW1PQ1pxanBBMTV1cGxjNm9ZYl84cUs4d2cyUTY5Y0hJazdSWWtkU3cxbzkyYThHaVptS0swVWhidVdrWE42VjlCRzlIYg?",
       "category": "Protected",
-      "thumb": ""
-    },
-    {
-      "title": "#753: Why 60,000 New York Apartments Sit Empty in a Housing Crisis, with Kenny Burgos",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTTNjUm1NSnZieks0aG5QUWNoVGF6V00xMGRnY3lzUFR5R0VtSENkQTdLS1FIdHIwejdFcmt1T1lFalhXUzlPZk4zRUs0TGlQbERTbGVNZnZaNXpkMlJOR2ttdUxLbThLdzQ0Mk9UQUdmbHV1VUE?oc=5",
-      "pubDate": "Mon, 28 Sep 2026 04:38:29 GMT",
-      "source": "Afford Anything",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTTNjUm1NSnZieks0aG5QUWNoVGF6V00xMGRnY3lzUFR5R0VtSENkQTdLS1FIdHIwejdFcmt1T1lFalhXUzlPZk4zRUs0TGlQbERTbGVNZnZaNXpkMlJOR2ttdUxLbThLdzQ0Mk9",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Rent Freeze to Stay in Place For Now as Judge Holds Off on Decision",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmhwb0pxZDVKSXEtY2tqQmp5MEtlYUtBNGI5WjAxdXU3X0FWYmNRSWxiQ2VXdEhqQmJPdDdNdXRHTlRnVjJqU2daeExmbXRvRUJfWl9PbGJrMjluamZDMHB6WEJfS0tPSnJBSE5uT2pkNnJGT2d0VGZtNTNOMkE2Qkt6X1JEWUVTcGtvdw?oc=5",
-      "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT",
-      "source": "The City Reporter",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmhwb0pxZDVKSXEtY2tqQmp5MEtlYUtBNGI5WjAxdXU3X0FWYmNRSWxiQ2VXdEhqQmJPdDdNdXRHTlRnVjJqU2daeExmbXRvRUJfWl9PbGJrMjluamZDMHB6WEJfS0tPSnJBSE5",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -1223,42 +476,6 @@
       "source": "New York Daily News",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPeHBTMTJNWmFDalRpdXZrQlRJOVZSSXFWT1BHeHluZjFocGlyRnppSlhMRnU5RlkyR3JpbHhxU1Fpbkp5UU1VQzVzUE9fYWptRjZva1VySW5BUXRscGgxbEJEX2kxWTZHVm5iWlV",
       "category": "Rights",
-      "thumb": ""
-    },
-    {
-      "title": "New Player Enters Debate Over Vacant Rent Stabilized Apartments, &amp; What Else Happened This Week in Housing",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVThDaWV1OXVKZnpzbDNZdUNBb1l3RWM4VUx1MG9iajJLNWRheHBvZi1jZFJkRUY3WW9jYS1qei1oVEYwcFc0QnFZTjBLdnVsRVE1RHE2SFhXMjhnN0ZPbkNoMDVjSUlhY0VkWVNBRjlRcmhWMnN6cHdLVG1ZWkdIaTlKZXdiYUo0b1JydEpLeXkzbENnUkVFR0xaRnhEaWpkMUtjYVAzWmhXMkNHWEhKaWZsdUVna0Z3S3VlRTBnenozeEE0Q1E?oc=5",
-      "pubDate": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "source": "City Limits",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPVThDaWV1OXVKZnpzbDNZdUNBb1l3RWM4VUx1MG9iajJLNWRheHBvZi1jZFJkRUY3WW9jYS1qei1oVEYwcFc0QnFZTjBLdnVsRVE1RHE2SFhXMjhnN0ZPbkNoMDVjSUlhY0VkWVN",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NYC landlords likely to lose challenge of rent freeze, legal experts say – but a win could throw rent-stabilized leases into chaos | amNewYork",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOREFaQ0RyR0NnQ24tSy00Tm1XelhrRUFsX0ZOa0ZjMEhyWnBhVUtiRF9JSjlEUDl4al9Qa3VJMXhST0djSHF5c0JuaS05MzliUEE4ci1YalJ0MmdqY0Q3cU5mdVpqaVBaSkx0QV9NdmdXRWRXdVdrTmlVTS1hNFRhdw?oc=5",
-      "pubDate": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "source": "amNewYork",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOREFaQ0RyR0NnQ24tSy00Tm1XelhrRUFsX0ZOa0ZjMEhyWnBhVUtiRF9JSjlEUDl4al9Qa3VJMXhST0djSHF5c0JuaS05MzliUEE4ci1YalJ0MmdqY0Q3cU5mdVpqaVBaSkx0QV9",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Why We’re Taking Mamdani’s Rent Freeze to Court",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00VHVIcFlJM1dXcG1fTHd2REdxODFYRFI0ajV4X0x2Ujk0eXhhUXg2ckNJTGpRbmZHUmM2alVQajhOaUVfNUgya3hvbFVPZ3hrT0Uxd3ZWSk1YRU40ZzIxY2xNaW9ZdVNvVjdPVUhjMkhxWnB0d09JcG1FeHpGQQ?oc=5",
-      "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
-      "source": "City Journal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE00VHVIcFlJM1dXcG1fTHd2REdxODFYRFI0ajV4X0x2Ujk0eXhhUXg2ckNJTGpRbmZHUmM2alVQajhOaUVfNUgya3hvbFVPZ3hrT0Uxd3ZWSk1YRU40ZzIxY2xNaW9ZdVNvVjdPVUh",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "NY Dirt: New group wants to get tenants on the same side as landlords",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcHFnQ0RQejhZS1l0YkNzY3YyT2N0UVk3a2FrTnJxYXJ4WldwSDVuZ0VNa2ltQmotbElkeF91V1cxRHhjWFNyTDV3aGFCX0lnZEViUTZjTkFWcFV3QTZhOVMtcHlTaEc5cUdjSThSYTdtbkxSblQtVkdZbk9tX1EzVl9jTXMwM1ZYS3YxZFpGd29KVU50VGt5OQ?oc=5",
-      "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOcHFnQ0RQejhZS1l0YkNzY3YyT2N0UVk3a2FrTnJxYXJ4WldwSDVuZ0VNa2ltQmotbElkeF91V1cxRHhjWFNyTDV3aGFCX0lnZEViUTZjTkFWcFV3QTZhOVMtcHlTaEc5cUdjSTh",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -1298,75 +515,12 @@
       "thumb": ""
     },
     {
-      "title": "NYC rent freeze for 1 million stabilized apartments hangs in balance after court hearing | amNewYork",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lNHROX1VSNGQwbk1ER0QzMnFEMzZyM2VUVWFZREY4OFFVREpDblpvQ3hLaWJxb3kwSER6eFN5NUgyT2ZQQS1WR1VQdmJKX0wya1RieDdnV2NaVlFOTjF3YkxIX1ZsZjNRdTNJeGxDUExNdw?oc=5",
-      "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "source": "amNewYork",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5lNHROX1VSNGQwbk1ER0QzMnFEMzZyM2VUVWFZREY4OFFVREpDblpvQ3hLaWJxb3kwSER6eFN5NUgyT2ZQQS1WR1VQdmJKX0wya1RieDdnV2NaVlFOTjF3YkxIX1ZsZjNRdTNJeGx",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Meet the Young New Yorkers Who Snagged the City’s Ultimate Apartment Deal",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTlGN1hMZU9hcjBxREVISnQxazlfM0JCb3hxR3Rra3J2TjFZckFnWkhFQlpETlIyaTdxbllRTlZ4Q3BDcUgwYTlOWkF2VlVLUEoxYjN4eE4wQzlCVExDTlVPNk8wOXVWMVpKbXhhNEl2eWY1bTR5cGt1Q1pZOGYxUEg5RGw5Q08yR3FmVDhGVnBQdXdMdEN1Z2dlWk02VmRxX2ZGVHlhMlZSTFpRNWdGd0tZcw?oc=5",
-      "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "source": "WSJ",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTlGN1hMZU9hcjBxREVISnQxazlfM0JCb3hxR3Rra3J2TjFZckFnWkhFQlpETlIyaTdxbllRTlZ4Q3BDcUgwYTlOWkF2VlVLUEoxYjN4eE4wQzlCVExDTlVPNk8wOXVWMVpKbXh",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "The Wall Street Journal’s Propaganda On Rent Control",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUk5dzhVVlhOczRUeG5HZGxIYjRDYnQ0bk5PMGk3N1hnQWVjaklVb3BMQmZ4bFBDRUxwcmJlY2pMMHJLZlFSWDhDT1F0TmxQSThmLWItc1lFeHFvZkRPSmh5VEMzVHV2bjMycmpEX3I5UXZlTktJNDR3TUQ3SzJNZkR2a09rY3k1ZHZnXy1ySnY?oc=5",
-      "pubDate": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "source": "Home ❧ Current Affairs",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUk5dzhVVlhOczRUeG5HZGxIYjRDYnQ0bk5PMGk3N1hnQWVjaklVb3BMQmZ4bFBDRUxwcmJlY2pMMHJLZlFSWDhDT1F0TmxQSThmLWItc1lFeHFvZkRPSmh5VEMzVHV2bjMycmp",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Explore 6 New Flood Zone &amp; Rent Stabilization Indicators on CoreData.nyc",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckRVeWtEV2FMdUdBaHJLZ2ZBWlYyZ1prYkpsRTJGV00tY0RuSEl2NTdxM09qRkI1U3l0UGg5M1gxQXdhMGhKRmtjSVVMQ1d0SU9sVGFEX0lOMzRGQ1J6OWlhU25qbUI0V1p5MlFtd2YtRFJlcU5KNTh5dXRMTkN3eEtnTQ?oc=5",
-      "pubDate": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "source": "NYU Furman Center",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOckRVeWtEV2FMdUdBaHJLZ2ZBWlYyZ1prYkpsRTJGV00tY0RuSEl2NTdxM09qRkI1U3l0UGg5M1gxQXdhMGhKRmtjSVVMQ1d0SU9sVGFEX0lOMzRGQ1J6OWlhU25qbUI0V1p5MlF",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "How New York kneecapped rehabs",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQWFEWXhRbmZ3bWFfR1RJLWZpNThFY3F4dW9uT2V1TGJCcExhRHh1RWhOX2ZIeDItV3BOa1ZEdy1Ob0JSeUxGQ1AxOFY3eEt2TzJ2SWV1Z3ZGSFNFM3Z5bDUxaGx2R3dRRjZJWWJZUWRxcnFrMU1tY0ZmVHA4ajJCaXkxQ3A2QQ?oc=5",
-      "pubDate": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOQWFEWXhRbmZ3bWFfR1RJLWZpNThFY3F4dW9uT2V1TGJCcExhRHh1RWhOX2ZIeDItV3BOa1ZEdy1Ob0JSeUxGQ1AxOFY3eEt2TzJ2SWV1Z3ZGSFNFM3Z5bDUxaGx2R3dRRjZJWWJ",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "Exclusive | Mamdani sparks tenant complaint crisis to 'squeeze' landlords and seize private property: critics",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTWR3eEJyV3NrMWhBS1dQM0VwWGRkWFAzVEVDMXdKRzVjMnBoR0hoSmV5TTNyOS0zaW9EN2tBNElHMnVpbUVwSkR4QXJpV0xvX2JxNzhLUXdZTkVTV2ljYXRJQkp3UW54azNLVlRwbTZ2OUYzUnl4ZlpmOTFqMG1Hc3p5dWVlWkdNNGJSTDcydEltQjBra294VWx6TTA3NE85d09mVndmdmdieEZjYmQ3c0hmeURLZGJsMWcxSHkyZ05TYVdpMFJ1aFZqZGFfdw?oc=5",
       "pubDate": "Sun, 30 Aug 2026 07:00:00 GMT",
       "source": "New York Post",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPTWR3eEJyV3NrMWhBS1dQM0VwWGRkWFAzVEVDMXdKRzVjMnBoR0hoSmV5TTNyOS0zaW9EN2tBNElHMnVpbUVwSkR4QXJpV0xvX2JxNzhLUXdZTkVTV2ljYXRJQkp3UW54azNLVlR",
       "category": "Rights",
-      "thumb": ""
-    },
-    {
-      "title": "Policy Pro: Kenny Burgos on the uphill fight for a rent reset",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzNsRGV6RWg4b1BkLXM1ZTRXdS1xZjJrRFozQldISmdPLWN3dFpKRTJyNTd3T1NMRk5ydDdheXhhS2I2cE5Fbm96S3Y1ZEhnaDhIeDFtWFhrTmV5TnNxUERVREp4U3VEZVJqaDdSQ2pkeXNrTkVnejZGdkE1bEVqWFdmekRGaXpUZjh6V19Oak9hZFk1R0U3S3lMdw?oc=5",
-      "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxORzNsRGV6RWg4b1BkLXM1ZTRXdS1xZjJrRFozQldISmdPLWN3dFpKRTJyNTd3T1NMRk5ydDdheXhhS2I2cE5Fbm96S3Y1ZEhnaDhIeDFtWFhrTmV5TnNxUERVREp4U3VEZVJqaDd",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Why 60,000 NYC Rent-Stabilized Apartments Are Sitting Vacant | Policy Pro talks with Kenny Burgos",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNOVdRVTNXbkRNTUZPY2RaTnFtTThUOTR3Yy1ZcGtza1pTNEVhTEpxSUt4bDlSXzhHUTM0cjY4RmJSNDBtNGhVRlhacy1OQUFyMnZ1QnJzNzV6QUVW?oc=5",
-      "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
-      "source": "The Real Deal",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNOVdRVTNXbkRNTUZPY2RaTnFtTThUOTR3Yy1ZcGtza1pTNEVhTEpxSUt4bDlSXzhHUTM0cjY4RmJSNDBtNGhVRlhacy1OQUFyMnZ1QnJzNzV6QUVW?oc=5\" target=\"_blank\"&",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -1385,15 +539,6 @@
       "source": "6sqft",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDVOR1hhOTVBTUNrY2xMWG85VDV6LTNET2dLb2NzTUNzS1RXZjlwMXFtelJvb3daMmFXLTI4eHNQLTA2QWpWRDVDajhnRkN2Wjl4dkVwV1cwdlpBMGEyUnplaG9EQ3dLZkZrYzc",
       "category": "Rights",
-      "thumb": ""
-    },
-    {
-      "title": "NYC Speeds Up Housing Court Cases Against Negligent Landlords",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZE9WbTRkV25rTU1BMWo5OVBCR0lBNWx2U3BpR1hkWThkVGNZYWN0ZGMzRWpmUFBwdUtzeTlHX05GeEM1QUpvOTNlaDRrbXNrVndjck9zRW84Q1hQZjgxZFpsWXNYRlBoVlZHWngtYXVsTS1vaFNtanNMd0dRbThkQUdnVkpoX3NpZGRkY0VB?oc=5",
-      "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
-      "source": "City Limits",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPZE9WbTRkV25rTU1BMWo5OVBCR0lBNWx2U3BpR1hkWThkVGNZYWN0ZGMzRWpmUFBwdUtzeTlHX05GeEM1QUpvOTNlaDRrbXNrVndjck9zRW84Q1hQZjgxZFpsWXNYRlBoVlZHWng",
-      "category": "Bad Landlord",
       "thumb": ""
     },
     {
@@ -1460,15 +605,6 @@
       "thumb": ""
     },
     {
-      "title": "Landlords and Lenders Beware: Client Advisory on Recent Developments in New York’s Real Estate Industry",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWRvUGM5dDlldDB4ZmNtYUZFd083X1BnTkhNbXV0MF9QeU9aM3FoYWt1OTNJMkdVZ0g1T0tmWGVFNlI5cWpQVGdoNE9qMUNYQ3lMUUJyMGhPUWk0S0NTeEZJZHVyYy0wbnJna2dNN25VelBwMUgxbk1yeTA1czRLYmZIU1o?oc=5",
-      "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT",
-      "source": "JD Supra",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWRvUGM5dDlldDB4ZmNtYUZFd083X1BnTkhNbXV0MF9QeU9aM3FoYWt1OTNJMkdVZ0g1T0tmWGVFNlI5cWpQVGdoNE9qMUNYQ3lMUUJyMGhPUWk0S0NTeEZJZHVyYy0wbnJna2d",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "NYC Housing Provider Agrees to Exhaust Options Before Evicting Vulnerable Tenants",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFBDUDV4dFkxUEMzY2IxbzhNU1Q0LWwyZHl3N0d4LWNXczRpS1dvWW9icFhfazBFWXNSOE1XTzVhdnhCRkVnZ3RNWDBsMmhPUVM5enY4MFJnY0gzSHE4cld1bDVxT05YallNdFJ3d1FqaXJOVXNkaGJURklENXFDNzhyS2lkejV6QTFXZVB1X3FCeWs?oc=5",
       "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT",
@@ -1484,24 +620,6 @@
       "source": "Gothamist",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPazZKZW54MkNfaFdmT3ZVWlRkekxYUjZpbWVIU1NNUHpXX3NpdzBteENzN1VPYklPQ1djYjJKdG9yUERHY1JVY3FZRG9mRDZTcVV4bDR1aFQ0WWdwWEh0NkkxMldWRUdsYXlsQzc",
       "category": "Rights",
-      "thumb": ""
-    },
-    {
-      "title": "Landlords suing to reverse Rent Guidelines Board’s rent freeze face an ‘uphill battle’",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWJ0RmRlaEhDWWtua2FQVXNmejhBeUhqdVhocTFPczJIa2UwQ3Flbmp3dmdpSDM2NzVuUktCaE5GXzMyY1Radm1nLWJwV2tBUDJ6VzBqNGlsRXBMSnhtY0wxMVRScmY0Ny1nNFk0aldNWXo3MDh5a2FBVEZkTThfOTRVbjJQODV1U21wS2RzRzNDRVY0UXlKNUNDZmVWZ0VpMmc?oc=5",
-      "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
-      "source": "Brick Underground",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWJ0RmRlaEhDWWtua2FQVXNmejhBeUhqdVhocTFPczJIa2UwQ3Flbmp3dmdpSDM2NzVuUktCaE5GXzMyY1Radm1nLWJwV2tBUDJ6VzBqNGlsRXBMSnhtY0wxMVRScmY0Ny1nNFk",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "New York City Rent Control Has Eroded Property Rights",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVU5Tdm9qZjdDV3VvdVdNV2FDSG1UOWJ0dThJdVljd1llS2l3dHpTQzJkSE9xSW1ILUcwSWdjd2luSXpxU0dYcDVZZE5kUU1mdm1rRUxCMWExcXFpSXpVUElaXzkwcUNYa0V0TmRfb0MwdUE2MEZWbF9PZjRmZzNRcHN1Q3BFMjF2TUE?oc=5",
-      "pubDate": "Sat, 15 Aug 2026 07:00:00 GMT",
-      "source": "National Review",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPVU5Tdm9qZjdDV3VvdVdNV2FDSG1UOWJ0dThJdVljd1llS2l3dHpTQzJkSE9xSW1ILUcwSWdjd2luSXpxU0dYcDVZZE5kUU1mdm1rRUxCMWExcXFpSXpVUElaXzkwcUNYa0V0TmR",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -1532,48 +650,12 @@
       "thumb": ""
     },
     {
-      "title": "How Rent Control Squeezes the Housing Market",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGpDaGwwajlXZUlqek5BMjE5bHEzRm15RXhLenQtd2dQOXduR1h1WXBRMG9NbXFrVVRoQms1RWVpazRNQ1paeDdhWWZ5aWthWFVQLUxhb3pFNkZhM1djWklraU9PazFKRW9XVG01ckxUSURLdkc3TUtoSFFXTnI3WA?oc=5",
-      "pubDate": "Fri, 07 Aug 2026 07:00:00 GMT",
-      "source": "The Dispatch",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGpDaGwwajlXZUlqek5BMjE5bHEzRm15RXhLenQtd2dQOXduR1h1WXBRMG9NbXFrVVRoQms1RWVpazRNQ1paeDdhWWZ5aWthWFVQLUxhb3pFNkZhM1djWklraU9PazFKRW9XVG0",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Housing Rights on the National Agenda: Lessons from New York’s Rent Freeze",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhDRHItM25WdWdCZTNzVks4Y2gyYm4zXzBpdG9aSG1WVnRwQXFuV3RrM3haTmxIZ2ZJTnpBYVBicS1TdFU5ZGFWa042RXBDTzI3NVg4OVYwNXA2TUJsYlR4UmFKMXZkZVpCNE8tMnNybHI1c2VaRzNITnpicC1mc05KZjNrYWpxMjMwZHhOcFB1S2t4NlBoOFhKM1BPWXRPMVJUTnp2MA?oc=5",
-      "pubDate": "Thu, 06 Aug 2026 07:00:00 GMT",
-      "source": "Nonprofit Quarterly",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhDRHItM25WdWdCZTNzVks4Y2gyYm4zXzBpdG9aSG1WVnRwQXFuV3RrM3haTmxIZ2ZJTnpBYVBicS1TdFU5ZGFWa042RXBDTzI3NVg4OVYwNXA2TUJsYlR4UmFKMXZkZVpCNE8",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "HUD Voucher Freeze Threatens New York Affordable Housing",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOenBDejYyN1hSS3dDakJQeGhpcXU3LUczcEJReWNjUnVUamNtWXlJdnlZcHdGZ3NDREQ5QVNlY2ZoRDZOSF9OTmJ5UUxHNHYwSThvNXZJdm8wS1UwQ01vYUM3ZFE2bDhTVlhub2tlQTMzWEZYVFhaUWJVcVltU0JMdXJRcG1POWxUMUJvWXlLa3VHakl1cjRxeQ?oc=5",
       "pubDate": "Thu, 06 Aug 2026 07:00:00 GMT",
       "source": "Yahoo",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOenBDejYyN1hSS3dDakJQeGhpcXU3LUczcEJReWNjUnVUamNtWXlJdnlZcHdGZ3NDREQ5QVNlY2ZoRDZOSF9OTmJ5UUxHNHYwSThvNXZJdm8wS1UwQ01vYUM3ZFE2bDhTVlhub2t",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "Opinion: Rent Stabilization Isn’t Means Tested—And It Shouldn’t Be",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUJWOFJvenZiTGk4ZmV1a1VpV2ZPV3pZRERyS2EteDgtLXlab2pCTERrMHY2dTdCRzhBakZLeUQ1QUxhOGdnVGpMT1FLRmRsVFcxNmxFSDVhNXQyZS1QQVVjU2dtRXhRaGE1X2V6QVJiOHRieUZjNVl0NFFHcHdVSGhiQUFUT2JiWjhoSTc4RHU?oc=5",
-      "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT",
-      "source": "City Limits",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUJWOFJvenZiTGk4ZmV1a1VpV2ZPV3pZRERyS2EteDgtLXlab2pCTERrMHY2dTdCRzhBakZLeUQ1QUxhOGdnVGpMT1FLRmRsVFcxNmxFSDVhNXQyZS1QQVVjU2dtRXhRaGE1X2V",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "Rent Freeze in NYC: How to Tell If Yours Qualifies",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZ2gwekFIQ0NHOGhUNXg3c0dvS3d5cTZ1ck1KNXpDTnY2LXRhOXl5RDc1ZHhMWi03eEczUWE4a2ZIT1dGaVUxVW9SVzhManpLVFMxb1FCc0xvSVZRcjBFTlRzd0E4eUJzVHc?oc=5",
-      "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT",
-      "source": "Documented",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZ2gwekFIQ0NHOGhUNXg3c0dvS3d5cTZ1ck1KNXpDTnY2LXRhOXl5RDc1ZHhMWi03eEczUWE4a2ZIT1dGaVUxVW9SVzhManpLVFMxb1FCc0xvSVZRcjBFTlRzd0E4eUJzVHc?oc=",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -1604,39 +686,12 @@
       "thumb": ""
     },
     {
-      "title": "My rent-stabilized NYC apartment doesn't even have a bathroom sink, but I can never leave the 380-square-foot gem",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzVQZWlaV0FIQ2l3WE1kSDNyM0JYTTdVeGtpekh3Z21yS3FwVWgySzZROEdaR01OcTRNUHpSNzJJd21tZ29xWl95cExmQlowN1lPMmZKaURrdVpLM0N0RlJDdHJlRDl5c2hUVlVJY3Y0RnczcW9jaWpjdnFncHdxZHlUZmlIcVZwRHFtVW03bTQtNHJrWGNfVkhBQm5aYlI4SEZlb3BSVGxRSmVk?oc=5",
-      "pubDate": "Sun, 02 Aug 2026 07:00:00 GMT",
-      "source": "Business Insider",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzVQZWlaV0FIQ2l3WE1kSDNyM0JYTTdVeGtpekh3Z21yS3FwVWgySzZROEdaR01OcTRNUHpSNzJJd21tZ29xWl95cExmQlowN1lPMmZKaURrdVpLM0N0RlJDdHJlRDl5c2hUVlV",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "For Older Renters, the Housing Crisis Comes with Higher Stakes",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1k1T2Frcmc0RkRWTm5MdVk2TGFyZ1pOcEpORjQ4TFZiT1h6R0JSak56cXc4Z2tMejZlQlFDekRwOVZITDFoR1lJeVpUanhvTmxNc05vUWtMa2xMTFFMSTAxVS1CbUxWb2E2WlBmRlYySHVUYkxVVjN2NWNrNmtfY19LTHlkbi1WVWVIZnpzMjMtMkNvTXZSVXBPRmhOVms?oc=5",
       "pubDate": "Thu, 30 Jul 2026 07:00:00 GMT",
       "source": "Shelterforce",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1k1T2Frcmc0RkRWTm5MdVk2TGFyZ1pOcEpORjQ4TFZiT1h6R0JSak56cXc4Z2tMejZlQlFDekRwOVZITDFoR1lJeVpUanhvTmxNc05vUWtMa2xMTFFMSTAxVS1CbUxWb2E2WlB",
       "category": "Protected",
-      "thumb": ""
-    },
-    {
-      "title": "When Rent Regulation Makes Sense",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1udjR3dnN4dEtoNm1EMDJEenUyUDZucklzM3lNWWVyYjZIRjNmbnRabWhRR0hDS2dzVTB0YnFqUjQyUHpvT1l3MUlkdGpqRGw3TVZvdG1Cbk5fblpOUndhOUZMRS1MRVFmWS16Q05lbzZ2NEk?oc=5",
-      "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT",
-      "source": "Vital City",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1udjR3dnN4dEtoNm1EMDJEenUyUDZucklzM3lNWWVyYjZIRjNmbnRabWhRR0hDS2dzVTB0YnFqUjQyUHpvT1l3MUlkdGpqRGw3TVZvdG1Cbk5fblpOUndhOUZMRS1MRVFmWS16Q05",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "The Wealthy Renters Living in Rent-Stabilized NYC Apartments",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR3pLVlVPd2lmcFdMNXRMb2N4a3Ffckt6VnlEbUxnWmZ2b0VXWTBnTVdPNW1aZXZiWndCZ0RDQlNkVS1wQzZoaDQtd0xXOWlxQ2JqUVZIdzJ1WTVnWjhtUVNnUkJxRXNyNGtLX3FFam1GTmgxakpJcHJiMXVHek8yR09KeXhFY0FfQWJpT0dBb0NrN0RLcGZJVWsyOFBfSzNYMktXSF9JaFVJb2dGb19ZRjZR?oc=5",
-      "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT",
-      "source": "WSJ",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPR3pLVlVPd2lmcFdMNXRMb2N4a3Ffckt6VnlEbUxnWmZ2b0VXWTBnTVdPNW1aZXZiWndCZ0RDQlNkVS1wQzZoaDQtd0xXOWlxQ2JqUVZIdzJ1WTVnWjhtUVNnUkJxRXNyNGtLX3F",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -1658,66 +713,12 @@
       "thumb": ""
     },
     {
-      "title": "The family caught in the crosshairs of NYC’s rent control",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wVUpMdWR2RFVpc2RhNWxKQnhIcjFnNXN1ZkU2Y1JDdHRmZHVPdmgyd05KeU5ZMTV2QTV1TDJfaUM5Z25RZTFPMHhqSWxmRThkcFZNMXBidjBsRENnOF9IcTlpcGJJSl9TRnZqOWFPaHFDVkh2dFRkQ2w1cjFsUjQ?oc=5",
-      "pubDate": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "source": "Pacific Legal Foundation",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE4wVUpMdWR2RFVpc2RhNWxKQnhIcjFnNXN1ZkU2Y1JDdHRmZHVPdmgyd05KeU5ZMTV2QTV1TDJfaUM5Z25RZTFPMHhqSWxmRThkcFZNMXBidjBsRENnOF9IcTlpcGJJSl9TRnZqOWF",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "A Surprising Portion of Rent-Stabilized Apartments Go to NYC’s Wealthiest Renters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnNXUlB1bUx0dkJPQkpSaThGaXFPVTBrc2NwZ1RUMm81eF9PS09rTkJfOExvSG5wZVFRYTRrMThueXNhQnZCbm5jUERfRnlPRTFyRGk5SGNPUFh0MWVjMXd5bjEzQmc1YUs4UXY4aXltc2pod290WERqY1U3b1NubXhKeTVqRjVRS1ZqcFVsekk1RXk0c0dEZXRTVmhkbF81cE5tZzF5RUNtMWtTdjNUQkpjaUFCY2ZiSWFoaFJ3?oc=5",
-      "pubDate": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "source": "WSJ",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnNXUlB1bUx0dkJPQkpSaThGaXFPVTBrc2NwZ1RUMm81eF9PS09rTkJfOExvSG5wZVFRYTRrMThueXNhQnZCbm5jUERfRnlPRTFyRGk5SGNPUFh0MWVjMXd5bjEzQmc1YUs4UXY",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "A shocking number of wealthy NYC renters live in stabilized units",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTdCYVJmODRtTlV2YzloMEVCRDl3TVc3NkFRbDhPMmU4Q0VzY0J3Rll4MjJRelpLdDRpZ2U1ME1QaXFxQXVHNEJNdmVmaVRNQlFWUDI3eFdSWWRMbGMwM0hhWW8tVjhDV0VzWkgwNk8tcm5jdUJmSW9MbTNoV3hycXFtY3VzUm1UaDNvV2ZyYjVrV1ZLZVpVZ3VfanczVExIMXZF?oc=5",
-      "pubDate": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "source": "New York Post",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTdCYVJmODRtTlV2YzloMEVCRDl3TVc3NkFRbDhPMmU4Q0VzY0J3Rll4MjJRelpLdDRpZ2U1ME1QaXFxQXVHNEJNdmVmaVRNQlFWUDI3eFdSWWRMbGMwM0hhWW8tVjhDV0VzWkg",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "The Wealthy Love Rent Control — For Themselves In NYC",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdW1iMmFKQ1FOcllEYXlXWHhvWUNiUXllVVoyd21LZnp6Vk12WWdiTEZ1TmZzTlFFamFoOHhyUFNmQnN5cG01VmZqRGRYbUdiLUtJQlk5R19EVE1BcUtVTlZUMkltSFVEX0tEVnQxb2xqZmphQWhKTGItb2k0UGI1NVZlaXg1M1NtRDhLSVpuckVEWnZmOXNJT3J2NFRVanh0a19SOVRhQVpQZw?oc=5",
-      "pubDate": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "source": "Forbes",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdW1iMmFKQ1FOcllEYXlXWHhvWUNiUXllVVoyd21LZnp6Vk12WWdiTEZ1TmZzTlFFamFoOHhyUFNmQnN5cG01VmZqRGRYbUdiLUtJQlk5R19EVE1BcUtVTlZUMkltSFVEX0tEVnQ",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
-      "title": "For Thousands of New York City Apartment Buildings, the Math Doesn't Math",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemo0ZGh2V1RGdjF6TU9UVnFmelBPSDFJOS1naWp1SGRFdkM5ZDBrdFFMbGVwQkE3U3NrN080Yk9ZODhSZDlYV3VkSEV3YUluVkpZSG9VUFFhR1h3aU5yRWR1Q1N3dTZwWWd6b2ZLQjg0NFcxRlpJMzJRME9BSE1FeHBIXzdfWFFJVnRSZ1J5Zk1lU05NcXU2Nzg3Y3hqUlNZeTNyNw?oc=5",
-      "pubDate": "Sat, 25 Jul 2026 07:00:00 GMT",
-      "source": "Reason Magazine",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQemo0ZGh2V1RGdjF6TU9UVnFmelBPSDFJOS1naWp1SGRFdkM5ZDBrdFFMbGVwQkE3U3NrN080Yk9ZODhSZDlYV3VkSEV3YUluVkpZSG9VUFFhR1h3aU5yRWR1Q1N3dTZwWWd6b2Z",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "California landlord fights law meant to help low-income renters",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPME43d3gtaDlVblRFaDI5aF8wY2hqUDFpQTNSWDF1UUdsWkQ2a0I0cDd0MHVoR044Y2lralJJeGpVYU9aTjh0aDktV0N1MW1pZWxvUWhOZU5kSGdpMW1wd0hiMFc3T0dJT0dLbHg5RWFUd0VP?oc=5",
       "pubDate": "Fri, 24 Jul 2026 07:00:00 GMT",
       "source": "CalMatters",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBPME43d3gtaDlVblRFaDI5aF8wY2hqUDFpQTNSWDF1UUdsWkQ2a0I0cDd0MHVoR044Y2lralJJeGpVYU9aTjh0aDktV0N1MW1pZWxvUWhOZU5kSGdpMW1wd0hiMFc3T0dJT0dLbHg",
       "category": "Housing",
-      "thumb": ""
-    },
-    {
-      "title": "NYC rent-freeze rebellion: Staten Island landlord joins lawsuit against Mamdani policy",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRE9ocU1wRUMtMlNWdm1mSDdmX2pZQXRxb0QtRVNxUVJWMktsZm5EaUVEaFh0NTdCNUE1andjSUxUZWpOWVpBM1hGbGxGd3luUGYxLXRsYk9vdnlhSzR2YXhZdUYwYUJiekpYT3JkZHRlYWx3OHZvZkdvcU1JS05fLWJOMHdaS21rU0JBbFQzQkR3VTAtU3o1czBKRE5BNTlXbl9nVVMtandYNGdpczI1LVBpWjUwYjlya0ZIMHFyY1FaMk9v?oc=5",
-      "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
-      "source": "SILive.com",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQRE9ocU1wRUMtMlNWdm1mSDdmX2pZQXRxb0QtRVNxUVJWMktsZm5EaUVEaFh0NTdCNUE1andjSUxUZWpOWVpBM1hGbGxGd3luUGYxLXRsYk9vdnlhSzR2YXhZdUYwYUJiekpYT3J",
-      "category": "RGB",
       "thumb": ""
     },
     {
@@ -1766,15 +767,6 @@
       "thumb": ""
     },
     {
-      "title": "Mayor Mamdani Releases \"Rental Ripoff Report,\" Outlining New Actions to Crack Down on Hazardous Housing Violations and Deceptive Landlord Practices",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa3JqbFo5eXg2eWVNSlp0cVJ6YXBHbVBBdkpuM0xXcWIwb29vUDlBeUNYMUJUZVVOckUtSG9YSk1xc0xLd1RVcDVJVGJuZVphWlhobC1KMndTZmRBa0tsbWNBdXBrcEVmenpmQi1VcDNVRlh3WGNXc1VGTXgyTERJSTEwaUZTV2hjMlJvczBSM0c4bXBaODNIc0w5czMtbVJycm1hZC1pWEllRlFUMlFoZg?oc=5",
-      "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "source": "NYC.gov",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQa3JqbFo5eXg2eWVNSlp0cVJ6YXBHbVBBdkpuM0xXcWIwb29vUDlBeUNYMUJUZVVOckUtSG9YSk1xc0xLd1RVcDVJVGJuZVphWlhobC1KMndTZmRBa0tsbWNBdXBrcEVmenpmQi1",
-      "category": "Bad Landlord",
-      "thumb": ""
-    },
-    {
       "title": "Section 8 housing voucher waitlist opens for applications",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMmZXajR0RmY2TDFjX3R1MVhtQXQtVnV4WEdqYTU5SEVZQVE5REdqdzNWelBWMnJndlJOMVBhQUNjQVU1bDZHNkdmeDFEZ1NvV0JEZ09LWmJOVFl3RGEyQUQzbVhaeDdLZ0h5MU83c1BkbnltR0R2NzY2dHFPbjFUVWhkWEhoQ3M3aHpGeTBwd0NPejNFd2lvSmpHLXJROWPSAaQBQVVfeXFMTkdPMGdUNnR4c2NVVkpkMWgtb1RvQzAzOTJJcUhQb2ZWSUltVXZrLUwyM00xb3owMHp0SkxIYk9yWExzUkM4Vm1jU0hhRDAzbC1xU2NLSHd0N2lwaEQzNEc5OHRLTjZEdGdfM1FQOVd0WHBxYnRsVGp6eElTUDhWQWtCeUNDV3VOa0Z5RzhQeXVtMWl1OXJPRDhMRjQ0RmVMbFhVLWw?oc=5",
       "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
@@ -1784,20 +776,1028 @@
       "thumb": ""
     },
     {
-      "title": "June 2026 Rental Report: Median Asking Rents Continue to Decline",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xUXJxZW1OMmg0bkVILWtvbkM2UWY1ZnZLaGowakRyUEZRY21GeG8wZmI0MnN3UWVIMmI5dFdaVUVsMFh0bGExZDZQdEZYdTREcTlYcUVOU2I4VjRs?oc=5",
-      "pubDate": "Tue, 14 Jul 2026 07:00:00 GMT",
-      "source": "Realtor.com",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xUXJxZW1OMmg0bkVILWtvbkM2UWY1ZnZLaGowakRyUEZRY21GeG8wZmI0MnN3UWVIMmI5dFdaVUVsMFh0bGExZDZQdEZYdTREcTlYcUVOU2I4VjRs?oc=5\" target=\"_blank\"&",
-      "category": "RGB",
-      "thumb": ""
-    },
-    {
       "title": "Largest Landlord in the U.S. Accused of Widespread Fair Housing Violations",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0J3aEhQQXdvMHE4WmhrbFJtd1Nfd1pUcWwzV0s0WVNhVXd2Z1pMa1NJRGo2cGg0WGxDeEE4WXI0XzlmTGgwYXNLNW1SMlRfRlFvOGVFX05FMXhwTHQyVEtxVE84VUlzbHdYMzFOSUFEc1htYWJCX3p5RTdpeGxOS2RTMlh0dndlNDBV?oc=5",
       "pubDate": "Tue, 14 Jul 2026 07:00:00 GMT",
       "source": "The New York Times",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0J3aEhQQXdvMHE4WmhrbFJtd1Nfd1pUcWwzV0s0WVNhVXd2Z1pMa1NJRGo2cGg0WGxDeEE4WXI0XzlmTGgwYXNLNW1SMlRfRlFvOGVFX05FMXhwTHQyVEtxVE84VUlzbHdYMzF",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "NY Opens Section 8 Waitlists for Dozens of Buildings This Week: Here's What You Need to Know",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWdVT2dGSm0xNFFYUXd6SmpDRHpGZ1BXRTFVNHB5TmE5MlBJdkJ3dzBQSU80Zk1JN1R2RjREdW1RNWNXWkFzeEFkSDV4eHhsNDVmLS1NVlZlMHZIb2U4a0Z3QnVwM1JKV19FYzUzQUhmc1BRQlRRelB1VFJHcUFnRmduVDFJMWR5TEFxM1p5c3d6cGQtX2VZbFl0bTVIbUFrYXBGRGx2SFZmZ1J4di1TOHBtZGk?oc=5",
+      "pubDate": "Mon, 13 Jul 2026 07:00:00 GMT",
+      "source": "City Limits",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWdVT2dGSm0xNFFYUXd6SmpDRHpGZ1BXRTFVNHB5TmE5MlBJdkJ3dzBQSU80Zk1JN1R2RjREdW1RNWNXWkFzeEFkSDV4eHhsNDVmLS1NVlZlMHZIb2U4a0Z3QnVwM1JKV19FYzU",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Mayor Mamdani Turns Underused East Village NYPD Parking Lot into 131 Affordable Homes",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHB0XzlmRTFBenhTR0pZMkgzWUNxaFNLcEpDNFUwVXA0RVdDaS15Z3VFWFV1VjZRM2ZERWZYaFFWWlZ2YVBPYXg5aXVOd1YxY0JNc1NXYWVUM1RVdG5HWkpGa1BnRGRpZWlOZXI2YXRkVXFGUjZqcy10dk5STloxYWotZnV2cnpuZWdVUy1rWnRfNlM4ODVxY3hkM3JibUo1bXpNOHI0dFpEQzYtLUZlZU50VGh4ak1pbXF6SmN3?oc=5",
+      "pubDate": "Mon, 13 Jul 2026 07:00:00 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxObHB0XzlmRTFBenhTR0pZMkgzWUNxaFNLcEpDNFUwVXA0RVdDaS15Z3VFWFV1VjZRM2ZERWZYaFFWWlZ2YVBPYXg5aXVOd1YxY0JNc1NXYWVUM1RVdG5HWkpGa1BnRGRpZWlOZXI",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "What’s in the Housing Bill That Just Became Law",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzFaWmVpOHB6a253MzJnQzRIbm9ab3JFYVRva052WG15NF9tVHd0UFpuaXdfRll6NDhZNU42cUJGTi1vczYzcjhPSzMyNllpbnZGeDFiYmJUTmNqd05jVGxzN2I5SXhveWlXZ1pkNnJGUWlWZE5lbHNGaXdkYm5qWlIzZDBRR3liMzlr?oc=5",
+      "pubDate": "Sat, 11 Jul 2026 07:00:00 GMT",
+      "source": "The New York Times",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzFaWmVpOHB6a253MzJnQzRIbm9ab3JFYVRva052WG15NF9tVHd0UFpuaXdfRll6NDhZNU42cUJGTi1vczYzcjhPSzMyNllpbnZGeDFiYmJUTmNqd05jVGxzN2I5SXhveWlXZ1p",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Slew of lawsuits over disability access frustrates US cafe and shop owners",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZk9HZ3ZDRTgyLXZKTFR6LTFBS1I5aGxON19FNUluNVcxV2xRWHNwRThTcVpRT0htc09wbVctdnJaRlVydWdTZFNVRGprOTByZE96VXAyUy1LX1lQc21MZmxQQlM5ZWVmVnJPTFNEX045OUNkWlZMdkh2c1U5NDNqU0JEX1kxc2Mza1NLOUd1T2hCYlU?oc=5",
+      "pubDate": "Sat, 11 Jul 2026 07:00:00 GMT",
+      "source": "The Guardian",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNZk9HZ3ZDRTgyLXZKTFR6LTFBS1I5aGxON19FNUluNVcxV2xRWHNwRThTcVpRT0htc09wbVctdnJaRlVydWdTZFNVRGprOTByZE96VXAyUy1LX1lQc21MZmxQQlM5ZWVmVnJPTFN",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Mamdani Administration Announces Financial Closing for Sol on Park, Creating 229 Affordable Senior Homes on NYCHA’s Morris Houses Campus",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTFsMXp2bmd5QW5lNzFoa1dON01NN0pVZlJvY1psbVZPd3BBWUJkUVpMQXRNQVdCam9HazJ4TVIwWTFNXzIyNVNNanVPOFd5TjlLMFVMLWRwZUd5eVhaY0EzalNCb1hfVHQyRFFaejRRRTY3NkYxUldBX21ObnVkZ0NQd29wNTBjMndJa2pOOFhSNDc0a3I4QTktQUs5Y1VyZEp0bEhTTHFVWFpQVTBnLQ?oc=5",
+      "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTFsMXp2bmd5QW5lNzFoa1dON01NN0pVZlJvY1psbVZPd3BBWUJkUVpMQXRNQVdCam9HazJ4TVIwWTFNXzIyNVNNanVPOFd5TjlLMFVMLWRwZUd5eVhaY0EzalNCb1hfVHQyRFF",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Hundreds Threatened With Eviction in Botched NYCHA Paperwork ‘Crisis’",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTlMd3B4a3EyZG1HTVNYVUhUMXROeW1vM2JQS3duNDI2X09rM0hCZTRNZ25Xcm0teDV2QmMzQWZUMTNIUlY2RkZMWkdNTzdHNFF5N1JoMkZ5MmtPQUI2Z2otSUtrSThwVDRVaVFjbzFkUm1rTzd2VGNtZmVPTk5VUkZ6eUlBcGxu?oc=5",
+      "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "source": "The City Reporter",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTlMd3B4a3EyZG1HTVNYVUhUMXROeW1vM2JQS3duNDI2X09rM0hCZTRNZ25Xcm0teDV2QmMzQWZUMTNIUlY2RkZMWkdNTzdHNFF5N1JoMkZ5MmtPQUI2Z2otSUtrSThwVDRVaVF",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "After the Rent Freeze: What Happens to New York City’s Regulated Housing Stock Now and in the Future",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwUkN0TGFuZWl3YVV4WXUzOUlXRUYwcmtFQUx5N3hiSk5MVTZGSkFYOExzU0l4cURUNmVjRVpaa0lUYVRHVjNKYTRPMXZ1YVdHQlZKcHhYR2szaVdDekNiRXBNQ1dzb25icFRHdUxrTQ?oc=5",
+      "pubDate": "Fri, 26 Jun 2026 07:00:00 GMT",
+      "source": "Vital City",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBwUkN0TGFuZWl3YVV4WXUzOUlXRUYwcmtFQUx5N3hiSk5MVTZGSkFYOExzU0l4cURUNmVjRVpaa0lUYVRHVjNKYTRPMXZ1YVdHQlZKcHhYR2szaVdDekNiRXBNQ1dzb25icFRHdUx",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "New ROAD to Housing Act would reshape affordable housing",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNajVrNkZ2ZVU2UU1QbWJnMXpadzZyQjhNUFU5Z1lPMVZxVUNLUk1ZWkZqQWoyOW85SXN5LVlkWENkX2FOQXlSQ1ZremhaS3R5YlNGaXJRUloxRXJ3Ujd5MDlpMEdJcEk4Qk1Zd2YydFdoQ25DSGNwU0NzeHk1T18zckU4ejNHMlJZZWttX09qdFJZUzJackJJalB1NzBHc3I1MTJYVE4ycm9FeXVQbFdZVEl3?oc=5",
+      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "source": "Nixon Peabody",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNajVrNkZ2ZVU2UU1QbWJnMXpadzZyQjhNUFU5Z1lPMVZxVUNLUk1ZWkZqQWoyOW85SXN5LVlkWENkX2FOQXlSQ1ZremhaS3R5YlNGaXJRUloxRXJ3Ujd5MDlpMEdJcEk4Qk1Zd2Y",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Evictions of formerly homeless people continued after NYC told landlords to ease up",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUlNQnFlVUVzU2hza1dNTmx3bXc3dE1QTzgwUFRwNDNrb1RGdmlJeU0zV1NCRW5naEZoSUVGa0dVOER2TU5oMDJXOFUwZFVuOHlhTld4dXBDNUZVaHlTOHYzSWlBQmg4SEs3dFV3M2hHZzBJNzRnbmlRUDNfajhwV19HbUNyLTlteWlMTDJBY2NNNnhoZDFpdTg5Wk5NbkpQT21fQ1UtQXRhMUFuclM0?oc=5",
+      "pubDate": "Tue, 23 Jun 2026 07:00:00 GMT",
+      "source": "Gothamist",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUlNQnFlVUVzU2hza1dNTmx3bXc3dE1QTzgwUFRwNDNrb1RGdmlJeU0zV1NCRW5naEZoSUVGa0dVOER2TU5oMDJXOFUwZFVuOHlhTld4dXBDNUZVaHlTOHYzSWlBQmg4SEs3dFV",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "NYC's Most Serious Housing Violations Stay Open for Years",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVJlaVFja2ppY21BeGNtVkllbmlwRjBaVmtBbk5XSEtjUmhsWFJPT0o2Rkw3d0xYRzZLM2owSmdaYXlMMU5ndWg0dF92dVhOLXNNdnlZUnVEbkxOTUlJT1d4MzN5T2txeFJXX3dudnl5a3Z5dHlRTXJ6MEJKeVJYVGNFekJ4UWs?oc=5",
+      "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
+      "source": "New York Focus",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVJlaVFja2ppY21BeGNtVkllbmlwRjBaVmtBbk5XSEtjUmhsWFJPT0o2Rkw3d0xYRzZLM2owSmdaYXlMMU5ndWg0dF92dVhOLXNNdnlZUnVEbkxOTUlJT1d4MzN5T2txeFJXX3d",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "How many people live in subsidized housing in Putnam County, NY?",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmpSTnEzc0R3ZWZTVHhmVHFrbnFIOExKZjdyZVd1TWE3TjhaRGRJaENKYUJZUnN5bGNZZlg0RGNtU1UzQWdYWVIwUzFmNFlTXzdjempWa1lpX0RWREE5OC01S2xQeTFSYThIN285NTNKUC1LMTVIY1MyZGwyOEt6SURITkY1bmFkc2tIdkpCYlFTOE92cnBWdW5rU0I?oc=5",
+      "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "source": "USAFacts",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmpSTnEzc0R3ZWZTVHhmVHFrbnFIOExKZjdyZVd1TWE3TjhaRGRJaENKYUJZUnN5bGNZZlg0RGNtU1UzQWdYWVIwUzFmNFlTXzdjempWa1lpX0RWREE5OC01S2xQeTFSYThIN28",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "pr-20260617",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kS2pKam1KTjFKaE9PemJib2xyYmN5Rm12VHBjd2tqNV9sOTBUMHNsbHVBTE1zRUdrX3hrZ2lPcVo3aGpEQTdPQUtlNGVWU3JKS0lqb0Z2cFdSaFNkb0lwcXpnelcwd0xXQjJ5clFNTDlHbU9kbUE?oc=5",
+      "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9kS2pKam1KTjFKaE9PemJib2xyYmN5Rm12VHBjd2tqNV9sOTBUMHNsbHVBTE1zRUdrX3hrZ2lPcVo3aGpEQTdPQUtlNGVWU3JKS0lqb0Z2cFdSaFNkb0lwcXpnelcwd0xXQjJ5clF",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Opinion: New York’s Affordable Housing Divide",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzWDFxTXdEYkRzYmU1Vmk4VXcyTGUyYTNUekk4QUM5YnBiRHVzYkxXUDJUWDlfYzVuM2tyX3UyQnVfbE5Vdk9vTjZRbW0tVks3clo2a3FlX253eG16ZHAtYWdsT21kUU44MDhIRXcxdTRoMUZKaUE?oc=5",
+      "pubDate": "Fri, 12 Jun 2026 07:00:00 GMT",
+      "source": "City Limits",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFAzWDFxTXdEYkRzYmU1Vmk4VXcyTGUyYTNUekk4QUM5YnBiRHVzYkxXUDJUWDlfYzVuM2tyX3UyQnVfbE5Vdk9vTjZRbW0tVks3clo2a3FlX253eG16ZHAtYWdsT21kUU44MDhIRXc",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Anchors of Opportunity?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5SjJXMngyZGtpTms5d0pSN3hxTDlPTnViMGdiNmxHRWFZY0JkdEYzc1JYUGlZQzB0NFloSXBEbGg5VlFuNlJ6R3RHOTMwNlBiOXBNcTk3Z18xeHF2QndsdUtDc05LVXFsV1E?oc=5",
+      "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+      "source": "Vital City",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB5SjJXMngyZGtpTms5d0pSN3hxTDlPTnViMGdiNmxHRWFZY0JkdEYzc1JYUGlZQzB0NFloSXBEbGg5VlFuNlJ6R3RHOTMwNlBiOXBNcTk3Z18xeHF2QndsdUtDc05LVXFsV1E?oc=",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "State of Renters and Their Homes 2025",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHY4aGZKY2FCVjdtV2VSN0dnZFNaOVZQSS1PZTVTSzJEaS1EQWJTMVVQZE5OQWlrMWppY2czQWluZmlxYzVod2Q3YXl5TFdETnMzRVJ6WlJNWjlYOEFYTGQ2ZGExZC11MkVXWThTRXU5VDBBSFlyQzBTMW05XzFwWXBxdVYwZkhtc3BoUE5IVFNBd3Z1YnVvV1pyRXlUS3B2b0xB?oc=5",
+      "pubDate": "Tue, 09 Jun 2026 07:00:00 GMT",
+      "source": "NYU Furman Center",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHY4aGZKY2FCVjdtV2VSN0dnZFNaOVZQSS1PZTVTSzJEaS1EQWJTMVVQZE5OQWlrMWppY2czQWluZmlxYzVod2Q3YXl5TFdETnMzRVJ6WlJNWjlYOEFYTGQ2ZGExZC11MkVXWTh",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "State of the City's Housing Stock 2025",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1ZiWmJuM0hkWUFQRWpHZFNSaExLZVFfbTU4bTQ0bU9RYW1HVzJTM1JQWlQyV2lSeWt5ektIbEdkRy1GeTBNdGtteHlyTUNlOHg5dW80aFBEUTYwOEJFSHFsMjlMelRBYXB4cE84Z1NzQm9TcWItaDBvdkZKZmVTUGptZ3dzMDlQYkR5QlBLLUNaeXRZYmVjMm5TckhtOXEzbk53?oc=5",
+      "pubDate": "Tue, 09 Jun 2026 07:00:00 GMT",
+      "source": "NYU Furman Center",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1ZiWmJuM0hkWUFQRWpHZFNSaExLZVFfbTU4bTQ0bU9RYW1HVzJTM1JQWlQyV2lSeWt5ektIbEdkRy1GeTBNdGtteHlyTUNlOHg5dW80aFBEUTYwOEJFSHFsMjlMelRBYXB4cE8",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Did Public Housing Conversion Lead to More Evictions?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSVRXNUdZb0pFZ0I1WWp3MFdWY2RaenBqZHpqTmdHdnhXWTU1QXZvZERBeGw0N1JVYlFiQlBfZzZNM1d2dExNR0xIMmhLSm9KSjN5UTdMWkstLURxS0pYNXFNSWdoamNXZnlfMVRxYXROWjFvWEw4dm9Mbk5ZUDQ3UGRiY0lDcUJVbUFBRDVNeHA?oc=5",
+      "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
+      "source": "NYU Furman Center",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQSVRXNUdZb0pFZ0I1WWp3MFdWY2RaenBqZHpqTmdHdnhXWTU1QXZvZERBeGw0N1JVYlFiQlBfZzZNM1d2dExNR0xIMmhLSm9KSjN5UTdMWkstLURxS0pYNXFNSWdoamNXZnlfMVR",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "57,000 rent-stabilized apartments sat empty in NYC, housing agency says",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZGRSYWsxaWY3MFlEZGpXUW1nT3NlUjJ2aWNQZE1ja01Fd1hzN0JWeUFfOExwTl9jT2ZqZTlyNEM1SjJpSnB3UWFtaUVJbGU0NDlnR3ZteGszWHdhemFSWUxvMk5TRU5JSndIeGo3cW1zYXFjdmZXcUtQbVQ1SDZyQi10WUk4YVdHaVZyV2lXZW0tVkdYTmJkSnZUaHE?oc=5",
+      "pubDate": "Fri, 05 Jun 2026 07:00:00 GMT",
+      "source": "Gothamist",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPZGRSYWsxaWY3MFlEZGpXUW1nT3NlUjJ2aWNQZE1ja01Fd1hzN0JWeUFfOExwTl9jT2ZqZTlyNEM1SjJpSnB3UWFtaUVJbGU0NDlnR3ZteGszWHdhemFSWUxvMk5TRU5JSndIeGo",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Tackling Homelessness in all its Complexity",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDJ4b3RiY3VzMkFQMXVXbTBFMGkyTnQxeTY1TkJDNlhSM0V2NFp5SzROUC1DY3ZaM1IxeUo3OUNFZ1Y5aEVtbHh2RjdNVUJfVFpnTlZ1Qm1TUWpialJZRVZfZFRVeFptcllDMVNHTnVEb3RZbVJub2s1MWVvSEZ3X09LZ01qSWJsWEhvYW9R?oc=5",
+      "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
+      "source": "NYU Furman Center",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDJ4b3RiY3VzMkFQMXVXbTBFMGkyTnQxeTY1TkJDNlhSM0V2NFp5SzROUC1DY3ZaM1IxeUo3OUNFZ1Y5aEVtbHh2RjdNVUJfVFpnTlZ1Qm1TUWpialJZRVZfZFRVeFptcllDMVN",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Columbia opens applications for 8 affordable housing units to nonaffiliates, exceeding previous commitment",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNODdpM2NXMWlsai1xb3AxZUY2dGJlTnN1YkZsVklBbENYSWVvR1I1VlEyS0dLLXdleGh6VVJleUdJcjY4ZXFIS0pxTEs5X3d6Y3ZFN3YxYjhXVkRTUkV1cG5CSGNlYTdyY0FDa04xRDA0ZmdLQjNqU0RrdFU3X1g1TEo5WktfX3BjbnQ1N2tPOUVsUHBzcGtHSXIzazkxSzEzN2dRSkVlV1pPdmppMW1JSHVqMHBoZ2hYUmhKbGU5Nnl5MjR2TG5zNExQWUxWLUpwcGxmckpoZE5zUjFPNW5XY0JSRWxPR3Z2ZHozQUc1YXRWU05U?oc=5",
+      "pubDate": "Thu, 28 May 2026 07:00:00 GMT",
+      "source": "Columbia Daily Spectator",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxNODdpM2NXMWlsai1xb3AxZUY2dGJlTnN1YkZsVklBbENYSWVvR1I1VlEyS0dLLXdleGh6VVJleUdJcjY4ZXFIS0pxTEs5X3d6Y3ZFN3YxYjhXVkRTUkV1cG5CSGNlYTdyY0FDa04",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Renters advocate for rent sta­bi­lization in N.Y. state as costs continue to rise",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaU5oZy1fdkpCV1FsNlEwb3VMVTUyTTZmTmRBOVdCN1lLZ3dKRWNKMjRIVEgyUlpFRnZQdldQVGhsRnpQVzhsS09ad2trZnMxMmtLTmYxS1htRXQ0U2JqTjViYXQzSi1sVk4zc1VoN1RMVmIzVy1uV290ZGlDRENhN19lS0NVZmU0aklVdFNhZw?oc=5",
+      "pubDate": "Wed, 27 May 2026 07:00:00 GMT",
+      "source": "Spectrum News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPaU5oZy1fdkpCV1FsNlEwb3VMVTUyTTZmTmRBOVdCN1lLZ3dKRWNKMjRIVEgyUlpFRnZQdldQVGhsRnpQVzhsS09ad2trZnMxMmtLTmYxS1htRXQ0U2JqTjViYXQzSi1sVk4zc1V",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "What updated HUD guidelines say about emotional support animals",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RWk82X0htMXdfVTRfcmJ0QUdEal9IZzRwV2NSTkNucjVMN3F0a0QySmpZNWFjYzZOU1BLT2tocXVTQk16Vm51eS1OX0hKbUd3T2dpZEdmR1V6RVJwMXVxRXROdU1yeUxROURmM19YOVhFQQ?oc=5",
+      "pubDate": "Wed, 27 May 2026 07:00:00 GMT",
+      "source": "Snopes.com",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9RWk82X0htMXdfVTRfcmJ0QUdEal9IZzRwV2NSTkNucjVMN3F0a0QySmpZNWFjYzZOU1BLT2tocXVTQk16Vm51eS1OX0hKbUd3T2dpZEdmR1V6RVJwMXVxRXROdU1yeUxROURmM19",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Mamdani to Lower Rent for Poorest New Yorkers in City-Financed Buildings",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU3ZPLUlvZGtMd1dmenVqd0JRZm9MZDA4OVdSaTFVTmI3cUZweXBJaVJxT2M3d0J0UmUwTk5PWmFzNTkzVFB5amxWMGc2UjNTUl8yajE4Z3M4UFZXZm5hQndCOVJmbXFnQmhNYXBXdkl5dGlWUGJrUEd1UHM0dGFFWQ?oc=5",
+      "pubDate": "Tue, 26 May 2026 07:00:00 GMT",
+      "source": "The City Reporter",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQU3ZPLUlvZGtMd1dmenVqd0JRZm9MZDA4OVdSaTFVTmI3cUZweXBJaVJxT2M3d0J0UmUwTk5PWmFzNTkzVFB5amxWMGc2UjNTUl8yajE4Z3M4UFZXZm5hQndCOVJmbXFnQmhNYXB",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "HUD Moves to Limit Assistance Animals for Disabled Tenants",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakVJell2QVB5Wk9keTBRM20xRjF5d2JIQ21lYVB3TUF2V0paY0RfbGpvSjVoMml6UnVaRHZucThLaVZrek5jV1RiZmNmM3dJZ1ZHSkNaR2RMUmpzRWRJdFI3RHQ5cUhWU2FfSHZla1d3VVExdVBQSGtKYXB4dl80RjFHMUp1SU0yODAw?oc=5",
+      "pubDate": "Fri, 22 May 2026 07:00:00 GMT",
+      "source": "The New York Times",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakVJell2QVB5Wk9keTBRM20xRjF5d2JIQ21lYVB3TUF2V0paY0RfbGpvSjVoMml6UnVaRHZucThLaVZrek5jV1RiZmNmM3dJZ1ZHSkNaR2RMUmpzRWRJdFI3RHQ5cUhWU2FfSHZ",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "AG James shutters law firm that preyed on vulnerable NYC tenants with crooked marketing tactics",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12YVU0TFdmd1NnZTFnZFYwS3NJY2ZwdkJLajNIenJmOTJ4SHFPenV6VlRPVGZ6WVM5cE55cm1kTGRab1dTOEdwWWNlNng0QldHVjVXWkdDTVRmcXBZY3N5cUJEblh5N1FpYUdQcTNtZ1QwcU1xSjh5NU9ZNA?oc=5",
+      "pubDate": "Fri, 22 May 2026 07:00:00 GMT",
+      "source": "amNewYork",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE12YVU0TFdmd1NnZTFnZFYwS3NJY2ZwdkJLajNIenJmOTJ4SHFPenV6VlRPVGZ6WVM5cE55cm1kTGRab1dTOEdwWWNlNng0QldHVjVXWkdDTVRmcXBZY3N5cUJEblh5N1FpYUdQcTN",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "The State of Supportive Housing 2026",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DSUw3MmxZdlFUUWpLR1BqY1VjVG5La1FpSHhkNzJOTDczTnlRaVRPWGU1TzBqSkpkT28zV1ZEdlFIaEtOUldacnVYTXFzYnpfY0tXOEpuYTctaV9uVjZCeUtkWk1wdWZVeTNDbVpDb1N2SXlLclp3bA?oc=5",
+      "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
+      "source": "ArcGIS StoryMaps",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1DSUw3MmxZdlFUUWpLR1BqY1VjVG5La1FpSHhkNzJOTDczTnlRaVRPWGU1TzBqSkpkT28zV1ZEdlFIaEtOUldacnVYTXFzYnpfY0tXOEpuYTctaV9uVjZCeUtkWk1wdWZVeTNDbVp",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Advocates Press for More 'Right to Counsel' Funds, As New Yorkers Facing Eviction Still Struggle to Get Legal Help",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQkNKMVA3d05jZ1FnUmp6azhFcllUZXdQSFZHZXpXREZyNFBsb2I5VWI2QjBzelZNX0xzWGlZdlFlZVNzT2lKUGNyMEl0OGU0TlplQkFyZkgtNUw5MlBmS3Q4OW03ZVJlZzNodjItcnpsTkJDY1pmX2lzUTZFNDVZMWF6QjFFcE9lM2tBR25mQzFYTnRaWTZReEZmOUxmMEl4ZW14dC1IWTE4OFFQcHVKck4wcTdBTVdIMHZYUVBxc3BneFp4eXV4NXByc05vM3ph?oc=5",
+      "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
+      "source": "City Limits",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQkNKMVA3d05jZ1FnUmp6azhFcllUZXdQSFZHZXpXREZyNFBsb2I5VWI2QjBzelZNX0xzWGlZdlFlZVNzT2lKUGNyMEl0OGU0TlplQkFyZkgtNUw5MlBmS3Q4OW03ZVJlZzNodjI",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "HUD ends the RAD Restore-Rebuild program",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlZIWmtidXUxQllNNmJlbklFaENWVnlwTFN3U3FDb1gyaXhqRXdZVGs3UGtVYWVyVzVlbVBNWldWYnpCVEpRWm5saWtfZlduRlgxNHYwX1ZYM28yZ0RpRFZNdkpJR0QzemthS0o0R2tKUGVwSk5ueGl2ZXQ0XzZpS1JhVEwxTk9uM2U4S1ZrTkZaYXNfUU1UNDJjN04?oc=5",
+      "pubDate": "Mon, 18 May 2026 07:00:00 GMT",
+      "source": "Nixon Peabody",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlZIWmtidXUxQllNNmJlbklFaENWVnlwTFN3U3FDb1gyaXhqRXdZVGs3UGtVYWVyVzVlbVBNWldWYnpCVEpRWm5saWtfZlduRlgxNHYwX1ZYM28yZ0RpRFZNdkpJR0QzemthS0o",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Syracuse Housing Authority sees record interest in their Section 8 homeownership program",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVVQWEpUOEg2bHpuV29YZ18xV0ZVbVM2enV0N1ppUGx2UlFDVzBURi0xVmhRZGtDcVBCalhzd2ZkektPcDVsMGhyclpzMDdWcGQ4X1hYZnZneGpNRkhqTlN6Y2R0WWtnOFZPdDBjR05IcHhZSGhBT0gzNDUzYkgtdi10MTZhbnp2REFpbkdjTDRxYmdDaVpsUWtYRFhTZjBvcWhqT2xUdXpqbThEVHVyZ1hIVXNvNmM?oc=5",
+      "pubDate": "Thu, 14 May 2026 07:00:00 GMT",
+      "source": "Central Current",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVVQWEpUOEg2bHpuV29YZ18xV0ZVbVM2enV0N1ppUGx2UlFDVzBURi0xVmhRZGtDcVBCalhzd2ZkektPcDVsMGhyclpzMDdWcGQ4X1hYZnZneGpNRkhqTlN6Y2R0WWtnOFZPdDB",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "To Evict Good Cause Tenants, Landlords Now Claim ‘Demolition.’ Is It Valid?",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDI3Z2RLYUVoTW9lRFdGcFJYdFplRjBtNUpadmhqR3RmSXBrUUc5R2piNFRCQ2MtQWNHNGh1OVl2ODBONFozTklSWGp4bFpyUndNWmh0WW1GUExlTzNGYWJPbmFRWlNXcExlNzJXb1BwN3hKZUM2MWF1VlpIUXp6N2lKSGFWdHUzYl9zZnJObkNSdklrc2U1QnJfYw?oc=5",
+      "pubDate": "Wed, 13 May 2026 07:00:00 GMT",
+      "source": "The City Reporter",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDI3Z2RLYUVoTW9lRFdGcFJYdFplRjBtNUpadmhqR3RmSXBrUUc5R2piNFRCQ2MtQWNHNGh1OVl2ODBONFozTklSWGp4bFpyUndNWmh0WW1GUExlTzNGYWJPbmFRWlNXcExlNzJ",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "NYC wants landlords to ease evictions against formerly homeless NYers",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHlUSWkxWlJweml0djA1V1dLZUppbjlCZlQ3U3Jyc01UX2ZPaG9YMkxkWUxVcUxhRGdiYWVmSGlrWHptRTZiRlQ5NnBLVEJCbkdnMXh2UDVVWi1VbGVrLWxPRWxGSWtJTzl3U1ZULS1LMnVja2NLTjFQZ2psRmhyTmJKTzBpTkVsU0pMY1BKc2FuSG0xTmRNaFRQNGE?oc=5",
+      "pubDate": "Wed, 29 Apr 2026 18:09:38 GMT",
+      "source": "Gothamist",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHlUSWkxWlJweml0djA1V1dLZUppbjlCZlQ3U3Jyc01UX2ZPaG9YMkxkWUxVcUxhRGdiYWVmSGlrWHptRTZiRlQ5NnBLVEJCbkdnMXh2UDVVWi1VbGVrLWxPRWxGSWtJTzl3U1Z",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "New York City Rental Report 2026Q1: The Real Cost of Moving in New York City",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qcWhaWF9YMVhiclpMaTlEX0VtbnRoTmZtUkh2bnFOV3l1UkIwTmFIYVdmR0lRS3lMVmZkUktKSFBlMjg2T0pkcE0yV2xoR2lMVDlCNi1TcFFtN3hwVFdZ?oc=5",
+      "pubDate": "Tue, 28 Apr 2026 07:00:00 GMT",
+      "source": "Realtor.com",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qcWhaWF9YMVhiclpMaTlEX0VtbnRoTmZtUkh2bnFOV3l1UkIwTmFIYVdmR0lRS3lMVmZkUktKSFBlMjg2T0pkcE0yV2xoR2lMVDlCNi1TcFFtN3hwVFdZ?oc=5\" target=\"_bla",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Emergency housing vouchers are ending early, leaving cities and renters scrambling",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjBDbEo4QWRQMFJmVzRHNUphUmNoSnNyRExCV3RmbXhzVmJ5MEZJWmxjV2JrbEI4eUFLMkx0aVNsd2Jzblh6ZnNzVExJZHVPbXRqS09wWk1DajBGSnl3MzFJNDkwLWowb2dBV2lLRHNWcHdldHpVOVVabXNRMVRtZ1FKMWZaRnprcG5GTUVHbDI2MkhtMzFMYWpEYlhWUlRjdml3d1JtaGU2VDI1X2NYYWpTVWl6QQ?oc=5",
+      "pubDate": "Mon, 27 Apr 2026 07:00:00 GMT",
+      "source": "Stateline",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjBDbEo4QWRQMFJmVzRHNUphUmNoSnNyRExCV3RmbXhzVmJ5MEZJWmxjV2JrbEI4eUFLMkx0aVNsd2Jzblh6ZnNzVExJZHVPbXRqS09wWk1DajBGSnl3MzFJNDkwLWowb2dBV2l",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "NYC Public Advocate Opposes Federal Rule To Bar Mixed-status Immigrant Families From Housing Support",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV3R6QjYtNkVwMHdiNTk5Qm9CUXg0X3N5UlA4QXl0akEtVXNSdnZCaWxRMUhYREJQQVR6R2EzQW1SQ3Rid1BRTDB1TGhIZUpaVW5IcVdXcmhuTTIwbnhKdlBzdE5naHF4S2pZQUJESU82SHQ2SWkyX0pfbjk5NWtMVjFSV2NWWUQ3bi1GcWM4RjItYkYyUTVkNGhZcHVrNmZINmE3WTBnZkVmbTNLOUxPaXc1aU9IWFlST3JDXzlyY1Uwc3VEOGRhVnNR?oc=5",
+      "pubDate": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "source": "Office of the New York City Public Advocate (.gov)",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNV3R6QjYtNkVwMHdiNTk5Qm9CUXg0X3N5UlA4QXl0akEtVXNSdnZCaWxRMUhYREJQQVR6R2EzQW1SQ3Rid1BRTDB1TGhIZUpaVW5IcVdXcmhuTTIwbnhKdlBzdE5naHF4S2pZQUJ",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Federal cuts to voucher program put 9,000 New Yorkers at risk of homelessness",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONHhHSGszcmlURVhDLTl3NVVFSWQzWkZBLVJwOFhiaVZKSXpyZWNDUU1xd2h2WVJRa2szeWZRUDB1bFI5RU9TVl9ZaXFuWGN1S3VwY1RyNE8xbG1XaUpPazgyV256ZklJSk1uamd0SFJ6QVhXel9pX3Z2RGVFQUtjSjNzOU9zR1NZSW5oRHhZMmN6azFWcXhWY2JJNFRhcElBLUZrNHJSRnR3eVJobFFQd0NwU3A?oc=5",
+      "pubDate": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "source": "Planetizen",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONHhHSGszcmlURVhDLTl3NVVFSWQzWkZBLVJwOFhiaVZKSXpyZWNDUU1xd2h2WVJRa2szeWZRUDB1bFI5RU9TVl9ZaXFuWGN1S3VwY1RyNE8xbG1XaUpPazgyV256ZklJSk1uamd",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "‘Hidden Truth’: NYC Landlords Allegedly Use ICE Threats to Intimidate Immigrant Tenants",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2FlaHJMNHZVUVVtMHZtSHFKbnJRazJNMzRpRkZYWEMzcnBOak5kREtDbGQ3R25fQ20xY3RZTXRCZW5iZVpOSEhxTGVRUVBWZF9tVzlDT0Y0RVlBWDZlaUU4Sy00aXNKMG13NGttM0xxWkk5VzFvMjlVT2d6c1lxNUJKLUF1VzBRSlE?oc=5",
+      "pubDate": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "source": "Documented",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2FlaHJMNHZVUVVtMHZtSHFKbnJRazJNMzRpRkZYWEMzcnBOak5kREtDbGQ3R25fQ20xY3RZTXRCZW5iZVpOSEhxTGVRUVBWZF9tVzlDT0Y0RVlBWDZlaUU4Sy00aXNKMG13NGt",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Subsidized Housing and Climate Change",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGtPMkluMUw3UW1tQlc0TFZzdWpEQkVpNkUzV1ItcjN0QmFNME1aQmpjU1pDenE3cWY2aUJqMVQtTnJSWlNhb2V2TWJwb1lYSUxEeWNubHRTbXpkeGlyMDJ1RzgwOFk3OW1NdHRzRkV2V3VNNGdVVUFCS0w3OE1PaG5uMWZsYTV1Y2c?oc=5",
+      "pubDate": "Sat, 18 Apr 2026 06:13:38 GMT",
+      "source": "Community Service Society of New York",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGtPMkluMUw3UW1tQlc0TFZzdWpEQkVpNkUzV1ItcjN0QmFNME1aQmpjU1pDenE3cWY2aUJqMVQtTnJSWlNhb2V2TWJwb1lYSUxEeWNubHRTbXpkeGlyMDJ1RzgwOFk3OW1NdHR",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Public Housing and Climate Change",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeDBwWjZnckhMZzhnZUM0RTMyd2FvUGVqc1JVWUJ4d1lob0hpNDlvRS1BRF9LOXp5enFCVUstaEJtUjdHdS1ycV9hSkhKSWNwSWhDRkpLRFQwWnNJMnVobFB5U09tSjlxcGVncWUyVlNIWm9scnhRSUdGUVYwUXVCUENmMXBiWWhEZXc?oc=5",
+      "pubDate": "Sat, 18 Apr 2026 04:57:44 GMT",
+      "source": "Community Service Society of New York",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPeDBwWjZnckhMZzhnZUM0RTMyd2FvUGVqc1JVWUJ4d1lob0hpNDlvRS1BRF9LOXp5enFCVUstaEJtUjdHdS1ycV9hSkhKSWNwSWhDRkpLRFQwWnNJMnVobFB5U09tSjlxcGVncWU",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Mayor Mamdani Goes to Housing Court, And What Else Happened This Week",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWWJBRV9jOUNUU3kzS3Q2VU9rZl8yQ1J5dFJ4RGNNRUN6WWpNbUtJb180QXZlNHFyTk15RlVCQ3dUM0tXaklUU2FGMjNBdm5kb0ZlWlM4OERIMkZYVXRMdy13aHFNMEtON3RUOUx0SXZrYVc5X0FKRmN4aG9uemxqZXVaU3c4cDVLc1lXaDJRRjI2YWZQai1z?oc=5",
+      "pubDate": "Fri, 17 Apr 2026 07:00:00 GMT",
+      "source": "City Limits",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOWWJBRV9jOUNUU3kzS3Q2VU9rZl8yQ1J5dFJ4RGNNRUN6WWpNbUtJb180QXZlNHFyTk15RlVCQ3dUM0tXaklUU2FGMjNBdm5kb0ZlWlM4OERIMkZYVXRMdy13aHFNMEtON3RUOUx",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Court Temporarily Halts $1.2 Billion NYC Redevelopment Plan",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWlBdUpQYzNZS0J1ZU9qTVdOTU8xRlpUNkZsVzZBMW0wSWNLVUJPVXVCVHpuYXpEQmRyUjRTUE1QbXpCSWFuM3VtelpGcTcweU9tOHJZcGZuQ2tKU0p0QVdGc01XVWRZNGdhMzBVQmpDRENJanQwWDFQSHozV3VGeDBzb2cxZVBrdU9vdjNLUjhQTEpkYlZ6OXZtWFpuVTRl?oc=5",
+      "pubDate": "Tue, 14 Apr 2026 07:00:00 GMT",
+      "source": "Patch",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWlBdUpQYzNZS0J1ZU9qTVdOTU8xRlpUNkZsVzZBMW0wSWNLVUJPVXVCVHpuYXpEQmRyUjRTUE1QbXpCSWFuM3VtelpGcTcweU9tOHJZcGZuQ2tKU0p0QVdGc01XVWRZNGdhMzB",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Advocates call on mayor to fully fund Right to Counsel",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0l6UXVDVzJkUm45Ym1kOGZTMmhQRzBTTEFlTUtjX0pza0oyRXJSSUI3ZV9hTXdBNUxMLXY2YVNKM3ZpYnpLdlRBN2lPdGxLWS1UT3NPU1BTcjB1ZzR0RmVjbVR4MUlNeG5MaUszVXFVWFJ4NEFrbkw1LXctNmxIRDY4ZElzZEdKWlBZY3Z3UXZWRU85aC1J?oc=5",
+      "pubDate": "Tue, 14 Apr 2026 07:00:00 GMT",
+      "source": "Queens Daily Eagle",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0l6UXVDVzJkUm45Ym1kOGZTMmhQRzBTTEFlTUtjX0pza0oyRXJSSUI3ZV9hTXdBNUxMLXY2YVNKM3ZpYnpLdlRBN2lPdGxLWS1UT3NPU1BTcjB1ZzR0RmVjbVR4MUlNeG5MaUs",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "NYCHA Offers New Carrot to 24 Seniors Blocking $1.2 Billion Manhattan Project",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd0FZY25pS1owcFMxUFdDY1VZQnY1bkw1b1ZfWDR3dzJnd2p1VGFyZGUtbGVUUElCdnlFZFhMZktOUmEtMXIwZjhDRXliQlhvZVdvYjhpaTEwaTZ0WDI3Q2FrWHVuX3dYS25WdmR5ZWJJSkpBaERRTmlPUWg0VE1NWlpOTU9pUnNLVDU5YTNISEdfQks5bGZqNFVVSGc4cXRhWEpKYjhnQlVVZG5vdVl5Uk50TkdJcEZNbFpocA?oc=5",
+      "pubDate": "Mon, 13 Apr 2026 07:00:00 GMT",
+      "source": "The City Reporter",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOd0FZY25pS1owcFMxUFdDY1VZQnY1bkw1b1ZfWDR3dzJnd2p1VGFyZGUtbGVUUElCdnlFZFhMZktOUmEtMXIwZjhDRXliQlhvZVdvYjhpaTEwaTZ0WDI3Q2FrWHVuX3dYS25WdmR",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "State court system forms committee to consider reforms for overburdened housing courts",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2Rrcm05OHlDa0VfdFRGdXFzWHplbjlYTzIyQkYtdFVXcGNPQmo3MVpVM2ZXS3VfSWFOeTNnSFlIa2EtZnU4cEticVhXVHd6TS1YcGRJSVp5UWhlWmo1TFZ0RzNSQnE2MEpwclV3Z1BpUTVRVTExTmNzZVRVWE9LZ0Nkb3hhRmhxS1U1RnpGd1ZYQjJnZHk2UDZjbHVhc2RlTm12ZHJkRzJJS0t2YV93N0F3?oc=5",
+      "pubDate": "Thu, 09 Apr 2026 07:00:00 GMT",
+      "source": "amNewYork",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2Rrcm05OHlDa0VfdFRGdXFzWHplbjlYTzIyQkYtdFVXcGNPQmo3MVpVM2ZXS3VfSWFOeTNnSFlIa2EtZnU4cEticVhXVHd6TS1YcGRJSVp5UWhlWmo1TFZ0RzNSQnE2MEpwclV",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "President Trump's Budget Would Increase Homelessness and Housing Instability… But It's Better Than Last Year's Proposal",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNExFd0laRXFnLTZzT2pkQlVCbXMtNVRod2stRzV6bHJCb0tld3B1alN4UGNoc1hHQmpxM2dKRWtYQXZuazV3enhfZ1hGR0kydDRiOEdBc21vNGJacHRRcF82amhzekVnMmlIVkF0NUxQd1RIanpGRFA0cjRNR0hVSGgxY09FRkoxTGpLbXpiRS04a3pwS3YtQ1czVUd5YXpoRlpBUmFxR0NzbjVILWpNQ0FGaHBteVZsYkJsQVo3d1puc3hPa2ZqMnZ6aUgwLXFiSGtsVWFEZzZjdnNYRnZZbg?oc=5",
+      "pubDate": "Wed, 08 Apr 2026 07:00:00 GMT",
+      "source": "thenyhc.org",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNExFd0laRXFnLTZzT2pkQlVCbXMtNVRod2stRzV6bHJCb0tld3B1alN4UGNoc1hHQmpxM2dKRWtYQXZuazV3enhfZ1hGR0kydDRiOEdBc21vNGJacHRRcF82amhzekVnMmlIVkF",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Renovate or Replace: The Fight Over How to Fix N.Y.C. Public Housing",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWTBpcHhmcURoWXh2cmVpeS1IcHJKNmJPNjFubDZ3dUdMaUVmWXFsTlNmZ3VMclNobFBKckdWeE9nekUtTWJfbzJKVHFnYmxpekZUaFRraVNwM2dCWHRGX2lCQkhycU1BTV9jOFIycWxNc0xrRjVLOUhYSkhmckd6QVoxeGxUQ01QSThKTlRVRHRPbTdfRDJYbTYzcTJmd0RDM3hfVUVlNUl4RlRud1pKZVVzZHN5WHFR?oc=5",
+      "pubDate": "Sun, 05 Apr 2026 07:00:00 GMT",
+      "source": "The New York Times",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWTBpcHhmcURoWXh2cmVpeS1IcHJKNmJPNjFubDZ3dUdMaUVmWXFsTlNmZ3VMclNobFBKckdWeE9nekUtTWJfbzJKVHFnYmxpekZUaFRraVNwM2dCWHRGX2lCQkhycU1BTV9jOFI",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "N.Y. AG's office to appeal state Supreme Court's Section 8 voucher ruling",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbklLZ3I0dnJ1bkZwWjk3enVTQ1pycEVOaFV0bWprYVIwNjJtT0hHWkFyS2Nxa3FWZXBNajMtWk1obml2bGRZWWFqY2RxcHVjSE4wdnZxYU9pY0phZFBKZktIR3F3akJfdXFvanp1eVRLMUY5eUVLcVVpel83M1dDR0czNXV6WXNKM19zYmo1QXJVeFVVczY1M1lITDVHOGwydkhSTUlDTU5kZw?oc=5",
+      "pubDate": "Thu, 02 Apr 2026 07:00:00 GMT",
+      "source": "Spectrum News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbklLZ3I0dnJ1bkZwWjk3enVTQ1pycEVOaFV0bWprYVIwNjJtT0hHWkFyS2Nxa3FWZXBNajMtWk1obml2bGRZWWFqY2RxcHVjSE4wdnZxYU9pY0phZFBKZktIR3F3akJfdXFvanp",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "New York AG appeals ruling that could allow landlords to choose not to rent to Section 8 tenants",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTjdaRGZWeXlpSFlKWTVIdWRQVHJlejdkX3ZsV1BMVFpTVTNtdks3NjNNS2QzWm9LMVd0MVp0VmZuQWVPdDhySFpOOEcxdEJFTm9QYnNrdHUzbmR2TFZKYXM2cE0wSkdTWmFRbXdMOW0yejdvYU05MWpNUllfcDJsUG5KcjBNUlFxQVVsbS1MRFY4N0hoMlRoa19jU1M4dFlJaElwN1NMUk5jMDl2OFpER0lYWFQ5RHZ1OXl1TGd3MVd5dw?oc=5",
+      "pubDate": "Wed, 01 Apr 2026 07:00:00 GMT",
+      "source": "Central Current",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTjdaRGZWeXlpSFlKWTVIdWRQVHJlejdkX3ZsV1BMVFpTVTNtdks3NjNNS2QzWm9LMVd0MVp0VmZuQWVPdDhySFpOOEcxdEJFTm9QYnNrdHUzbmR2TFZKYXM2cE0wSkdTWmFRbXd",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Upper West Side affordable senior housing project breaks ground",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUktfNVF2VFF2Q0t4Z1FPTzZ2SnFFR0VrcjlLaFNyRmF1VjJHWmZkU0ZBTHVJSjZlMDdKVWdDQ2s5Y0s0c1ROVVhVWFJfZkpTVnJ4UENZamRNT2xoVEV1SmNYMjRlT0tTV2ctQzhRbHpPdkd6bXZtOXpZTUpVWGc0VzdKQXItTlZqSGJHV0FOcw?oc=5",
+      "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT",
+      "source": "6sqft",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNUktfNVF2VFF2Q0t4Z1FPTzZ2SnFFR0VrcjlLaFNyRmF1VjJHWmZkU0ZBTHVJSjZlMDdKVWdDQ2s5Y0s0c1ROVVhVWFJfZkpTVnJ4UENZamRNT2xoVEV1SmNYMjRlT0tTV2ctQzh",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Brooklyn and Queens rental buildings violated disability access laws, lawsuit alleges",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0NwVDhPUTl4S05VWmxDQUtxcEtQS3NUMmdLbTlJSmdlVzl1MTlCVVRyb1hfWGZvQkI2aHljck11M0JNWVJBWVBOMHFhdW9tNE5tOWhLLTdmZktvSDRLZXc0ZnVOWWpxOHNFUy1OTGw0QTlaNkdfanloT2Z6eGVBMFJza3FJWktraHJtUTdtVmE4SWU1UVU4R0NHaw?oc=5",
+      "pubDate": "Mon, 30 Mar 2026 07:00:00 GMT",
+      "source": "Crain's New York Business",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0NwVDhPUTl4S05VWmxDQUtxcEtQS3NUMmdLbTlJSmdlVzl1MTlCVVRyb1hfWGZvQkI2aHljck11M0JNWVJBWVBOMHFhdW9tNE5tOWhLLTdmZktvSDRLZXc0ZnVOWWpxOHNFUy1",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Over 35 and living with roommates? It’s a growing trend in NYC",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWktsMUx1NFRabUwzcnFEcHNtR2hMcko4Z0lGWnBPU1hnakJfTmVEQkRnRU54RzRrdmxYeERhaWI5cllpVHRmODdDanZDMXJNQkphODdIM1JpYjBrZFVrcFFQbHV2T0dLbjdzVTZGUEdEN3ZBRmJvZGJpLW1hclpsSE5WdFNnalFUOC1RQlhrTUs?oc=5",
+      "pubDate": "Fri, 27 Mar 2026 07:00:00 GMT",
+      "source": "Brick Underground",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNWktsMUx1NFRabUwzcnFEcHNtR2hMcko4Z0lGWnBPU1hnakJfTmVEQkRnRU54RzRrdmxYeERhaWI5cllpVHRmODdDanZDMXJNQkphODdIM1JpYjBrZFVrcFFQbHV2T0dLbjdzVTZ",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Why 24 Seniors Are Holding Up NYCHA’s $1.2B Plan to Demolish and Rebuild Chelsea Complex",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQano1dnd3TXlUNGZNaFRVSEpxY3I4eFdQdFB1YlBaMTh0Uk9PN3gwZVM5dlloM2k1UXF2eXhZMDlIVzVCVGtCcFJvX1ZKQzF2UXFOZEtpazlTNHlJLThjUmdkX3c2YzVXZXFPaHQtYmk1YmNTbHQ0RUhhUktxaGR3Q1dVaHE3a1pWMmVHOXlnSlRNaVE?oc=5",
+      "pubDate": "Wed, 25 Mar 2026 07:00:00 GMT",
+      "source": "The City Reporter",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQano1dnd3TXlUNGZNaFRVSEpxY3I4eFdQdFB1YlBaMTh0Uk9PN3gwZVM5dlloM2k1UXF2eXhZMDlIVzVCVGtCcFJvX1ZKQzF2UXFOZEtpazlTNHlJLThjUmdkX3c2YzVXZXFPaHQ",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Thousands of New Yorkers at Risk of Losing Funds for Rent With No Fix in Sight",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkowUzhpWlhJSzExRzRDamtUUDJsN3Z1QTU2Yl9hamhWeDRCOW5ncWM1RzQ2dWtobjB2TGlhMmNQMV9VcF9adUUwWmJYazFtSjgteVlyMllsQXB4a0JzZFhBdmpCY2p2cnpXdWFkQ1psYWhfa3dBUHBKZTlTS0UyamZub0pUU3F3b0VvSWpyYzJrMWY5c1E?oc=5",
+      "pubDate": "Tue, 24 Mar 2026 07:00:00 GMT",
+      "source": "The City Reporter",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkowUzhpWlhJSzExRzRDamtUUDJsN3Z1QTU2Yl9hamhWeDRCOW5ncWM1RzQ2dWtobjB2TGlhMmNQMV9VcF9adUUwWmJYazFtSjgteVlyMllsQXB4a0JzZFhBdmpCY2p2cnpXdWF",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Landlords could not deny housing to tenants because of their Section 8 voucher. Now they can.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXQ1SUpoM0NOaWlRWWF2c3lLQm5rSVM0YjJjU2MtaVY3T05FNFRtemdqdU5RQUdJRUpuWWtZemtjS2RPdXhNeHdxNVpsN2trSWJSZWJERFlOZk95OHJwNTdiQjlUSXNKRUsxc21idTVvV1ZGTFg0UGtqX3daTDczWWoyVmFwN1A1NDdkWU1SZjNkUy1yX1F5VHV3UWJjZGFhdk5mSlRFOWlydy14S0QyOExYaUNqazFIeGFR?oc=5",
+      "pubDate": "Mon, 23 Mar 2026 07:00:00 GMT",
+      "source": "Central Current",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXQ1SUpoM0NOaWlRWWF2c3lLQm5rSVM0YjJjU2MtaVY3T05FNFRtemdqdU5RQUdJRUpuWWtZemtjS2RPdXhNeHdxNVpsN2trSWJSZWJERFlOZk95OHJwNTdiQjlUSXNKRUsxc21",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Opinion: Expand NY’s Housing Access Voucher Program",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzVW1FV1RMcTdEV0pxR2l1SDFzdHBYbjBtU1ZXOVBGWmtCdWJCZEJfTmlvOWdiTlhJNGI4Sk41T3JsUXVSbE1uNHl2UXl0UGZpbWIwOS12MUJ4NGF1b3B4UFR5RlpBcHpqaXNZMXpzYlpRVmlUWnpHZXNGaFNjQQ?oc=5",
+      "pubDate": "Wed, 18 Mar 2026 07:00:00 GMT",
+      "source": "City Limits",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBzVW1FV1RMcTdEV0pxR2l1SDFzdHBYbjBtU1ZXOVBGWmtCdWJCZEJfTmlvOWdiTlhJNGI4Sk41T3JsUXVSbE1uNHl2UXl0UGZpbWIwOS12MUJ4NGF1b3B4UFR5RlpBcHpqaXNZMXp",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "DA Alvin Bragg says housing fraud is having a ‘moment’",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLURCV3B5UFFRbTQ5V1lpMzZndkxQckFpQUNocjczM2gwX09QYm1DczhIM1FDZzJLTDNmVk1KWFBILXFQWTB3WjJuV3JoMGhLNEpSdHB3TmNrcFpPYndrTElzdktGRUJLb3pEYTJNSDRpM2JWT3VzckVCQkRpREFxbGRNb3lPSGo3TUZCTi1XRlFydw?oc=5",
+      "pubDate": "Fri, 13 Mar 2026 07:00:00 GMT",
+      "source": "Crain's New York Business",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQLURCV3B5UFFRbTQ5V1lpMzZndkxQckFpQUNocjczM2gwX09QYm1DczhIM1FDZzJLTDNmVk1KWFBILXFQWTB3WjJuV3JoMGhLNEpSdHB3TmNrcFpPYndrTElzdktGRUJLb3pEYTJ",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Where Gays Go To Retire (Safely, Supported and Well)",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcWtPVlNDX0hPZ0Q0NjhTSE1wblRad3FHQmx5d1dYdmtKcDZaMHl6MXphUXNfYjBaWUdjZlE3ckFtWkVmUjNxcDdSNVlEYVZEcFdTeVJ2UDFOc2cyMldEZWNBazhKelVUcThwdFIyUkNHVXBVUFZVR2o0MmNKSl81ZTdBVGR6enRySjhOSXNZUkNrdXZw?oc=5",
+      "pubDate": "Wed, 11 Mar 2026 07:00:00 GMT",
+      "source": "Showriz",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNcWtPVlNDX0hPZ0Q0NjhTSE1wblRad3FHQmx5d1dYdmtKcDZaMHl6MXphUXNfYjBaWUdjZlE3ckFtWkVmUjNxcDdSNVlEYVZEcFdTeVJ2UDFOc2cyMldEZWNBazhKelVUcThwdFI",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "New State Housing Vouchers Will Serve About 1,000 NYC Households. Lawmakers Say It's Not Enough",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNem9jbElXTWNGcEFCRzhQSDNja1c0Q0hBTm85OU5sWnZjc2MzZ2JpSVlKYTZvai1TWVNoTXg1NUlYZ191THNva3ZCRlBCLS13RFVsYjJad2ZfT01QUEpQLTRVbktDY1dqS24zcG9lQVlXYVZWVmUwcEJZQnNLak1obHp3WHNGYzlsX0lBaC01eWVhZFhzUGdTSGlMMFB6NDh3Q3FuMGUzU3F6SFFPOUdsWnl4X2xub3c?oc=5",
+      "pubDate": "Fri, 06 Mar 2026 08:00:00 GMT",
+      "source": "City Limits",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNem9jbElXTWNGcEFCRzhQSDNja1c0Q0hBTm85OU5sWnZjc2MzZ2JpSVlKYTZvai1TWVNoTXg1NUlYZ191THNva3ZCRlBCLS13RFVsYjJad2ZfT01QUEpQLTRVbktDY1dqS24zcG9",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "New York law banning discrimination against Section 8 tenants struck down by judges",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ0JVVHM1QVZhaVRlR1hPSFp3d0o3cmNLbEU1VGxqQmRvV0NLRzM1QUFsUWtpZXFoVUtnMGZKUVhPV21nTGl1dmF5bDZfVVdPLVh6WTVhNUVKaDRUT2lOMmNDdzhZTklCSjlRbDMyeXdobHZlR3JSWWJPbTdncWMxVTVscWVxYWxOdmV6TkFEZl8zUm1pOERHYXRWcmRkUW1VajVhaTJCMzM4Zw?oc=5",
+      "pubDate": "Fri, 06 Mar 2026 08:00:00 GMT",
+      "source": "6sqft",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ0JVVHM1QVZhaVRlR1hPSFp3d0o3cmNLbEU1VGxqQmRvV0NLRzM1QUFsUWtpZXFoVUtnMGZKUVhPV21nTGl1dmF5bDZfVVdPLVh6WTVhNUVKaDRUT2lOMmNDdzhZTklCSjlRbDM",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Protection for Section 8 Renters Is Struck Down by N.Y. Appeals Court",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3o2bmFKdGI1RThJc3g5VjhDaWZzWVdseGZ5QmxLS2hQMFlWOTF4Y2hTNm1WMnQyVUQ3dVR1X0NHRTRUSXdZLVBSX0NkalRaYnMtZ0J1OFJqNmZOQWRBQnBqN19vbEZUWVpxTDZaRURtWWxqNkdnY2NLU0p3V1p6UUM2TTYyQkZCcjRz?oc=5",
+      "pubDate": "Thu, 05 Mar 2026 08:00:00 GMT",
+      "source": "The New York Times",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3o2bmFKdGI1RThJc3g5VjhDaWZzWVdseGZ5QmxLS2hQMFlWOTF4Y2hTNm1WMnQyVUQ3dVR1X0NHRTRUSXdZLVBSX0NkalRaYnMtZ0J1OFJqNmZOQWRBQnBqN19vbEZUWVpxTDZ",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "pr-20260305",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mNlkzZ0VSWHlJdTUtRThWRjhjbnNBX3ZjY0VEdkRYZE01d0lGNWlSYUdUa1pELXdDRkpyUy1rZWhpWVFkNWJFSFVvNUZ1bGFjN1pZaTZRUFctVGt6cXFscnd6b0dScnpXb3hTRUVPOElWdnpkcEE?oc=5",
+      "pubDate": "Thu, 05 Mar 2026 08:00:00 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9mNlkzZ0VSWHlJdTUtRThWRjhjbnNBX3ZjY0VEdkRYZE01d0lGNWlSYUdUa1pELXdDRkpyUy1rZWhpWVFkNWJFSFVvNUZ1bGFjN1pZaTZRUFctVGt6cXFscnd6b0dScnpXb3hTRUV",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Section 8 voucher ruling shocks housing community",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JsUXdUaDFESEh5MzkzRXFHakx2Z2F1ZUJhRkY5Nkk0UVdrS2JyWkdsYmN5OFg5b190Qk5taVZ1ODJsN2UtNHQ1NllPY1kzclQ1ZlQxUEgzZTdOOTBOam9IOTdBdUo5QmhTU1MtUkhZdDhhaEZOMm1NQTlyU2Q1Q3hTc1JEcGxKUEhxUA?oc=5",
+      "pubDate": "Thu, 05 Mar 2026 08:00:00 GMT",
+      "source": "Spectrum News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JsUXdUaDFESEh5MzkzRXFHakx2Z2F1ZUJhRkY5Nkk0UVdrS2JyWkdsYmN5OFg5b190Qk5taVZ1ODJsN2UtNHQ1NllPY1kzclQ1ZlQxUEgzZTdOOTBOam9IOTdBdUo5QmhTU1M",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Displaced Fairmont Tenants Wait &amp; Wait &amp; Wait For Elevator Fix",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUVqaW9kR3J0WjQwYkhPZkJDWnlXM043QUVyazEwQmpZVVpYMUItdkpYTlBIeGdPYlBRNFJDeXJwUDcwRmJ6VXVMd0t2STRpUUhteHN5ZWZmbW9sQjFrcWhLSUFFYUJCVUkwZnNfcy15SG9tVHl2c3VNSTlkaVJNSzNzam9RS1RDQ0NlREZwaGw5eURDVWpHWVdvcUdieGxzdlhlc3NZemZPZUlySlZha0dpZzU?oc=5",
+      "pubDate": "Thu, 05 Mar 2026 08:00:00 GMT",
+      "source": "New Haven Independent",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUVqaW9kR3J0WjQwYkhPZkJDWnlXM043QUVyazEwQmpZVVpYMUItdkpYTlBIeGdPYlBRNFJDeXJwUDcwRmJ6VXVMd0t2STRpUUhteHN5ZWZmbW9sQjFrcWhLSUFFYUJCVUkwZnN",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Mamdani appointments to RGB board pave the way for a rent freeze",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmRPZEFGQlk3Z01GUnhYWTEyTFFjTW43UGVCcHpLNGc3aFV6YjhMUjNkS1BTTFBzZmF0anhLWGZ4YzkxVlF5ZG9QN2JNdFg4T240S0xGQks4Q1RUMmQwUzNrZjNPYnJyTk5peC03X0RiYklTV0Vvd05uTTl2QWgxa0FtVHRmX3lLcjlvbnBtMUJqNmtoeE5yQjRtNHcxbkpocWt2S1N1SGp3S3hhaWdV?oc=5",
+      "pubDate": "Wed, 04 Mar 2026 08:00:00 GMT",
+      "source": "Brick Underground",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmRPZEFGQlk3Z01GUnhYWTEyTFFjTW43UGVCcHpLNGc3aFV6YjhMUjNkS1BTTFBzZmF0anhLWGZ4YzkxVlF5ZG9QN2JNdFg4T240S0xGQks4Q1RUMmQwUzNrZjNPYnJyTk5peC0",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "HUD proposes time limits and work requirements for rental aid",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2txVndxVHoxOVNUb1drZU9KdWFGZC1XWU5ZTkcxZFR4LXFFME9ycDZoYTR6MnF6SnNKSDZvTDFzT3Q5cVotb2N5WGMwbW0zQWM5bkRXbkxHa3VIdEZ2b0djR2s2b2p1MGVJMElqS0EyNmJzbVg3VzZqZnFVVHNxUDlkRzlGOUw3c0ZNamdLSFV1U29GS19GbWV4REJQWFVIMWRQSQ?oc=5",
+      "pubDate": "Fri, 27 Feb 2026 08:00:00 GMT",
+      "source": "NPR",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2txVndxVHoxOVNUb1drZU9KdWFGZC1XWU5ZTkcxZFR4LXFFME9ycDZoYTR6MnF6SnNKSDZvTDFzT3Q5cVotb2N5WGMwbW0zQWM5bkRXbkxHa3VIdEZ2b0djR2s2b2p1MGVJMEl",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Federal Proposal Would Ban Undocumented Immigrants from Public Housing. What Would the Impact Be in NYC?",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnVuT3plRlU2M0FRZ1FvSjRiYndDaUxXTkRXdlAzWnk0Z2p0MFRBemtURE9rdTNlR3AtaHdWU0tlenRWbE9MTDBPT2VtTUhoZEx4ZjVqX3ZPTWR1TzgtOGpPUkI3XzdkYjNYeWhXa3cwV3RrNTZjbUVmVnpoUDU3cGctZ0lpRG1DdC1PLTBySmVuSXZ3OTVDTTFKSTIyY0JKa3o3WnNPYzk2TFFqdE1Nc3I3b2hPTm5wRXZOSlBYTQ?oc=5",
+      "pubDate": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "source": "City Limits",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnVuT3plRlU2M0FRZ1FvSjRiYndDaUxXTkRXdlAzWnk0Z2p0MFRBemtURE9rdTNlR3AtaHdWU0tlenRWbE9MTDBPT2VtTUhoZEx4ZjVqX3ZPTWR1TzgtOGpPUkI3XzdkYjNYeWh",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Federal Programs",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa01ZRkxBNHlrSnVVZENyTHp3UFRXMXI3Z3pDenRuVFgxb1VkS2xFLVJ1eDVRMDZjcnNQVGhXbjJLYVlnQThXb1B1b3Nib282Qm93TlFrb0htNlVfaHQ5NHRrZ2dhaTRma3ZFeWtlNVBiMG40bDhUbGpDR1Z3MDdRdlpwZVhYSkNnZGhR?oc=5",
+      "pubDate": "Mon, 23 Feb 2026 08:00:00 GMT",
+      "source": "NYU Furman Center",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa01ZRkxBNHlrSnVVZENyTHp3UFRXMXI3Z3pDenRuVFgxb1VkS2xFLVJ1eDVRMDZjcnNQVGhXbjJLYVlnQThXb1B1b3Nib282Qm93TlFrb0htNlVfaHQ5NHRrZ2dhaTRma3ZFeWt",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Federal Housing Programs in New York City",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcGhEc1A0ZVUyVWNiQjctbXpyLXJEb0d4UlUyYUJZRmMzaGRtdUtSUnNZMzdERzMwcjlZNmg2aUJNTHA0V2dwcDl5QTFCTHJPbFRWMVJNcXlBZTBJMnRGb3E5ZUpvb2JUNjhtcm1qdWo4dlV4OVpiVVZ3YVowTWp3cWtBaUFSM3VLSTNzY3NzakVjNUhTV2RQREx4dERCX2llMmNJa0lNM1Y?oc=5",
+      "pubDate": "Mon, 23 Feb 2026 08:00:00 GMT",
+      "source": "NYU Furman Center",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcGhEc1A0ZVUyVWNiQjctbXpyLXJEb0d4UlUyYUJZRmMzaGRtdUtSUnNZMzdERzMwcjlZNmg2aUJNTHA0V2dwcDl5QTFCTHJPbFRWMVJNcXlBZTBJMnRGb3E5ZUpvb2JUNjhtcm1",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Policy Implications",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY1FZdzBrcEEwLTY5TVYxRFZyeEotSk1NZlpISy1iZTVSMlhrQXJENkJwcXdmc1N1aXlGbU1tNmlBSlZVSTg0WjJ5WXpRMnVzY0F1UExuTm1uSG9YZG1wQ0ozT1k2d2VYQl9oT2pBSWFXRkIyN3hya1A3b2NMS3N4MXpFNDZqRzlodTRZMXhxdw?oc=5",
+      "pubDate": "Mon, 23 Feb 2026 08:00:00 GMT",
+      "source": "NYU Furman Center",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOY1FZdzBrcEEwLTY5TVYxRFZyeEotSk1NZlpISy1iZTVSMlhrQXJENkJwcXdmc1N1aXlGbU1tNmlBSlZVSTg0WjJ5WXpRMnVzY0F1UExuTm1uSG9YZG1wQ0ozT1k2d2VYQl9oT2p",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "The 2026 Who’s Who in Affordable Housing",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMWFsZk1OUVlQaXpNRkx3dlFRbU80U0Z5U051NldvTG9OTHFGTWsxcW15UEpBamk5dGVaajV6eVA2c1IwWWtUSTl1dW0xTVEzZlJVUFc5eUhuZVVhb2VOV3Rxb19zQnFjV1pwNUJxVEVWc2wzZUMya1M2RF9EX2dxTGJkLWwtaEVka0pETEdZWGJCSV9QWXc?oc=5",
+      "pubDate": "Mon, 23 Feb 2026 08:00:00 GMT",
+      "source": "City &amp; State New York",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOMWFsZk1OUVlQaXpNRkx3dlFRbU80U0Z5U051NldvTG9OTHFGTWsxcW15UEpBamk5dGVaajV6eVA2c1IwWWtUSTl1dW0xTVEzZlJVUFc5eUhuZVVhb2VOV3Rxb19zQnFjV1pwNUJ",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Understanding Different Segments of New York City's Rent-Stabilized Housing Stock",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkFtdGdJQjRlVkxxeEJBNWpReFpZN21vTE10bFpkOWlpWHlMcnI5RWRTYjdLaU1aTTl5TVFPbTdxRldHTmhYd1VtRldsU2pwT21HWG1pa0oyUXItWlVXT19iWlpETDhwZ0hGcGs2R1hZUFVQT210TUpqOWtrSmJ1TDVDYVhhX2Z1VGNNLWYwVmhLZWpDYmF5MU1rUGZBS2ZZUHp6SlFIMERXY3p6NTRZNlZHVXBGMHZFeTVGRXRFZw?oc=5",
+      "pubDate": "Thu, 19 Feb 2026 08:00:00 GMT",
+      "source": "NYU Furman Center",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkFtdGdJQjRlVkxxeEJBNWpReFpZN21vTE10bFpkOWlpWHlMcnI5RWRTYjdLaU1aTTl5TVFPbTdxRldHTmhYd1VtRldsU2pwT21HWG1pa0oyUXItWlVXT19iWlpETDhwZ0hGcGs",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "How to deal with excessive noise from a neighbor in a NYC apartment building",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRkM0VjRudGtYRjNVVS1sMEs3dmpQSy1Qa0Q3UnlWYklzaVVqS0dUVnVhOXk0UXkzX0gwMk9rbkxtMmpwTlY3NmxqbFBFTm9Kakt3RmJxM0RFa21sdGx3eE9MOW9MX2ltRnI2M2VYcXJZZ0FkOHhTQUl4ekQ2Q3lfVU00dmtIREVmSnNHbGwyVXRyOGpfS1hnWXRSZTJVeW9iUWhUQ2R0U3hDZk1JVTdSNmNOekd3VXNlU0FBSDZ3NXdaX1N6N1hjZg?oc=5",
+      "pubDate": "Thu, 19 Feb 2026 08:00:00 GMT",
+      "source": "Brick Underground",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRkM0VjRudGtYRjNVVS1sMEs3dmpQSy1Qa0Q3UnlWYklzaVVqS0dUVnVhOXk0UXkzX0gwMk9rbkxtMmpwTlY3NmxqbFBFTm9Kakt3RmJxM0RFa21sdGx3eE9MOW9MX2ltRnI2M2V",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Hochul Wants to Expand Rent Freezes for Senior &amp; Disabled New Yorkers. Can the State Get Them to Sign Up?",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczczMkJlV3M0X0UxX2laNExMQ1VCTDZXb2IyU0I1anVTNy1rTjFpd1RicDJ5d1RHQi1wc0pzM1l5YzRHVUl5RW1pRmt1eEtNNzl5WXhKbVRpUFF6blV6UFA2cmVtVlc0OHF4VnZtUmJDeFhwTEhuVTR4elhkeW1kNk9STS1nWEFZRU1aa0tHS1hPbGRfUkJDdGVUckhOQ0FoRzZtbFJkMWxIRTFnY1ZqcFBsZTF6QVRjUEZSZVR0RWF6TDg?oc=5",
+      "pubDate": "Wed, 18 Feb 2026 08:00:00 GMT",
+      "source": "City Limits",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczczMkJlV3M0X0UxX2laNExMQ1VCTDZXb2IyU0I1anVTNy1rTjFpd1RicDJ5d1RHQi1wc0pzM1l5YzRHVUl5RW1pRmt1eEtNNzl5WXhKbVRpUFF6blV6UFA2cmVtVlc0OHF4VnZ",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "$0 Rent For Seniors In NYC — Meet The Newest Affordable Housing Lottery In A $143M Brooklyn Building With A Skyline-View Laundry Room, Fitness Classes And Free Wi-Fi",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aT2RDNUlzUjVhU2ZwdUJiSXREbmRjMU1UWDM0WTQ5YjNzNXFnam12b3hlWWhQczdPX0Q0NkVKZmpXYTcySUN3cW5PbVA1LTZzc0lHOEVCcml4QWpDVUo3ek5LSkJXSXlnWU9YYng3Sm0?oc=5",
+      "pubDate": "Tue, 17 Feb 2026 08:00:00 GMT",
+      "source": "Secret NYC",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5aT2RDNUlzUjVhU2ZwdUJiSXREbmRjMU1UWDM0WTQ5YjNzNXFnam12b3hlWWhQczdPX0Q0NkVKZmpXYTcySUN3cW5PbVA1LTZzc0lHOEVCcml4QWpDVUo3ek5LSkJXSXlnWU9YYng",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "How Bronx Housing Court Became The Epicenter Of NYC's 'Cattle-Call Justice'",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTE5wMlltT1R5MklTU1RQU29yRDk5MnJxV05KRGhnOTRpa1JnS3FUdnJHWWNzMHZPcTRmRnBaY3J3d1RKSk9vVC1iSGU3cU8zLXk2cGRvdmRWY0RsdndvMnV4cGdIWENTLThiaWl2Zko0aWQ2VEs0WV9UcHdJcENVb3JFWVlJWm1BTElyLXNWTkFFS0VMOUhvTGp0LWk2QUpsWDZaR1BvVUszTlVLSjlkdHFIb3k?oc=5",
+      "pubDate": "Sun, 15 Feb 2026 08:00:00 GMT",
+      "source": "Bisnow",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPTE5wMlltT1R5MklTU1RQU29yRDk5MnJxV05KRGhnOTRpa1JnS3FUdnJHWWNzMHZPcTRmRnBaY3J3d1RKSk9vVC1iSGU3cU8zLXk2cGRvdmRWY0RsdndvMnV4cGdIWENTLThiaWl",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "pr-20260205",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aMTd2UVFxVm1VaERaX1BRQjVpMVBQdWx0NGJMOXJELW9RQzdqVUtZV1BZQjh3NERrOGt3eTV6YVk4OVM5czNNR29IQzJsUUpmc1hIelQtSzdDQTBNNnVLd3ZNa3Q5OThDUVZMbEhkQzVCMUVXR3c?oc=5",
+      "pubDate": "Thu, 05 Feb 2026 08:00:00 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9aMTd2UVFxVm1VaERaX1BRQjVpMVBQdWx0NGJMOXJELW9RQzdqVUtZV1BZQjh3NERrOGt3eTV6YVk4OVM5czNNR29IQzJsUUpmc1hIelQtSzdDQTBNNnVLd3ZNa3Q5OThDUVZMbEh",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "New all-electric affordable housing complex opens in Rochester, aiming to reduce carbon footprint",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUg5LVZzWWVEd0lBUEFtRU95T1VsdHRvXzRwOGdnUU9ZSkxTWHIyNU0yckRCYm82RFRLMVlMekNIUEJkWjVVcHpyelhoQmpjYkcydG5JMjFFNFlYZmV1cVdyN1REVGx2aE1xZ2k1UVN4NjViUFNXV3dDVkVIRkVIVkVDcENZVTdSNG9EcW9qNWpNLU1tLWpYYUtzbkl6UmUzOXcxSHgta2hWdjhjTG9xWm5HeUhzZXY2RFhfSmR0QkxiZ09DUUE?oc=5",
+      "pubDate": "Thu, 05 Feb 2026 08:00:00 GMT",
+      "source": "WHEC.com",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUg5LVZzWWVEd0lBUEFtRU95T1VsdHRvXzRwOGdnUU9ZSkxTWHIyNU0yckRCYm82RFRLMVlMekNIUEJkWjVVcHpyelhoQmpjYkcydG5JMjFFNFlYZmV1cVdyN1REVGx2aE1xZ2k",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "My Landlord is on the Worst Landlord Watchlist. What Now?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tcXNLOHJLOE5oa3B6OVJWVkc1U3NSOW1aZDEyaDdhblVxQXB3S2h3Tm9JSy00a3V3MmVjajJLODIybHJ1cEZVVi01eGl2dDZOUGg0MFNvTXloNlhoZlJaVk4tMHZKNE5ZOFdTeGdZTQ?oc=5",
+      "pubDate": "Fri, 30 Jan 2026 08:00:00 GMT",
+      "source": "Office of the New York City Public Advocate (.gov)",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5tcXNLOHJLOE5oa3B6OVJWVkc1U3NSOW1aZDEyaDdhblVxQXB3S2h3Tm9JSy00a3V3MmVjajJLODIybHJ1cEZVVi01eGl2dDZOUGg0MFNvTXloNlhoZlJaVk4tMHZKNE5ZOFdTeGd",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Housing Justice for All, Kavanagh, Rosenthal, and Shrestha Call for 2026 “Make Rent Affordable” Legislative Agenda",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3gtZ09lZTRFZFJUZk01c3cyd241ZGNQMDA5SEM0SHlFRnhsWnZyMmJvQnNCczRqSk0tU2hta0RqbnZ3eTE2eU85dFkxUGZ6RHV3Rmp4RVlHZE05Xy1NZjI1azhMQVFVLWxka0VJd3RVV3pKZWotZmdSOFVjbzZ1WGt5YWF5SjZhM0ZZYUUyRlJjVGRPSkVKV2taZUROS1huanhVV1U4aEFKbXhjRHpJZGFuLTI4LW5JbURDUQ?oc=5",
+      "pubDate": "Tue, 27 Jan 2026 08:00:00 GMT",
+      "source": "The New York State Senate (.gov)",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3gtZ09lZTRFZFJUZk01c3cyd241ZGNQMDA5SEM0SHlFRnhsWnZyMmJvQnNCczRqSk0tU2hta0RqbnZ3eTE2eU85dFkxUGZ6RHV3Rmp4RVlHZE05Xy1NZjI1azhMQVFVLWxka0V",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Congress Defies Trump By Boosting Money for Housing",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZlZ0cmIwa0d5WTF2WXQ4TjJHYWFGZHhlbkZlZlBha3NGZ0NGMHRpWWVGYlh1REtTelg1bkxCUkMtWGwtZ3dhX29jdjBHT2tVYlpyZU14eHpXR05pUndzX2U3blRUZE1Da05WNzFuVXFtQ0dnMXpmaUxQN3NZVGNrX3JWLTFRN1k?oc=5",
+      "pubDate": "Fri, 23 Jan 2026 08:00:00 GMT",
+      "source": "The City Reporter",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOZlZ0cmIwa0d5WTF2WXQ4TjJHYWFGZHhlbkZlZlBha3NGZ0NGMHRpWWVGYlh1REtTelg1bkxCUkMtWGwtZ3dhX29jdjBHT2tVYlpyZU14eHpXR05pUndzX2U3blRUZE1Da05WNzF",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Chicago to be part of first anti-gay housing discrimination study",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRzlOWWsyZ3dmQ2tyeXpNTWE0blNZLVp2ZVVVMnJ4YTZKM0gwRHYwaS1yQnRLWGFxdGhMSnU2UGlBMWg2SGRYTjJaR2VPNUZiMHdJOU52eWg2dlp5WGQ1am0xT0JHZDdqaWMxRlYyNWt3RGlxbUQ5NXdQUllMeHVwMTE1LUNqN0ZEZEhDeFRzTUxENjA?oc=5",
+      "pubDate": "Fri, 16 Jan 2026 11:30:21 GMT",
+      "source": "ACLU of Illinois",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNRzlOWWsyZ3dmQ2tyeXpNTWE0blNZLVp2ZVVVMnJ4YTZKM0gwRHYwaS1yQnRLWGFxdGhMSnU2UGlBMWg2SGRYTjJaR2VPNUZiMHdJOU52eWg2dlp5WGQ1am0xT0JHZDdqaWMxRlY",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Mamdani stands behind tenant tsar despite white supremacy comment in resurfaced tweet",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYVYtanI2SDNpX0htMEFWQWtaeVlnbjZJNWVOeHROb2JnbE9LMS1hbTIweXNpdGpNYXMzTm9LeE9SQjRsdWdIcG1oZnFqTHV2THhaTmpQdE9mX01vTm5UWkZvUUxLZGFzY24wdEdLUHRERHJwTS0zemRRYnBndWxRdkpNcFM1b0t2bDVzaVMteGg3dms1MlpDX3BQZHJDTHhYbk44VFJ2VGdrbGtkY0ZqazB3emxXTy1OaHM0NUFXTzVOZDJWZGJCLXFVRWxwdWZDT2pVT3dETEY1OW9JMjZkV3FmcVhiN3pZdGI5NzNwV1ZkN2NOUXpGb09meFhxQnBiUjlBSkdDblE0cGM5LTdF?oc=5",
+      "pubDate": "Tue, 06 Jan 2026 08:00:00 GMT",
+      "source": "The National Desk",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxQYVYtanI2SDNpX0htMEFWQWtaeVlnbjZJNWVOeHROb2JnbE9LMS1hbTIweXNpdGpNYXMzTm9LeE9SQjRsdWdIcG1oZnFqTHV2THhaTmpQdE9mX01vTm5UWkZvUUxLZGFzY24wdEd",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "What to know about Cea Weaver, NYC's tenant advocate",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WejBEN1daOGFpeWIzeEo1MGFiczdZZ1BwZVFkd1pRR3Y5MXQ5U19zc0FKSTdpQUVJYjBoZE5QTVpPZkdXemV6ZlhRZE5keXphTnNKQzJaOGg4dVFDY3JaN1EtMGF4UWtOb3J3anVOOUh0RTRR?oc=5",
+      "pubDate": "Mon, 05 Jan 2026 08:00:00 GMT",
+      "source": "FOX 5 New York",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1WejBEN1daOGFpeWIzeEo1MGFiczdZZ1BwZVFkd1pRR3Y5MXQ5U19zc0FKSTdpQUVJYjBoZE5QTVpPZkdXemV6ZlhRZE5keXphTnNKQzJaOGg4dVFDY3JaN1EtMGF4UWtOb3J3anV",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "How Mamdani can bring rents down — with a blueprint that really works",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNzJ1WDNKckZTNTJGYm5McHpsYksyMERleDFuRkpkVlN1dnNBZ1o2MkRyTU84b0o1bmJ2Vl84VUM3Uk9kOHgyeW4yci1BMTNoMkxvemp4ZEs4S3FQNEZJTTRvS2l5a0tvUkFubjNXc09rckVuX0Nrc0pLR1UzVmxRam5tbS11NzJGUG85eFk4bnR3aHVQWnB6UGc2MlVhZw?oc=5",
+      "pubDate": "Sun, 04 Jan 2026 08:00:00 GMT",
+      "source": "New York Post",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNzJ1WDNKckZTNTJGYm5McHpsYksyMERleDFuRkpkVlN1dnNBZ1o2MkRyTU84b0o1bmJ2Vl84VUM3Uk9kOHgyeW4yci1BMTNoMkxvemp4ZEs4S3FQNEZJTTRvS2l5a0tvUkFubjN",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "The Built Environment and Public Realm",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjNXOTlTa0JFRDlYYmdSUXRQM2N1RTBTUDdyeHdidGhwYl9WRlExTnBwcmJjRzM0Z2NLRWhuOG9jRUJpazRSQjZzWHgtSjByN040ZmpZb0pvRUhjZ2dqSFJUSzlPcGNfSndtNnUtOWtPTnBDbVlrYzZKTnRhMTdjbG91NzRUdw?oc=5",
+      "pubDate": "Fri, 02 Jan 2026 19:29:38 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjNXOTlTa0JFRDlYYmdSUXRQM2N1RTBTUDdyeHdidGhwYl9WRlExTnBwcmJjRzM0Z2NLRWhuOG9jRUJpazRSQjZzWHgtSjByN040ZmpZb0pvRUhjZ2dqSFJUSzlPcGNfSndtNnU",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "City of Yes for Housing Opportunity",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclpUaGgxNW9RbEo5WXNvUlNRNUJHWjVfZEpxNVNCVTJPcUk1UzBqOXNWUDFadHQxLWJlYmM0Q0dUTEZqZ2FoV1AwYll2RkVZbU15N1RTUzlUSi1hOE53SjhGcHp0c2dCY3J3UjRIUE1qVXBnSk5kck4wNU0xTTcxc1RScWZVdlht?oc=5",
+      "pubDate": "Fri, 02 Jan 2026 19:27:34 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclpUaGgxNW9RbEo5WXNvUlNRNUJHWjVfZEpxNVNCVTJPcUk1UzBqOXNWUDFadHQxLWJlYmM0Q0dUTEZqZ2FoV1AwYll2RkVZbU15N1RTUzlUSi1hOE53SjhGcHp0c2dCY3J3UjR",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Mayor Mamdani Signs EO to Revitalize Mayor’s Office to Protect Tenants and Appoints Cea Weaver as Director",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnFpUnpQNWk0SDJkYnNLbnJjSV9FSmNGWENnd0FRSlRxVUhGMzBWMDlhcU9oX2hWZmpZYkZJUXptS2pDZTZheGwzZDJ2emxYU2RUb0JfZzBaZ3FKMk1CVEVjajRYbExLTFNsMVVVSzdxVURYbmtQclpfY0tXNncxTHB1eHI2VDdnRnZNQ25pUkpGdEpoQlM0SElCVlJwTV9zME91NGVQclFGd3k3cEc4OA?oc=5",
+      "pubDate": "Thu, 01 Jan 2026 08:00:00 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnFpUnpQNWk0SDJkYnNLbnJjSV9FSmNGWENnd0FRSlRxVUhGMzBWMDlhcU9oX2hWZmpZYkZJUXptS2pDZTZheGwzZDJ2emxYU2RUb0JfZzBaZ3FKMk1CVEVjajRYbExLTFNsMVV",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Adams vetoes COPA, housing measures dreaded by real estate industry",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14UXVVM2NoT1FFVXIxNFdxSkRfMVZ4emFtYnktRVdvME5Sem5wR3FRaWF4NTlEMDRRc2w3eG5pbVhRSk81dUMxSXdSd3I4bnZkRnQ5c1pLMFI1SUd5cUVDeER5SmFKdWdzd1B1ZERUdXVwWERuTkE?oc=5",
+      "pubDate": "Wed, 31 Dec 2025 08:00:00 GMT",
+      "source": "The Real Deal",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE14UXVVM2NoT1FFVXIxNFdxSkRfMVZ4emFtYnktRVdvME5Sem5wR3FRaWF4NTlEMDRRc2w3eG5pbVhRSk81dUMxSXdSd3I4bnZkRnQ5c1pLMFI1SUd5cUVDeER5SmFKdWdzd1B1ZER",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Opinion: Radiators, Tenants &amp; NYC’s Green Buildings Law",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9scmc1ZGFnbXRLVFBWUFFXWVpCcjBETjA2YTVleWZzbGMxSmE0VmpTTV9LZWp5aHdpa1ZhMEFyNE9US0xtRGNTMWhmRjhBWk9wc09BYk1FQnhhSjNiNEdlb0NlMGNUXzhUV0lFR3pfX18xc3JqNzZ1WVZ0WjNMN1k?oc=5",
+      "pubDate": "Mon, 29 Dec 2025 08:00:00 GMT",
+      "source": "City Limits",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9scmc1ZGFnbXRLVFBWUFFXWVpCcjBETjA2YTVleWZzbGMxSmE0VmpTTV9LZWp5aHdpa1ZhMEFyNE9US0xtRGNTMWhmRjhBWk9wc09BYk1FQnhhSjNiNEdlb0NlMGNUXzhUV0lFR3p",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Mamdani Builds Team with Fresh and Familiar Faces. Here’s Who’s On Board",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLU9tbkVZUlpFMms4QjY3dFBuWG8ybFNFYTRZV3dHdDlsRWhuT0dMSWlRVHpYWG9QU2tDSzVBMWhCZ1VPT240cGpRUGxpc2ZTNXN4YkxaT3Z3eEwza2pEREs0WVpWQU1Jb3NlcU83Z3pGaERmMlA0eUFnSDhrMl9MYkxBVUhPUlU?oc=5",
+      "pubDate": "Mon, 29 Dec 2025 08:00:00 GMT",
+      "source": "The City Reporter",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQLU9tbkVZUlpFMms4QjY3dFBuWG8ybFNFYTRZV3dHdDlsRWhuT0dMSWlRVHpYWG9QU2tDSzVBMWhCZ1VPT240cGpRUGxpc2ZTNXN4YkxaT3Z3eEwza2pEREs0WVpWQU1Jb3NlcU8",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Any tenant who pays rent “should have his head examined”",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNckEtRGxZNmcwenFfWHVJbXVkZlQ0YW9JMjFHVVRkby1ZX2hITVV5NDhIdl9TaFk4djRmV2xWbXQzb3Q5Wmd3WlR5VHRkN2hNbC1EbDBWbGZtczNhcVowTEgxRzhuM1p5LVRwZzVWUDc4RktsUWtoSEZrZVNFcmFpSG52ZC1Ia0RhTlJXNjVkN2l3aWRJZEVF?oc=5",
+      "pubDate": "Thu, 25 Dec 2025 08:00:00 GMT",
+      "source": "The Real Deal",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNckEtRGxZNmcwenFfWHVJbXVkZlQ0YW9JMjFHVVRkby1ZX2hITVV5NDhIdl9TaFk4djRmV2xWbXQzb3Q5Wmd3WlR5VHRkN2hNbC1EbDBWbGZtczNhcVowTEgxRzhuM1p5LVRwZzV",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "“Evict the Landlord!” Say Pinnacle Tenants",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zc1lRTFAxMnY1NGx6RVc2VkZRaWl6TWU2eV94cG0yMnlFSWFzR2dCQ19TSXhnTGpxb3RCd09vS2d2Nk1jVERHNmFPTlNTdGctd29FLU9RQ3hhY2tSZmw2ZlJiYWVTTGxpcEVHZWljdllmQll2SEk0?oc=5",
+      "pubDate": "Mon, 22 Dec 2025 08:00:00 GMT",
+      "source": "The Indypendent",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1zc1lRTFAxMnY1NGx6RVc2VkZRaWl6TWU2eV94cG0yMnlFSWFzR2dCQ19TSXhnTGpxb3RCd09vS2d2Nk1jVERHNmFPTlNTdGctd29FLU9RQ3hhY2tSZmw2ZlJiYWVTTGxpcEVHZWl",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Redevelopment of NYCHA complex in Chelsea remains a contentious issue for some. Here's the latest on the plan.",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd3FTMUNJZ2tXdmU4M195dVNxS3F3d0ZhVm9wd0RNY0xPbU92cGhEckdGb1g0TDA4WDhMTXpmc2x5bllZQldmUGRIbldQUVdnZkNiRTkyUXlIeEhzcTJlbktKa2JVQTJEM1o3X3dnWVdQd0xCZXdBUEl2Z3JlYm8yRkh5NXplWmROb0tSMkRuRk5YZUtVeHlERWlBZlZkWE9uVkNlMWZNM014UQ?oc=5",
+      "pubDate": "Mon, 22 Dec 2025 08:00:00 GMT",
+      "source": "CBS News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd3FTMUNJZ2tXdmU4M195dVNxS3F3d0ZhVm9wd0RNY0xPbU92cGhEckdGb1g0TDA4WDhMTXpmc2x5bllZQldmUGRIbldQUVdnZkNiRTkyUXlIeEhzcTJlbktKa2JVQTJEM1o3X3d",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Rent Control Creates Ghost Apartments",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc3NwZHk5aFFJRFVtVE9ueWJ2eTdaTVdXQ2IzNFJ4RjNVVDNfSmx2MG9teDRJbTA1XzVXSm5PR3o3dEdJTmpQcUNZZDBmbXRKcFJCUEM5M3JTRi0xb0FtYzlQU0dCNnZiTDRUZ1FHa09xTmlyVUJoSkRFNm54ZU5SRF92bVFMYVhFc1FSNExIaTVPTzBIaEtvTWZnOGxIUWxRWVE?oc=5",
+      "pubDate": "Sat, 20 Dec 2025 08:00:00 GMT",
+      "source": "Marginal REVOLUTION",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOc3NwZHk5aFFJRFVtVE9ueWJ2eTdaTVdXQ2IzNFJ4RjNVVDNfSmx2MG9teDRJbTA1XzVXSm5PR3o3dEdJTmpQcUNZZDBmbXRKcFJCUEM5M3JTRi0xb0FtYzlQU0dCNnZiTDRUZ1F",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Mayor Adams Announces Reappointments and Appointments to Rent Guidelines Board",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSGQ4M2pfZGdVM2RweXRXbjZKenNuNnV0V1FqcTBkaF9LdXVVSXRPNXQ2UDkxdzRfMUEyeDdfQTItWTJndXA1QnR4N2s1Q1RtNEh0SHdBcHF0MnlfRjRZbXRXdUdGdFQ3MVAtS2s2cVJoMG50LUJpVE8tb1dsa2tVSVk3elJjSHFoaU4yRm9qT3Zzc0NDQjdQRUs0OE5kUWVtZFJSSGxqUzVaRzU5RWRXMQ?oc=5",
+      "pubDate": "Thu, 18 Dec 2025 08:00:00 GMT",
+      "source": "NYC.gov",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQSGQ4M2pfZGdVM2RweXRXbjZKenNuNnV0V1FqcTBkaF9LdXVVSXRPNXQ2UDkxdzRfMUEyeDdfQTItWTJndXA1QnR4N2s1Q1RtNEh0SHdBcHF0MnlfRjRZbXRXdUdGdFQ3MVAtS2s",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Housing wallop: City Council passes COPA, other legislative overhauls",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVFvaUtDZjdOWlc5ZTZvcV9ETUxFMEZ1X2pZSnFXRmxIMk9Rek9hcUR5cWt0ZTQ4MTRhX2FYWVpvckctTmxaSC1Nc1U2Mk93TnpYTkJZeGpwZzhZLW1JQ195LXl3UlkxUFN2SmxIN0JCdGxGYVlub1BXUE1TbXVreEpSVzJNRVpvcUhqU0xn?oc=5",
+      "pubDate": "Thu, 18 Dec 2025 08:00:00 GMT",
+      "source": "The Real Deal",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVFvaUtDZjdOWlc5ZTZvcV9ETUxFMEZ1X2pZSnFXRmxIMk9Rek9hcUR5cWt0ZTQ4MTRhX2FYWVpvckctTmxaSC1Nc1U2Mk93TnpYTkJZeGpwZzhZLW1JQ195LXl3UlkxUFN2Smx",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Mold, subpar conditions prompt Tacoma apartment building tenants to unionize",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lejUyN1JaNDRrUlJMTC1CV2RSaktnSDNES0UyMmNuQUdXbE5vbWd1SDE4d3dMclRZR05qTWFhU1B5SDVBUkFWQkU5Z3FUaFh1MVhOU0drTXZNR3gwclhnU1dNLXliODU2SlNzazVWMkfSAXBBVV95cUxNOGthbkR0ZE1WUGpEMElZWUlZTHJkN3BwZERfeHlxMTQ0U1lJYnljZjE3VmtVUnVQaGRPbEVDNzNqZDMzeEJSR2JQRU5kU1l5NTFiN3daTUk4dmF2U2stUU1pMFF3OVVOSWh5WE1jSGNY?oc=5",
+      "pubDate": "Thu, 18 Dec 2025 08:00:00 GMT",
+      "source": "Tacoma News Tribune",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9lejUyN1JaNDRrUlJMTC1CV2RSaktnSDNES0UyMmNuQUdXbE5vbWd1SDE4d3dMclRZR05qTWFhU1B5SDVBUkFWQkU5Z3FUaFh1MVhOU0drTXZNR3gwclhnU1dNLXliODU2SlNzazV",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Opinion: The Community Opportunity to Purchase Act gives older adults a fighting chance to stay in their homes",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUI5QnV4Z0hGN1IzT2lXNVU3UGVuaTNFcHlMNEM5eC14Snl0cmVUMVJ4dXd4cmZqYWpRYWxXMjItUEJMZExJbVhPbmkyZUozcE1QUU5DeHduREZKcno2bXJoQ0dSTUJKT2ZyQTVnNHI3WjN6bDhGX19YOHhQSjhRYzl4R2FsN3pPejNESU1VYlpEZmV6Rnp1ZmFnRDR2OG4yN2tQWmpramhqYU13VHVadUg2dGZQUXpqLVc2SlNEZkFGcHNxcjIxSENWcE50Skt6YnFsV1hYdnE2V3NPbWdmMHNlTlhyUQ?oc=5",
+      "pubDate": "Mon, 15 Dec 2025 08:00:00 GMT",
+      "source": "City &amp; State New York",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUI5QnV4Z0hGN1IzT2lXNVU3UGVuaTNFcHlMNEM5eC14Snl0cmVUMVJ4dXd4cmZqYWpRYWxXMjItUEJMZExJbVhPbmkyZUozcE1QUU5DeHduREZKcno2bXJoQ0dSTUJKT2ZyQTV",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Beware the City Council's rush to empower nonprofit SLUMLORDS",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNblFUdTY5aGNsaG9MemJGZ21uTEMwdnVmTjVrZHBJM0Y5YlRhWTdfbldoeEw4eGduME1jY1ZSS2NUUl82aHFSREhaLVAwTEhnTnlXR3NtOWVKLTVuTy1nY2JWbWNNSkM5ZVBKTk90aVFNU2V2eVVaakxjdFZFMDBFUjBtcGpoeE1MVnJPTXVZY2dGdnAxVnFHRXFBbFhvZlU5?oc=5",
+      "pubDate": "Fri, 12 Dec 2025 08:00:00 GMT",
+      "source": "New York Post",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNblFUdTY5aGNsaG9MemJGZ21uTEMwdnVmTjVrZHBJM0Y5YlRhWTdfbldoeEw4eGduME1jY1ZSS2NUUl82aHFSREhaLVAwTEhnTnlXR3NtOWVKLTVuTy1nY2JWbWNNSkM5ZVBKTk9",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "City Council’s Housing Bills Would Make Housing Less Affordable",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmx3NEpRQ0d2cWpxOTZ4N1h1SXV6Y2JZSy1vbnhDOXgxWTZnNUIyQVdmSGtYajVnOXZiX2hOOUJjazI2REczSUF5dlNMZExXMFZGZXFfRzZJVmx6SVdRd3QxSzkwNnQwNWlDTkxjRWhjUkpfUGF1UEptUFBhdHg4MlBhZzROM3ljSlBlUXkwZG1IUmM2a3RTVWotbXJYakhhWjM0b0dmNnhpQkE?oc=5",
+      "pubDate": "Thu, 11 Dec 2025 08:00:00 GMT",
+      "source": "Fiscal Policy Institute",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmx3NEpRQ0d2cWpxOTZ4N1h1SXV6Y2JZSy1vbnhDOXgxWTZnNUIyQVdmSGtYajVnOXZiX2hOOUJjazI2REczSUF5dlNMZExXMFZGZXFfRzZJVmx6SVdRd3QxSzkwNnQwNWlDTkx",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Restore Section 610: The Key to Preserving Affordable Housing in NYC",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXV0YXlYUDVES1JRRlJLNVpxTUVpbWY5S2Nuc0FBcWpqXzVuRDFGVTBVcFY2alp1VUljOUVpTU5FbVZ5V2s2UkJObVd2Zjd0X0tVcm5tNTA1bnhReGpzT19zaXFUU2JwNFlLMnRDeXMtZG5YamhhTjVOWGI1S2JvRjROcHNNWlRURjdTUS1HVGFLN1lLNWpid1FFWElpQQ?oc=5",
+      "pubDate": "Thu, 11 Dec 2025 08:00:00 GMT",
+      "source": "Observer",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQRXV0YXlYUDVES1JRRlJLNVpxTUVpbWY5S2Nuc0FBcWpqXzVuRDFGVTBVcFY2alp1VUljOUVpTU5FbVZ5V2s2UkJObVd2Zjd0X0tVcm5tNTA1bnhReGpzT19zaXFUU2JwNFlLMnR",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Seniors left in cold conditions in Crown Heights building",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamFlMzB3OEV1aGRtUTFIR1h3LWR2WVl2MmViRkxhdXpoYWdoTllMRnZKTlNBMEd3V0luUFMyS21qWDBTS1lCb080eURLTnRSazdKR2ZMUW1qbjBKYjN3blJHTkpXZ1cxclZrZTd3VGU5bjI5Z1JEV0U4VkgzU1ZVUndRc2lGbnVuaVdn?oc=5",
+      "pubDate": "Thu, 11 Dec 2025 08:00:00 GMT",
+      "source": "Spectrum News NY1",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamFlMzB3OEV1aGRtUTFIR1h3LWR2WVl2MmViRkxhdXpoYWdoTllMRnZKTlNBMEd3V0luUFMyS21qWDBTS1lCb080eURLTnRSazdKR2ZMUW1qbjBKYjN3blJHTkpXZ1cxclZrZTd",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "New York City’s Community Opportunity to Purchase Act Would Give Nonprofits First Dibs on Housing",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmQ1QnVodE9mTUh0Qzc0N3BSUjZUbTA4dU1XV3BabXc2d3BDdVVNVFZPTUR2T0t2amdwdkhaNEZBazBaSmlGV0htc1ZRckxGRFZXU215dENPM3I3QkRWclYtWjRuOHFxR2RZa0tKX1MwN3JTdEpUREhxek5NajQyNmc2clR0cEltQU5yTEZmMC1lelhEQndUeEJha0VUMEkwWHlPUGFkdXV2SFhFYnc?oc=5",
+      "pubDate": "Fri, 05 Dec 2025 08:00:00 GMT",
+      "source": "City Journal",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmQ1QnVodE9mTUh0Qzc0N3BSUjZUbTA4dU1XV3BabXc2d3BDdVVNVFZPTUR2T0t2amdwdkhaNEZBazBaSmlGV0htc1ZRckxGRFZXU215dENPM3I3QkRWclYtWjRuOHFxR2RZa0t",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "Exclusive | NYC rental market in crisis — as tenants are priced out and rent-stabilized landlords rush to sell cheap",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR3FnT01VZ05yNUhXYVR5anZyZTJvVjBjYWp6WUx2Z3dRVjlXUEgxdnV3aEVtS3lVN2dmQUlZUk5qeUctMXBtY2ZFZ25ybGN0bUI2bEdyQ0h6Zk1UU1R4d2VubEVDNk9SZER0TjFJa0FhcFdoZXJZZE1CczBRMmVkdHM0eWpWQXlSUG5Qb2dKTGZURkJvQ2l0dWZ2RkFUeTJ0UlFzWDhn?oc=5",
+      "pubDate": "Fri, 05 Dec 2025 08:00:00 GMT",
+      "source": "New York Post",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPR3FnT01VZ05yNUhXYVR5anZyZTJvVjBjYWp6WUx2Z3dRVjlXUEgxdnV3aEVtS3lVN2dmQUlZUk5qeUctMXBtY2ZFZ25ybGN0bUI2bEdyQ0h6Zk1UU1R4d2VubEVDNk9SZER0TjF",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "These U.S. cities have seen the biggest rent increases since 2020",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeGZCUDVybWJYRDQ3ZmhkbkF2bFNVeVlVRHNHOTNnUmNQNi1DeTFwU3RHMndZOTBzOUR3dGRHaWRoWHYteGZwNnNKckdPWDVrZEx5eXlRTkowaE5Ka3JoVkkyY29qa0lvRVJHek5XVDdsT0JRMTZxMi1aUWJ0XzBWUExhZ1o?oc=5",
+      "pubDate": "Thu, 04 Dec 2025 08:00:00 GMT",
+      "source": "CBS News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPeGZCUDVybWJYRDQ3ZmhkbkF2bFNVeVlVRHNHOTNnUmNQNi1DeTFwU3RHMndZOTBzOUR3dGRHaWRoWHYteGZwNnNKckdPWDVrZEx5eXlRTkowaE5Ka3JoVkkyY29qa0lvRVJHek5",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "For the people, not for Wall Street",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PekdtYTlzMHAxMVhhMU1OM1EzTUhZU2VJS1kyTkR4ZXZyX3JlWEdwVU9fRUZnN093RGFCQzlYbUtZc2pvT1NtUjlZYzJvVHdhbzJzWUZ4QjItSlNzX2RGZG43VXJQV0loOUFEMVBjdlM1SXhr?oc=5",
+      "pubDate": "Mon, 01 Dec 2025 08:00:00 GMT",
+      "source": "Private Equity Stakeholder Project PESP",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1PekdtYTlzMHAxMVhhMU1OM1EzTUhZU2VJS1kyTkR4ZXZyX3JlWEdwVU9fRUZnN093RGFCQzlYbUtZc2pvT1NtUjlZYzJvVHdhbzJzWUZ4QjItSlNzX2RGZG43VXJQV0loOUFEMVB",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "NYC Teenagers Launch Affordable Housing Portal so Good, it has Attracted Investment",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWVdVNGVxQ3Y5bHFaVm5JZFJEOEhBLVAzYVJMck5nSzNNQUZjLWJ5QjRNZ3RGRklEdGU3bTRReExCOW9Yb0VQZTdZWjRoS0xZaV9uV1ZNY0RfU09wWmNmd0xFZkhDeUdoY1RhbzBpNTY1QjN4TF95X2UwX21OSW9TRHVsT25iSTZTN1UzeXJJSGpXWXVHVjBhXzh1NE1tQTg5QlJEQjdWUW12OGtJakhSR2NFSW5zb1RVWFE?oc=5",
+      "pubDate": "Mon, 01 Dec 2025 08:00:00 GMT",
+      "source": "Planetizen",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOWVdVNGVxQ3Y5bHFaVm5JZFJEOEhBLVAzYVJMck5nSzNNQUZjLWJ5QjRNZ3RGRklEdGU3bTRReExCOW9Yb0VQZTdZWjRoS0xZaV9uV1ZNY0RfU09wWmNmd0xFZkhDeUdoY1RhbzB",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Cash-strapped NYC landlords need $1B to avoid default under Mamdani",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRllmVlo2a0JSM3BnTXQtMFpwUkQtRWpWS25KS2tDRHlrUnpwXzgzT3pOYmduZXBKV1U4WndrZHp1Q1NubnpVSWtJOXRubHVOSFJHSHJSNHBncng5NTN0MkdmRkFXWUJHLXh5WjE4aWptWF8yZ053bHFtZ05nRkxJVmRoQnI1VEZaaDYtWEphYm9TLU05bXF5NXBqbw?oc=5",
+      "pubDate": "Mon, 01 Dec 2025 08:00:00 GMT",
+      "source": "New York Post",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNRllmVlo2a0JSM3BnTXQtMFpwUkQtRWpWS25KS2tDRHlrUnpwXzgzT3pOYmduZXBKV1U4WndrZHp1Q1NubnpVSWtJOXRubHVOSFJHSHJSNHBncng5NTN0MkdmRkFXWUJHLXh5WjE",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Elderly NYCHA residents pressured to relocate, activists say",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0c1WDkyZUFyNzBfZHM2dVJCaWNSckxpbTlBaFFMZGpSWUJZZHlycnRUTncxQmN2aUtUVEVVRDZBVktFdEprOU5lQ2J4LXh2SEJKWlBjbWNkZDZtWUp3bzJZZWRvX2FWcEVVSHFidnZ0Y3RUSVZfSzRNeTg3QU9uSUM1YTloZw?oc=5",
+      "pubDate": "Mon, 01 Dec 2025 08:00:00 GMT",
+      "source": "amNewYork",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0c1WDkyZUFyNzBfZHM2dVJCaWNSckxpbTlBaFFMZGpSWUJZZHlycnRUTncxQmN2aUtUVEVVRDZBVktFdEprOU5lQ2J4LXh2SEJKWlBjbWNkZDZtWUp3bzJZZWRvX2FWcEVVSHF",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "‘Defend public housing!’ Chelsea NYCHA tenants fight displacement &amp; corporate developers",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY010a3Z5M1Vrb2RET2Fxekt4eWJLODhPRkhwN0psX01leGVQNS0yRXdVa2U1aGd1UUtMVkp2amRXNDFDRl9OUmUxdzFTYXlDNTd4NHhXOGdWLWpMSXNyeVhqLXdiNXdWVGprUk84djFmbjBBd3R2M1cxSXA2bldpZ2pvRkdUcVRlbW55VjM0NjhtRmxqRlBYeDVDdEIyb294OWNZQm1ZUFRqV2lPNi1meQ?oc=5",
+      "pubDate": "Sun, 30 Nov 2025 08:00:00 GMT",
+      "source": "Liberation News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQY010a3Z5M1Vrb2RET2Fxekt4eWJLODhPRkhwN0psX01leGVQNS0yRXdVa2U1aGd1UUtMVkp2amRXNDFDRl9OUmUxdzFTYXlDNTd4NHhXOGdWLWpMSXNyeVhqLXdiNXdWVGprUk8",
+      "category": "Protected",
+      "thumb": ""
+    },
+    {
+      "title": "Pray this new lawsuit frees up NYC ‘zombie’ apartments — to help tenants AND landlords",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWl2YkpLem5WQ2Jyby1ETGozWnliWDRibTEzYXNMb0ZRZks4a3BjWWFnM05xYXhXR0x4UjhUMTNvN3JRcUY2UXJ5WWxNN1BobDU3LUt2NjJnMDAwU192TkVMUkcwM0drZHQzS1E4NzhmTVBaQWxKMjVUQklFTXd5NEM4eDg1UGJpcExmN3lESDNISHotcWlIOGJZMXBST285RFZPNktfTGFFVFcwYlZRM2FXOEdZY25p?oc=5",
+      "pubDate": "Sat, 29 Nov 2025 08:00:00 GMT",
+      "source": "New York Post",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWl2YkpLem5WQ2Jyby1ETGozWnliWDRibTEzYXNMb0ZRZks4a3BjWWFnM05xYXhXR0x4UjhUMTNvN3JRcUY2UXJ5WWxNN1BobDU3LUt2NjJnMDAwU192TkVMUkcwM0drZHQzS1E",
+      "category": "Rights",
+      "thumb": ""
+    },
+    {
+      "title": "City Council pushing NYC into ‘Communist dystopia’ with affordable-housing bill dictating property sales — or else",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVi1wdWJxUEl0aXF3Rlpsb0VWcmZ5ZThTeVNCRnBVWGRnOFRqMUFFbngwUHgxVm4ya2FzLVJyeTE1SXpmakRFREVsaUdHdVJoeEp4VTNySnZlZ0pSMUxmLXRycGdCb194TzMwaVFwOFdWWFBSNUtjYWJmblNpSkJGaHh4RXU4RWllZGNfOXRsV2lhTWRuQktyMGNVTzhacWc4OVlWUm5lZE02aUVfUmpDS3RYQTZlcnlHUUZtLUhDZTQ0cmV4RFd0TFo3WUkzR2RkMndn?oc=5",
+      "pubDate": "Sat, 29 Nov 2025 08:00:00 GMT",
+      "source": "New York Post",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVi1wdWJxUEl0aXF3Rlpsb0VWcmZ5ZThTeVNCRnBVWGRnOFRqMUFFbngwUHgxVm4ya2FzLVJyeTE1SXpmakRFREVsaUdHdVJoeEp4VTNySnZlZ0pSMUxmLXRycGdCb194TzMwaVF",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Opinion | America’s Housing Crisis, in One Chart (Published 2025)",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81NkpuZEYyQTQ3eVd2WjhscVBHd0g3ZllURk1KV09DdzB2VlBWNlA1M1R4UzlIdFhPcldYQ1hnMnc3Z2NhNWk2dkxIbVBVb0N3YjVTNW9OUWxGRlFmeXJYeWUxcnA4bnZvRk9DTjBJaHltaGlHSmF3TUZR?oc=5",
+      "pubDate": "Sun, 23 Nov 2025 08:00:00 GMT",
+      "source": "The New York Times",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE81NkpuZEYyQTQ3eVd2WjhscVBHd0g3ZllURk1KV09DdzB2VlBWNlA1M1R4UzlIdFhPcldYQ1hnMnc3Z2NhNWk2dkxIbVBVb0N3YjVTNW9OUWxGRlFmeXJYeWUxcnA4bnZvRk9DTjB",
+      "category": "Housing",
+      "thumb": ""
+    },
+    {
+      "title": "Data Brief: Government-Subsidized, Income-Restricted Rent-Stabilized Properties",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnNDYjY4Z0dHQkdPTG03UkZGbXh6TUxaOTJoQmx0TkRHZzF1aE1MTUh6NHNUdUtva3B1M3JiRE9PYVNJMEZLdWMzaGdEZGJndjB3ZTFwMDlnR2ZGaF81WkRSd05jLUg2ME93bFFLYnF2V0hNdG9kMkNBOGx5NHB1QTlOV0x4M3l0alN0SXBMLVp1dms1d1J4Z1Q3WmFUQlFYeW4yQVJROWRWUGZRWWhjcUo1c21aVk1TaktJ?oc=5",
+      "pubDate": "Fri, 21 Nov 2025 08:00:00 GMT",
+      "source": "NYU Furman Center",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnNDYjY4Z0dHQkdPTG03UkZGbXh6TUxaOTJoQmx0TkRHZzF1aE1MTUh6NHNUdUtva3B1M3JiRE9PYVNJMEZLdWMzaGdEZGJndjB3ZTFwMDlnR2ZGaF81WkRSd05jLUg2ME93bFF",
       "category": "Housing",
       "thumb": ""
     }
